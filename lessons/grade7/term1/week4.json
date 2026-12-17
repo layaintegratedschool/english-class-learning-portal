@@ -1,141 +1,126 @@
 {
   "week": 4,
   "title": "Conflict and Point of View in Narrative Texts",
-  "overview": "Point of view is the position from which a story is narrated. It affects which information readers receive and how they understand characters and events.",
+  "overview": "Stories show characters facing struggles, making decisions, and seeing events from particular perspectives. This lesson reviews conflict and explores how the narrator's point of view shapes what readers know and understand.",
   "objectives": [
-    "Review internal and external conflict.",
-    "Define first-person, second-person, third-person limited, and third-person omniscient point of view.",
-    "Use pronouns and narration clues to identify point of view.",
-    "Rewrite a short passage using a different third-person point of view."
+    "Distinguish internal conflict from external conflict and identify common types of external conflict.",
+    "Recognize conflict in selected scenes from How My Brother Leon Brought Home a Wife.",
+    "Define point of view and distinguish first-person, second-person, third-person limited, and third-person omniscient narration.",
+    "Use pronouns and information about characters' thoughts to identify a narrator's point of view.",
+    "Rewrite a short narrative from a different point of view while keeping its main events consistent."
   ],
   "lessons": [
     {
-      "heading": "Point of view",
-      "body": "Point of view (POV) is the perspective of the narrator. It answers the question: Who is telling the story, and what can that narrator know?"
+      "heading": "1. Review: What is conflict?",
+      "body": "Conflict is a struggle, problem, or challenge that a character must face. It helps move the plot forward because the character must respond to the situation. Internal conflict happens within a character's mind or feelings. Examples include fear, doubt, guilt, or choosing between two difficult decisions. External conflict happens between a character and an outside force. Common types include character versus character (a disagreement between people), character versus society (a struggle against a rule or expectation), character versus nature (a struggle against a natural condition), and character versus technology (a problem involving a machine or device). A single story may contain more than one conflict."
     },
     {
-      "heading": "First-person POV",
-      "body": "The narrator is a character in the story and uses I, me, my, or we. Readers learn events through that narrator’s experience."
+      "heading": "2. Connecting conflict to How My Brother Leon Brought Home a Wife",
+      "body": "In Manuel E. Arguilla's story, Leon brings Maria to meet his family in a rural community. Their journey and the family's response create opportunities to examine differences, expectations, adjustment, and acceptance. When you identify a conflict, do not simply name a character. Explain the struggle: Who or what is involved? What makes the situation difficult? Is the struggle inside a character or does it involve an outside force? Support your answer with an event or detail from the complete story assigned by your teacher. Avoid assuming that every difference between characters is automatically a quarrel; a difference may create tension without becoming an open argument."
     },
     {
-      "heading": "Second-person POV",
-      "body": "The narrator addresses the reader as you. This point of view is less common in traditional stories."
+      "heading": "3. What is point of view?",
+      "body": "Point of view (POV) is the perspective from which a narrative is told. It helps readers know who is telling the story and how much that narrator can know about the characters and events. To identify POV, look at the pronouns, the narrator's position, and whose thoughts or feelings are revealed. Pronouns are useful clues, but readers should also examine the whole passage rather than relying on one word alone."
     },
     {
-      "heading": "Third-person limited POV",
-      "body": "The narrator uses he, she, they, or a character’s name and reveals the thoughts and feelings of one particular character."
+      "heading": "4. First-person point of view",
+      "body": "In first-person POV, the narrator is a character in the story and commonly uses I, me, my, we, or our. The narrator tells what they personally experience, observe, remember, or think. Example: 'I waited beside the gate and wondered whether my friend would arrive.' The reader receives the events through this narrator's experience. The narrator may not know what other characters are thinking unless those characters say or show it."
     },
     {
-      "heading": "Third-person omniscient POV",
-      "body": "The narrator is outside the story and can reveal the thoughts and feelings of several characters. The narrator may know more than any one character."
+      "heading": "5. Second-person point of view",
+      "body": "Second-person POV addresses the reader or a character as you. Example: 'You open the letter and read the message twice.' This point of view is less common in ordinary short stories, but it appears in instructions, interactive stories, and some creative writing. When you see you, check whether the narrator is directly placing the reader or a character inside the events."
     },
     {
-      "heading": "How POV changes a story",
-      "body": "The same event can feel different when told by different narrators. A first-person narrator may know only what they personally observe, while an omniscient narrator may explain what several characters think."
+      "heading": "6. Third-person limited point of view",
+      "body": "In third-person limited POV, the narrator is outside the story and uses he, she, they, or a character's name. However, the narrator reveals the thoughts and feelings of only one character, or stays closely focused on that character. Example: 'Mika entered the room. She hoped nobody had noticed her mistake.' We learn Mika's hope, but the passage does not tell us what every other person is thinking. The narrator is outside the story, but the information is limited."
+    },
+    {
+      "heading": "7. Third-person omniscient point of view",
+      "body": "In third-person omniscient POV, the narrator is outside the story and can reveal the thoughts, feelings, or experiences of several characters. Omniscient means all-knowing. Example: 'Mika worried about the announcement, while Carlo felt excited because he already knew the result.' The narrator can share the inner experiences of both Mika and Carlo. Remember: third-person limited focuses on one character's inner experience, while third-person omniscient can move among several characters."
+    },
+    {
+      "heading": "8. A quick method for identifying point of view",
+      "body": "Ask these questions in order: (1) Does the narrator use I or we and take part in the events? This usually signals first person. (2) Does the narrator address someone as you? This may signal second person. (3) Does the narrator use he, she, they, or names? This signals third person, so ask one more question. (4) Are the thoughts and feelings of only one character revealed? That is third-person limited. Can the narrator reveal the inner thoughts or feelings of several characters? That is third-person omniscient. Always use the full passage as evidence."
+    },
+    {
+      "heading": "9. Why point of view matters",
+      "body": "Point of view affects the information readers receive and the way they understand a situation. A first-person narrator gives a personal account. A third-person limited narrator keeps readers close to one character. A third-person omniscient narrator can show how several characters understand the same event differently. Changing the point of view can change the details emphasized, but a careful writer keeps the main events consistent unless a deliberate change is intended."
     }
   ],
   "practice": [
     {
-      "q": "“I walked home after class.” Which POV is used?",
-      "choices": [
-        "first person",
-        "second person",
-        "third-person limited",
-        "third-person omniscient"
-      ]
+      "q": "A character feels torn between telling the truth and protecting a friend. What kind of conflict is this?",
+      "choices": ["Internal conflict", "Character versus nature", "Character versus technology", "Character versus society"]
     },
     {
-      "q": "“You open the door and see a letter.” Which POV is used?",
-      "choices": [
-        "first person",
-        "second person",
-        "third-person limited",
-        "third-person omniscient"
-      ]
+      "q": "A character struggles against an unfair community rule. Which type of conflict is shown?",
+      "choices": ["Character versus society", "Character versus nature", "Character versus technology", "Internal conflict"]
     },
     {
-      "q": "A narrator reveals only Ana’s thoughts. Which POV is used?",
-      "choices": [
-        "first person",
-        "second person",
-        "third-person limited",
-        "third-person omniscient"
-      ]
+      "q": "Read: 'I held the photograph and remembered our first day at school.' Which point of view is used?",
+      "choices": ["First person", "Second person", "Third-person limited", "Third-person omniscient"]
     },
     {
-      "q": "A narrator reveals the thoughts of Ana, Ben, and their teacher. Which POV is used?",
-      "choices": [
-        "first person",
-        "second person",
-        "third-person limited",
-        "third-person omniscient"
-      ]
+      "q": "Read: 'You step onto the stage and hear the audience become quiet.' Which point of view is used?",
+      "choices": ["Second person", "First person", "Third-person limited", "Third-person omniscient"]
+    },
+    {
+      "q": "Read: 'Lena smiled, but she wondered whether her answer was correct.' The narrator reveals Lena's thoughts only. Which point of view is most likely used?",
+      "choices": ["Third-person limited", "First person", "Second person", "Third-person omniscient"]
+    },
+    {
+      "q": "Read: 'Rico felt relieved, while Ana worried about the result.' The narrator reveals both characters' feelings. Which point of view is used?",
+      "choices": ["Third-person omniscient", "Third-person limited", "First person", "Second person"]
     }
   ],
-  "task": "Rewrite a short event from a familiar story in third-person limited POV. Focus on what one character sees, thinks, and feels. Then explain how the narration limits the information readers receive.",
+  "task": "Create a short narrative of 100–150 words about a character facing one clear conflict. Choose one point of view and use it consistently. Underline or list the words that help readers identify the point of view. After writing, add two sentences explaining the conflict and why you chose that point of view. You may choose a school, family, friendship, community, or adventure theme. Do not copy a complete story from another source.",
   "quiz": [
     {
-      "question": "What does point of view identify?",
-      "options": [
-        "The perspective from which a story is told",
-        "The story’s setting",
-        "The order of plot events",
-        "The author’s purpose only"
-      ]
+      "question": "What is point of view in a narrative?",
+      "options": ["The perspective from which a story is told", "The place where a story happens", "The problem faced by the main character", "The order of events in a story"]
     },
     {
-      "question": "Which pronouns often signal first-person narration?",
-      "options": [
-        "I, me, my, we",
-        "You, your",
-        "He, she, they",
-        "It, its only"
-      ]
+      "question": "Which pronouns are commonly associated with first-person narration?",
+      "options": ["I and we", "He and she", "You and your", "They and them"]
     },
     {
-      "question": "Which POV directly addresses the reader as “you”?",
-      "options": [
-        "Second person",
-        "First person",
-        "Third-person limited",
-        "Third-person omniscient"
-      ]
+      "question": "Which point of view directly addresses the reader using 'you'?",
+      "options": ["Second person", "First person", "Third-person limited", "Third-person omniscient"]
     },
     {
-      "question": "A narrator reveals the thoughts of only one character. This is _____.",
-      "options": [
-        "third-person limited",
-        "first person",
-        "second person",
-        "third-person omniscient"
-      ]
+      "question": "A narrator uses he, she, or they and reveals the thoughts of only one character. What is this?",
+      "options": ["Third-person limited", "Third-person omniscient", "First person", "Second person"]
     },
     {
-      "question": "A narrator knows the thoughts of several characters. This is _____.",
-      "options": [
-        "third-person omniscient",
-        "third-person limited",
-        "second person",
-        "first person"
-      ]
+      "question": "A narrator can reveal the thoughts and feelings of several characters. What is this?",
+      "options": ["Third-person omniscient", "Third-person limited", "First person", "Second person"]
     },
     {
-      "question": "Which POV is most limited to the narrator-character’s own experience?",
-      "options": [
-        "First person",
-        "Third-person omniscient",
-        "Second person",
-        "Omniscient"
-      ]
+      "question": "A struggle inside a character's mind is called _____.",
+      "options": ["internal conflict", "character versus nature", "character versus technology", "character versus society"]
     },
     {
-      "question": "Why does POV matter?",
-      "options": [
-        "It controls what readers know and how events are presented.",
-        "It determines the number of chapters.",
-        "It always reveals the ending first.",
-        "It removes conflict."
-      ]
+      "question": "A character faces a dangerous storm. Which conflict is shown?",
+      "options": ["Character versus nature", "Character versus society", "Character versus technology", "Internal conflict"]
+    },
+    {
+      "question": "Why should readers examine more than pronouns when identifying point of view?",
+      "options": ["The narrator's access to characters' thoughts also matters", "Pronouns never provide useful clues", "Every story uses only one pronoun", "The setting determines the point of view"]
+    },
+    {
+      "question": "Which statement best describes third-person limited narration?",
+      "options": ["The narrator focuses on one character's inner thoughts or feelings", "The narrator is a character who uses I", "The narrator addresses the reader as you", "The narrator knows the thoughts of every character"]
+    },
+    {
+      "question": "When rewriting a passage from another point of view, what should a writer do?",
+      "options": ["Keep the main events consistent while adjusting the narrator's perspective", "Change every event and character", "Remove all details about the characters", "Use I, you, he, and they randomly"]
+    }
+  ],
+  "illustrations": [
+    {
+      "src": "week4-conflict-pov-infographic.jpg",
+      "alt": "Colorful infographic explaining internal and external conflict and the four types of narrative point of view.",
+      "caption": "Conflict and Point of View: a visual guide"
     }
   ]
 }

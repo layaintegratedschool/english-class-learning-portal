@@ -1,29 +1,38 @@
 {
   "week": 3,
   "title": "Conflict in How My Brother Leon Brought Home a Wife",
-  "overview": "Conflict is a struggle that creates tension and moves a narrative forward. In Manuel E. Arguilla’s story, the arrival of Maria in Leon’s rural home brings differences in background, expectations, and adjustment into focus.",
+  "overview": "Conflict is the struggle or problem that a character must face. It creates tension, influences the events of a story, and gives characters a reason to act. In Manuel E. Arguilla’s How My Brother Leon Brought Home a Wife, Maria’s arrival in Leon’s rural home invites readers to consider adjustment, acceptance, expectations, and differences between rural and city life.",
   "objectives": [
-    "Define conflict in a narrative.",
-    "Identify internal and external conflict.",
-    "Recognize character-versus-character, society, and nature conflicts.",
-    "Support interpretations with story details."
+    "Explain what conflict is and why it matters in a narrative.",
+    "Distinguish internal conflict from external conflict.",
+    "Identify character-versus-character, character-versus-society, and character-versus-nature conflicts.",
+    "Examine how adjustment, acceptance, expectations, and differences in background may create tension in a story.",
+    "Support an interpretation of conflict with a relevant detail from the assigned literary text."
   ],
   "lessons": [
     {
-      "heading": "What is conflict?",
-      "body": "Conflict is a problem, disagreement, or struggle faced by a character. It gives a story direction because characters must respond to challenges."
+      "heading": "1. What is conflict?",
+      "body": "Conflict is the problem, disagreement, or struggle that a character faces. It is one of the forces that moves a story forward. When a problem appears, a character must respond: make a choice, take action, ask for help, or change an earlier plan. The response creates events for readers to follow. A story may contain one major conflict and several smaller problems. Conflict does not always mean a loud argument or a fight. A quiet worry, a difficult decision, or pressure from expectations can also create conflict."
     },
     {
-      "heading": "Internal and external conflict",
-      "body": "Internal conflict happens within a character’s mind or feelings, such as fear, doubt, or a difficult decision. External conflict happens between a character and an outside force."
+      "heading": "2. Internal and external conflict",
+      "body": "Internal conflict happens inside a character. It may involve fear, doubt, guilt, competing wishes, or a difficult decision. Example: A learner wants to join a school activity but worries about speaking in front of others. The struggle is within the learner’s thoughts and feelings. External conflict happens between a character and a force outside the character. The force may be another person, a group, a rule, or a natural condition. Example: Two classmates disagree about how to complete a group task. The problem exists between people, so it is external. Quick test: Ask, “Where is the main struggle happening—inside the character or against something outside?”"
     },
     {
-      "heading": "Types of external conflict",
-      "body": "Character versus character: two characters oppose one another. Character versus society: a character struggles against rules, customs, or social expectations. Character versus nature: a character faces a natural force or condition. Other possible types include character versus technology and character versus supernatural forces."
+      "heading": "3. Three common types of external conflict",
+      "body": "Character versus character: one character has a problem with another character. Example: two friends disagree about an important decision. Character versus society: a character struggles with a rule, custom, belief, or expectation in a community. Example: a person questions a community practice that treats people unfairly. Character versus nature: a character faces a natural force or condition, such as a storm, flood, extreme heat, or difficult terrain. Remember: identify the force causing the problem. Do not classify a conflict only because a character feels worried; determine what creates that worry."
     },
     {
-      "heading": "Applying the idea to the story",
-      "body": "In How My Brother Leon Brought Home a Wife, Maria enters a rural family setting that is unfamiliar to her. The journey and the family’s response allow readers to examine adjustment, acceptance, expectations, and differences between rural and city life. Use specific events from the assigned text when identifying a conflict."
+      "heading": "4. Conflict and the events of a story",
+      "body": "Conflict helps shape the plot. A problem appears, the character responds, and the situation may become more difficult before it is settled. The character’s choices reveal personality and values. The outcome may also help readers understand the story’s theme or insight about life. When analyzing a conflict, look for four things: (1) the problem, (2) the character or force involved, (3) the character’s response, and (4) the result or change."
+    },
+    {
+      "heading": "5. Reading connection: How My Brother Leon Brought Home a Wife",
+      "body": "In Manuel E. Arguilla’s story, Maria enters Leon’s rural family setting, which is unfamiliar to her. The journey and the family’s response give readers a way to examine adjustment, acceptance, expectations, and differences between rural and city life. Do not assume that every difference automatically becomes a conflict. Read the assigned text closely and locate the moment when a difference, expectation, or problem affects a character. Then ask: What is the difficulty? Who is involved? Is the struggle internal or external? Which exact detail from the story supports your answer? Use evidence from the complete text provided by your teacher."
+    },
+    {
+      "heading": "6. How to identify conflict while reading",
+      "body": "Pause when a character faces a problem or must make a choice. Underline or note the sentence that shows the difficulty. Write the problem in your own words. Name the person, group, or force involved. Decide whether the struggle is internal or external. If it is external, check whether the opposing force is another character, society, or nature. Finally, copy or describe one relevant detail from the text to support your classification. A strong answer explains the reason for the classification instead of giving only a label."
     }
   ],
   "practice": [
@@ -55,7 +64,7 @@
       ]
     }
   ],
-  "task": "Choose one conflict shown in How My Brother Leon Brought Home a Wife. Describe the problem, identify the characters or forces involved, classify the conflict, and cite one story detail.",
+  "task": "Create a Conflict Evidence Chart for How My Brother Leon Brought Home a Wife. Choose one problem or struggle from the assigned text. Record (1) the problem, (2) the character or force involved, (3) whether it is internal or external, (4) the specific type if it is external, (5) the character’s response, and (6) one story detail that supports your interpretation. Write your explanation in 5–7 complete sentences. Do not invent events; use the text supplied by your teacher.",
   "quiz": [
     {
       "question": "What is conflict?",
@@ -120,5 +129,10 @@
         "a supernatural event"
       ]
     }
-  ]
+  ],
+  "illustration": {
+    "src": "./lessons/grade7/term1/week3-conflict-infographic.jpg",
+    "alt": "Infographic showing internal and external conflict, three types of external conflict, and the story connection.",
+    "caption": "Visual guide: internal conflict, external conflict, and three common types of external conflict."
+  }
 }
