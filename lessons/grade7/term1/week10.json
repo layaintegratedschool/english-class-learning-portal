@@ -1,0 +1,124 @@
+{
+  "week": 10,
+  "title": "Publishing an Original Literary Text",
+  "overview": "Publishing is the final stage of the writing process. Writers prepare a polished version, check that it meets its purpose and audience needs, and choose an appropriate way to share it.",
+  "objectives": [
+    "Review the stages of the writing process.",
+    "Revise and edit a completed literary text.",
+    "Apply a checklist or rubric to improve a draft.",
+    "Publish and present an original literary text."
+  ],
+  "lessons": [
+    {
+      "heading": "What publishing means",
+      "body": "Publishing means preparing a final version of a text and making it available to readers. It may be shared as a printed page, class booklet, reading presentation, or digital document."
+    },
+    {
+      "heading": "Before publishing",
+      "body": "Check that the text has a clear purpose, understandable organization, developed characters or ideas, connected events, and an appropriate ending. Review grammar, spelling, capitalization, and punctuation."
+    },
+    {
+      "heading": "Peer feedback",
+      "body": "Useful feedback is specific, respectful, and focused on the writing. A reader can identify a strong part, ask a question, and suggest one improvement. The writer decides how to use feedback to strengthen the text."
+    },
+    {
+      "heading": "Final presentation",
+      "body": "Prepare a clean copy with a suitable title and readable layout. If presenting orally, speak clearly and introduce the purpose or main idea of the work. Give credit for any sources or borrowed material used."
+    }
+  ],
+  "practice": [
+    {
+      "q": "The final stage of the writing process is _____.",
+      "choices": [
+        "publishing",
+        "prewriting",
+        "drafting",
+        "brainstorming"
+      ]
+    },
+    {
+      "q": "Which is the most useful peer feedback?",
+      "choices": [
+        "Your ending is clear; consider adding one detail to explain the character’s choice.",
+        "This is bad.",
+        "I do not like stories.",
+        "Make it longer without explaining why."
+      ]
+    },
+    {
+      "q": "A final copy should be _____.",
+      "choices": [
+        "clear, readable, and carefully checked",
+        "left with spelling errors",
+        "missing a title",
+        "copied without review"
+      ]
+    }
+  ],
+  "task": "Publish your original literary text from Week 9. Submit a polished copy with a title. Include a short writer’s note explaining your purpose, intended audience, and one revision you made after feedback.",
+  "quiz": [
+    {
+      "question": "What does publishing mean?",
+      "options": [
+        "Preparing and sharing the final version of a text",
+        "Writing the first rough idea",
+        "Choosing a topic only",
+        "Correcting one spelling error only"
+      ]
+    },
+    {
+      "question": "Which should be checked before publishing?",
+      "options": [
+        "Organization, clarity, grammar, spelling, and punctuation",
+        "Only the color of the paper",
+        "Only the number of pages",
+        "Only the writer’s handwriting"
+      ]
+    },
+    {
+      "question": "What makes peer feedback useful?",
+      "options": [
+        "It is specific, respectful, and gives a possible improvement.",
+        "It insults the writer.",
+        "It gives no reason.",
+        "It changes the topic completely."
+      ]
+    },
+    {
+      "question": "Which is a suitable way to publish a student story?",
+      "options": [
+        "A class booklet or digital document",
+        "A private unfinished draft only",
+        "An unlabelled page",
+        "A random list of sentences"
+      ]
+    },
+    {
+      "question": "Why is a title important?",
+      "options": [
+        "It gives readers an idea of the text’s subject or focus.",
+        "It replaces the story.",
+        "It tells the entire ending.",
+        "It removes the need for paragraphs."
+      ]
+    },
+    {
+      "question": "What should a writer do with feedback?",
+      "options": [
+        "Consider it and revise where it improves the work.",
+        "Accept every suggestion without thinking.",
+        "Ignore all comments automatically.",
+        "Delete the entire story."
+      ]
+    },
+    {
+      "question": "What should a writer do when using borrowed material?",
+      "options": [
+        "Give appropriate credit to its source.",
+        "Claim it as entirely original.",
+        "Remove the source name.",
+        "Copy it without acknowledgment."
+      ]
+    }
+  ]
+}

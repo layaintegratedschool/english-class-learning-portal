@@ -1,0 +1,142 @@
+{
+  "week": 7,
+  "title": "Types and Purposes of Literary Text",
+  "overview": "Literary texts come in different forms. Readers can identify a text type and consider whether its main purpose is to persuade, inform, or entertain.",
+  "objectives": [
+    "Identify familiar literary text types.",
+    "Explain the purposes to persuade, inform, and entertain.",
+    "Classify texts using clues from their content and language.",
+    "Explain a selected author’s likely purpose."
+  ],
+  "lessons": [
+    {
+      "heading": "Types of literary texts",
+      "body": "Common literary forms include fables, short stories, novels, poems, and plays. A fable is a brief story that often teaches a lesson and may use animal characters. A short story is a brief work of fiction. A novel is a longer work of fiction. A poem uses carefully arranged language. A play is written to be performed."
+    },
+    {
+      "heading": "Three common purposes: PIE",
+      "body": "Persuade: the writer wants readers to agree with an idea or take action. Inform: the writer wants to explain or give information. Entertain: the writer wants to engage readers through an interesting experience, story, or performance."
+    },
+    {
+      "heading": "Finding the purpose",
+      "body": "Look at the writer’s language and the text’s content. Reasons, opinions, and calls to action may signal persuasion. Facts and explanations may signal informing. A story, humor, suspense, or imaginative events may signal entertainment. Some texts have more than one purpose."
+    },
+    {
+      "heading": "Author’s purpose",
+      "body": "Ask: What does the writer want the reader to think, know, feel, or do? Support your answer with clues from the text rather than relying only on the title."
+    }
+  ],
+  "practice": [
+    {
+      "q": "A text that gives facts and explanations mainly aims to _____.",
+      "choices": [
+        "inform",
+        "persuade",
+        "entertain",
+        "confuse"
+      ]
+    },
+    {
+      "q": "A text that gives reasons to support an opinion aims to _____.",
+      "choices": [
+        "persuade",
+        "inform",
+        "entertain",
+        "describe only"
+      ]
+    },
+    {
+      "q": "A fable commonly teaches a _____.",
+      "choices": [
+        "lesson",
+        "recipe",
+        "news report",
+        "instruction manual"
+      ]
+    },
+    {
+      "q": "A text written to be performed by actors is a _____.",
+      "choices": [
+        "play",
+        "novel",
+        "dictionary",
+        "letter"
+      ]
+    }
+  ],
+  "task": "Choose one text you have read. Identify its text type and its main purpose (persuade, inform, or entertain). Give two clues from the text that support your answer.",
+  "quiz": [
+    {
+      "question": "Which is a common literary text type?",
+      "options": [
+        "Fable",
+        "Spreadsheet",
+        "Receipt",
+        "Map legend"
+      ]
+    },
+    {
+      "question": "A long work of fiction is usually called a _____.",
+      "options": [
+        "novel",
+        "stanza",
+        "caption",
+        "riddle"
+      ]
+    },
+    {
+      "question": "A play is mainly written to be _____.",
+      "options": [
+        "performed",
+        "measured",
+        "cooked",
+        "translated"
+      ]
+    },
+    {
+      "question": "What does PIE stand for in this lesson?",
+      "options": [
+        "Persuade, Inform, Entertain",
+        "Plot, Image, Emotion",
+        "Poetry, Information, Essay",
+        "Person, Idea, Event"
+      ]
+    },
+    {
+      "question": "A writer asks readers to support a community project and gives reasons. The purpose is to _____.",
+      "options": [
+        "persuade",
+        "inform",
+        "entertain",
+        "describe a setting"
+      ]
+    },
+    {
+      "question": "A passage explains how rain forms using facts. Its purpose is to _____.",
+      "options": [
+        "inform",
+        "persuade",
+        "entertain",
+        "create suspense"
+      ]
+    },
+    {
+      "question": "A humorous story mainly written to amuse readers aims to _____.",
+      "options": [
+        "entertain",
+        "inform",
+        "persuade",
+        "instruct"
+      ]
+    },
+    {
+      "question": "How should readers identify author’s purpose?",
+      "options": [
+        "Use clues from the text’s content and language.",
+        "Guess from the cover only.",
+        "Choose the longest answer.",
+        "Ignore the details."
+      ]
+    }
+  ]
+}

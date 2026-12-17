@@ -1,0 +1,141 @@
+{
+  "week": 4,
+  "title": "Conflict and Point of View in Narrative Texts",
+  "overview": "Point of view is the position from which a story is narrated. It affects which information readers receive and how they understand characters and events.",
+  "objectives": [
+    "Review internal and external conflict.",
+    "Define first-person, second-person, third-person limited, and third-person omniscient point of view.",
+    "Use pronouns and narration clues to identify point of view.",
+    "Rewrite a short passage using a different third-person point of view."
+  ],
+  "lessons": [
+    {
+      "heading": "Point of view",
+      "body": "Point of view (POV) is the perspective of the narrator. It answers the question: Who is telling the story, and what can that narrator know?"
+    },
+    {
+      "heading": "First-person POV",
+      "body": "The narrator is a character in the story and uses I, me, my, or we. Readers learn events through that narrator’s experience."
+    },
+    {
+      "heading": "Second-person POV",
+      "body": "The narrator addresses the reader as you. This point of view is less common in traditional stories."
+    },
+    {
+      "heading": "Third-person limited POV",
+      "body": "The narrator uses he, she, they, or a character’s name and reveals the thoughts and feelings of one particular character."
+    },
+    {
+      "heading": "Third-person omniscient POV",
+      "body": "The narrator is outside the story and can reveal the thoughts and feelings of several characters. The narrator may know more than any one character."
+    },
+    {
+      "heading": "How POV changes a story",
+      "body": "The same event can feel different when told by different narrators. A first-person narrator may know only what they personally observe, while an omniscient narrator may explain what several characters think."
+    }
+  ],
+  "practice": [
+    {
+      "q": "“I walked home after class.” Which POV is used?",
+      "choices": [
+        "first person",
+        "second person",
+        "third-person limited",
+        "third-person omniscient"
+      ]
+    },
+    {
+      "q": "“You open the door and see a letter.” Which POV is used?",
+      "choices": [
+        "first person",
+        "second person",
+        "third-person limited",
+        "third-person omniscient"
+      ]
+    },
+    {
+      "q": "A narrator reveals only Ana’s thoughts. Which POV is used?",
+      "choices": [
+        "first person",
+        "second person",
+        "third-person limited",
+        "third-person omniscient"
+      ]
+    },
+    {
+      "q": "A narrator reveals the thoughts of Ana, Ben, and their teacher. Which POV is used?",
+      "choices": [
+        "first person",
+        "second person",
+        "third-person limited",
+        "third-person omniscient"
+      ]
+    }
+  ],
+  "task": "Rewrite a short event from a familiar story in third-person limited POV. Focus on what one character sees, thinks, and feels. Then explain how the narration limits the information readers receive.",
+  "quiz": [
+    {
+      "question": "What does point of view identify?",
+      "options": [
+        "The perspective from which a story is told",
+        "The story’s setting",
+        "The order of plot events",
+        "The author’s purpose only"
+      ]
+    },
+    {
+      "question": "Which pronouns often signal first-person narration?",
+      "options": [
+        "I, me, my, we",
+        "You, your",
+        "He, she, they",
+        "It, its only"
+      ]
+    },
+    {
+      "question": "Which POV directly addresses the reader as “you”?",
+      "options": [
+        "Second person",
+        "First person",
+        "Third-person limited",
+        "Third-person omniscient"
+      ]
+    },
+    {
+      "question": "A narrator reveals the thoughts of only one character. This is _____.",
+      "options": [
+        "third-person limited",
+        "first person",
+        "second person",
+        "third-person omniscient"
+      ]
+    },
+    {
+      "question": "A narrator knows the thoughts of several characters. This is _____.",
+      "options": [
+        "third-person omniscient",
+        "third-person limited",
+        "second person",
+        "first person"
+      ]
+    },
+    {
+      "question": "Which POV is most limited to the narrator-character’s own experience?",
+      "options": [
+        "First person",
+        "Third-person omniscient",
+        "Second person",
+        "Omniscient"
+      ]
+    },
+    {
+      "question": "Why does POV matter?",
+      "options": [
+        "It controls what readers know and how events are presented.",
+        "It determines the number of chapters.",
+        "It always reveals the ending first.",
+        "It removes conflict."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "week": 5,
+  "title": "Poetry: Basic Elements",
+  "overview": "Poetry uses carefully selected language and structure to communicate ideas, feelings, and experiences. Readers examine form, lines, stanzas, figurative language, and theme.",
+  "objectives": [
+    "Define poetry and identify its basic structure.",
+    "Distinguish poetic form, line, and stanza.",
+    "Recognize figurative language and theme.",
+    "Analyze selected poems using textual evidence."
+  ],
+  "lessons": [
+    {
+      "heading": "Poetry",
+      "body": "Poetry is a literary form that uses carefully chosen words, images, sounds, and structure to express ideas and emotions. A poem may tell a story, express feelings, or present a dramatic situation."
+    },
+    {
+      "heading": "Form, line, and stanza",
+      "body": "Poetic form is the way a poem is organized. A line is one row of words in a poem. A stanza is a group of lines, similar to a paragraph in prose."
+    },
+    {
+      "heading": "Figurative language",
+      "body": "Figurative language communicates meaning beyond the literal meaning of words. A simile compares using like or as. A metaphor makes a direct comparison. Personification gives human qualities to nonhuman things."
+    },
+    {
+      "heading": "Theme",
+      "body": "Theme is the central insight or message about life that a poem communicates. A theme should be stated as a complete idea, not just one word such as love or courage."
+    },
+    {
+      "heading": "Reading poems closely",
+      "body": "When analyzing a poem, notice its form, line and stanza arrangement, word choice, images, sound, speaker, and repeated ideas. Support your interpretation with a word, line, or detail from the poem."
+    }
+  ],
+  "practice": [
+    {
+      "q": "A group of lines in a poem is a _____.",
+      "choices": [
+        "stanza",
+        "paragraph",
+        "chapter",
+        "scene"
+      ]
+    },
+    {
+      "q": "One row of words in a poem is a _____.",
+      "choices": [
+        "line",
+        "stanza",
+        "plot",
+        "chapter"
+      ]
+    },
+    {
+      "q": "“Her smile is like sunshine” uses _____.",
+      "choices": [
+        "simile",
+        "metaphor",
+        "personification",
+        "hyperbole"
+      ]
+    },
+    {
+      "q": "The central insight about life in a poem is its _____.",
+      "choices": [
+        "theme",
+        "line",
+        "rhyme",
+        "speaker"
+      ]
+    }
+  ],
+  "task": "Select a poem assigned by your teacher. Identify its form or arrangement, one striking image or figure of speech, and a possible theme. Explain each answer using evidence from the poem.",
+  "quiz": [
+    {
+      "question": "What is poetry?",
+      "options": [
+        "A literary form using language, sound, images, and structure to express ideas or feelings",
+        "A text that must always rhyme",
+        "A list of facts only",
+        "A paragraph with no structure"
+      ]
+    },
+    {
+      "question": "What is a line in poetry?",
+      "options": [
+        "One row of words",
+        "A group of chapters",
+        "The message of a poem",
+        "The title of a poem"
+      ]
+    },
+    {
+      "question": "What is a stanza?",
+      "options": [
+        "A group of lines",
+        "A single letter",
+        "The author’s biography",
+        "The conflict only"
+      ]
+    },
+    {
+      "question": "Which sentence contains a simile?",
+      "options": [
+        "The clouds are like cotton.",
+        "The clouds are cotton.",
+        "The clouds danced.",
+        "The clouds shouted loudly."
+      ]
+    },
+    {
+      "question": "Which sentence contains personification?",
+      "options": [
+        "The wind whispered through the trees.",
+        "The wind was cold.",
+        "The wind moved the leaves.",
+        "The wind came at noon."
+      ]
+    },
+    {
+      "question": "A theme is best expressed as _____.",
+      "options": [
+        "a complete insight about life",
+        "one isolated word",
+        "the poem’s title only",
+        "the number of stanzas"
+      ]
+    },
+    {
+      "question": "Which detail can support an interpretation of a poem?",
+      "options": [
+        "A word, image, or line from the poem",
+        "A guess unrelated to the text",
+        "The reader’s favorite color",
+        "The page number alone"
+      ]
+    }
+  ]
+}

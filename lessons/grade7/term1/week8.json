@@ -1,0 +1,146 @@
+{
+  "week": 8,
+  "title": "Purpose and Features of Poetry",
+  "overview": "Poetry may be narrative, lyric, or dramatic. Poems also use structural elements such as speaker, character, plot, setting, conflict, rhyme, meter, diction, tone, mood, and figures of speech.",
+  "objectives": [
+    "Distinguish narrative, lyric, and dramatic poetry.",
+    "Identify structural and language features of poetry.",
+    "Analyze selected poem excerpts using evidence.",
+    "Compose a poem for a family member or another meaningful person."
+  ],
+  "lessons": [
+    {
+      "heading": "Three types of poetry",
+      "body": "Narrative poetry tells a story and often includes characters and events. Lyric poetry expresses personal feelings or thoughts. Dramatic poetry presents a situation through a speaker or character, often in a dramatic voice."
+    },
+    {
+      "heading": "Structural elements",
+      "body": "Some poems include characters, setting, plot, and conflict, especially narrative and dramatic poems. The speaker is the voice that communicates the poem. The speaker is not automatically the poet."
+    },
+    {
+      "heading": "Language and sound",
+      "body": "Diction means word choice. Tone is the speaker’s or poet’s attitude toward the subject. Mood is the feeling created for the reader. Style is the distinctive way ideas are expressed. Rhyme and meter create sound patterns; figures of speech and imagery deepen meaning."
+    },
+    {
+      "heading": "Patterns and motifs",
+      "body": "A pattern is a repeated arrangement, such as rhyme or rhythm. A motif is a recurring image, symbol, or idea that contributes to a poem’s meaning. Point of view and narrative techniques shape how a poem presents its subject."
+    },
+    {
+      "heading": "Composing poetry",
+      "body": "Choose a subject and purpose. Decide what feeling or idea you want to express. Select words and images that support it. Arrange lines and stanzas intentionally. Read the poem aloud and revise words or sounds that do not fit your meaning."
+    }
+  ],
+  "practice": [
+    {
+      "q": "A poem that tells a sequence of events is ____ poetry.",
+      "choices": [
+        "narrative",
+        "lyric",
+        "dramatic",
+        "informative"
+      ]
+    },
+    {
+      "q": "A poem that mainly expresses personal feelings is ____ poetry.",
+      "choices": [
+        "narrative",
+        "lyric",
+        "dramatic",
+        "expository"
+      ]
+    },
+    {
+      "q": "The attitude expressed by the speaker is the _____.",
+      "choices": [
+        "tone",
+        "mood",
+        "setting",
+        "plot"
+      ]
+    },
+    {
+      "q": "The feeling created in the reader is the _____.",
+      "choices": [
+        "mood",
+        "tone",
+        "diction",
+        "meter"
+      ]
+    }
+  ],
+  "task": "Compose an original 8–12-line poem for a family member or another person who is important to you. Choose a clear purpose and tone. Use at least one image or figure of speech. Add a short note identifying the type of poetry you attempted.",
+  "quiz": [
+    {
+      "question": "Which type of poetry tells a story?",
+      "options": [
+        "Narrative",
+        "Lyric",
+        "Dramatic",
+        "Free verse only"
+      ]
+    },
+    {
+      "question": "Which type of poetry focuses on personal feelings?",
+      "options": [
+        "Lyric",
+        "Narrative",
+        "Dramatic",
+        "Epic only"
+      ]
+    },
+    {
+      "question": "Which type presents a situation through a speaker or character?",
+      "options": [
+        "Dramatic",
+        "Lyric",
+        "Narrative",
+        "Informative"
+      ]
+    },
+    {
+      "question": "What is diction?",
+      "options": [
+        "The poet’s choice of words",
+        "The reader’s mood",
+        "The poem’s setting",
+        "The number of characters"
+      ]
+    },
+    {
+      "question": "Tone refers to the _____.",
+      "options": [
+        "speaker’s or poet’s attitude",
+        "reader’s emotional response",
+        "number of stanzas",
+        "story’s location"
+      ]
+    },
+    {
+      "question": "Mood refers to the _____.",
+      "options": [
+        "feeling created for the reader",
+        "author’s biography",
+        "poem’s line count",
+        "rhyme pattern only"
+      ]
+    },
+    {
+      "question": "A recurring image or idea in a poem may be a _____.",
+      "options": [
+        "motif",
+        "climax",
+        "resolution",
+        "antagonist"
+      ]
+    },
+    {
+      "question": "Who is the speaker?",
+      "options": [
+        "The voice that communicates the poem",
+        "Always the poet in real life",
+        "The reader",
+        "The title"
+      ]
+    }
+  ]
+}

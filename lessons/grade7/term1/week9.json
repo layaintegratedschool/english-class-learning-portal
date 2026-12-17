@@ -1,0 +1,142 @@
+{
+  "week": 9,
+  "title": "Revising Literary Texts for Coherence and Cohesion",
+  "overview": "This week develops the writing of an original short story through story mapping, plot sequencing, drafting, and improving coherence and cohesion. The lesson plan uses “We Filipinos Are Mild Drinkers” by Alejandro R. Roces as a reference text.",
+  "objectives": [
+    "Identify the stages of the writing process.",
+    "Use story elements to plan a short story.",
+    "Arrange events in a timeline.",
+    "Develop a coherent draft from planned events."
+  ],
+  "lessons": [
+    {
+      "heading": "The writing process",
+      "body": "Prewriting: choose a topic, purpose, audience, and ideas. Drafting: turn ideas into sentences and paragraphs. Revising: improve ideas, organization, details, and clarity. Editing: correct grammar, spelling, capitalization, and punctuation. Publishing: prepare and share the final work."
+    },
+    {
+      "heading": "Plan before drafting",
+      "body": "A story plan identifies the characters, setting, conflict, important events, climax, and resolution. Planning helps writers avoid events that feel disconnected."
+    },
+    {
+      "heading": "Constructing a timeline",
+      "body": "A timeline places story events in chronological order. Begin with the situation, add events that develop the problem, identify the turning point, and finish with the outcome. Use transition words such as first, next, later, after that, and finally."
+    },
+    {
+      "heading": "From timeline to paragraphs",
+      "body": "Turn each major timeline event into a scene or paragraph. Include actions, dialogue, and relevant details. Make sure each event connects logically to the next and contributes to the main conflict."
+    }
+  ],
+  "practice": [
+    {
+      "q": "Improving ideas and organization is called _____.",
+      "choices": [
+        "revising",
+        "editing",
+        "publishing",
+        "copying"
+      ]
+    },
+    {
+      "q": "Correcting spelling and punctuation is called _____.",
+      "choices": [
+        "editing",
+        "prewriting",
+        "drafting",
+        "brainstorming"
+      ]
+    },
+    {
+      "q": "A timeline arranges events in ____ order.",
+      "choices": [
+        "chronological",
+        "alphabetical",
+        "random",
+        "dictionary"
+      ]
+    },
+    {
+      "q": "The most intense turning point is the _____.",
+      "choices": [
+        "climax",
+        "setting",
+        "exposition",
+        "theme"
+      ]
+    }
+  ],
+  "task": "Plan an original short story using a timeline with at least six events. Label the exposition, rising action, climax, falling action, and resolution. Then draft the story using your timeline.",
+  "quiz": [
+    {
+      "question": "Which stage comes first in the writing process?",
+      "options": [
+        "Prewriting",
+        "Editing",
+        "Publishing",
+        "Revising"
+      ]
+    },
+    {
+      "question": "When does a writer produce the first version?",
+      "options": [
+        "Drafting",
+        "Publishing",
+        "Editing",
+        "Proofreading"
+      ]
+    },
+    {
+      "question": "Which stage improves ideas and organization?",
+      "options": [
+        "Revising",
+        "Editing",
+        "Publishing",
+        "Printing"
+      ]
+    },
+    {
+      "question": "Which stage corrects grammar, spelling, and punctuation?",
+      "options": [
+        "Editing",
+        "Prewriting",
+        "Drafting",
+        "Brainstorming"
+      ]
+    },
+    {
+      "question": "What does a timeline help a writer do?",
+      "options": [
+        "Arrange events in sequence",
+        "Choose font size only",
+        "Count characters’ names",
+        "Replace the story’s conflict"
+      ]
+    },
+    {
+      "question": "Which transition word signals the final event?",
+      "options": [
+        "Finally",
+        "Meanwhile",
+        "Earlier",
+        "Before"
+      ]
+    },
+    {
+      "question": "What is the climax?",
+      "options": [
+        "The turning point or most intense moment",
+        "The list of characters",
+        "The opening description only",
+        "The title"
+      ]
+    },
+    {
+      "question": "Why should events connect logically?",
+      "options": [
+        "To make the story coherent and easy to follow",
+        "To make the story longer at any cost",
+        "To remove the resolution",
+        "To avoid having characters"
+      ]
+    }
+  ]
+}

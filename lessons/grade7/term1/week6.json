@@ -1,0 +1,137 @@
+{
+  "week": 6,
+  "title": "Poetry: Literary Devices",
+  "overview": "Literary devices help poets create meaning, sound, emphasis, and imagery. Recognizing them helps readers explain how a poem affects its audience.",
+  "objectives": [
+    "Recognize common figures of speech and sound devices.",
+    "Explain how imagery and symbolism contribute to meaning.",
+    "Identify rhyme and rhythm patterns in selected lines.",
+    "Support interpretations with examples."
+  ],
+  "lessons": [
+    {
+      "heading": "Figures of speech",
+      "body": "A simile compares two unlike things using like or as. A metaphor compares directly. Personification gives human qualities to something nonhuman. Hyperbole is deliberate exaggeration for emphasis."
+    },
+    {
+      "heading": "Sound devices",
+      "body": "Alliteration repeats beginning consonant sounds in nearby words. Assonance repeats vowel sounds. Onomatopoeia uses words that imitate sounds, such as buzz or splash. Rhyme repeats similar ending sounds."
+    },
+    {
+      "heading": "Imagery and symbolism",
+      "body": "Imagery uses descriptive language that appeals to the senses: sight, sound, smell, taste, and touch. A symbol is an object, person, or image that represents a larger idea."
+    },
+    {
+      "heading": "Point of view and narrative techniques",
+      "body": "A poem may use first-, second-, or third-person point of view. Narrative techniques such as dialogue, imagery, and symbolism help present a speaker, situation, or sequence of events."
+    },
+    {
+      "heading": "Analyzing a device",
+      "body": "Do not stop after naming a device. Explain what words show it and what effect it creates. For example, repeated soft sounds may create a gentle mood, while a strong image may help readers picture a scene."
+    }
+  ],
+  "practice": [
+    {
+      "q": "“The bees buzzed by” uses _____.",
+      "choices": [
+        "onomatopoeia",
+        "metaphor",
+        "hyperbole",
+        "symbolism"
+      ]
+    },
+    {
+      "q": "“Peter Piper picked…” repeats beginning consonant sounds. This is _____.",
+      "choices": [
+        "alliteration",
+        "assonance",
+        "imagery",
+        "metaphor"
+      ]
+    },
+    {
+      "q": "A repeated vowel sound is called _____.",
+      "choices": [
+        "assonance",
+        "alliteration",
+        "rhyme",
+        "symbolism"
+      ]
+    },
+    {
+      "q": "A dove used to represent peace is an example of _____.",
+      "choices": [
+        "symbolism",
+        "hyperbole",
+        "onomatopoeia",
+        "meter"
+      ]
+    }
+  ],
+  "task": "Create a poetry one-pager. Include one example each of a figure of speech, a sound device, imagery, and symbolism. Label each and explain its effect in one sentence.",
+  "quiz": [
+    {
+      "question": "“I have told you a million times” is an example of _____.",
+      "options": [
+        "hyperbole",
+        "simile",
+        "assonance",
+        "alliteration"
+      ]
+    },
+    {
+      "question": "“The stars winked at us” uses _____.",
+      "options": [
+        "personification",
+        "onomatopoeia",
+        "rhyme",
+        "assonance"
+      ]
+    },
+    {
+      "question": "The repetition of beginning consonant sounds is _____.",
+      "options": [
+        "alliteration",
+        "assonance",
+        "imagery",
+        "symbolism"
+      ]
+    },
+    {
+      "question": "The repetition of vowel sounds is _____.",
+      "options": [
+        "assonance",
+        "alliteration",
+        "hyperbole",
+        "metaphor"
+      ]
+    },
+    {
+      "question": "A word that imitates a sound is _____.",
+      "options": [
+        "onomatopoeia",
+        "symbolism",
+        "simile",
+        "personification"
+      ]
+    },
+    {
+      "question": "Language that appeals to the senses creates _____.",
+      "options": [
+        "imagery",
+        "plot",
+        "conflict",
+        "point of view"
+      ]
+    },
+    {
+      "question": "An object that represents a larger idea is a _____.",
+      "options": [
+        "symbol",
+        "stanza",
+        "line",
+        "rhyme scheme"
+      ]
+    }
+  ]
+}
