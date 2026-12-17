@@ -195,8 +195,47 @@
     const pending = getPendingSubmissions().filter(item => item.id !== id);
     localStorage.setItem(PENDING_RESULTS_KEY, JSON.stringify(pending));
   }
+
+  async function hasAlreadySubmittedQuiz(quizId) {
+    if (!currentUser) return false;
+
+    const localKey = "laya_quiz_completed_" + currentUser.id + "_" + quizId;
+    if (localStorage.getItem(localKey) === "true") return true;
+
+    const pending = getPendingSubmissions();
+    const hasPending = pending.some(item =>
+      item.student_id === currentUser.id && item.quiz_id === quizId
+    );
+    if (hasPending) {
+      localStorage.setItem(localKey, "true");
+      return true;
+    }
+
+    // Offline devices cannot check submissions made on another device.
+    // The database trigger remains authoritative when the result syncs.
+    if (!navigator.onLine) return false;
+
+    const { data, error } = await supabaseClient
+      .from("quiz_results")
+      .select("id")
+      .eq("student_id", currentUser.id)
+      .eq("quiz_id", quizId)
+      .limit(1);
+
+    if (error) {
+      throw new Error("Unable to verify your previous submission. Please reconnect and try again.");
+    }
+
+    if (data && data.length > 0) {
+      localStorage.setItem(localKey, "true");
+      return true;
+    }
+    return false;
+  }
+
   async function syncPendingResults() {
-    if (!navigator.onLine || !currentUser || !currentStudentProfile) return;
+    const syncResult = { duplicateRejected: false };
+    if (!navigator.onLine || !currentUser || !currentStudentProfile) return syncResult;
     const pending = getPendingSubmissions().filter(item => item.student_id === currentUser.id);
     for (const item of pending) {
       // Older locally saved submissions may not yet contain term/week/answer fields.
@@ -225,8 +264,21 @@
         grade_level: item.grade_level,
         total_items: totalQuestions
       }]);
-      if (!error || error.code === "23505") {
+      if (!error) {
         removePendingSubmission(item.id);
+        localStorage.setItem(
+          "laya_quiz_completed_" + item.student_id + "_" + item.quiz_id,
+          "true"
+        );
+      } else if (error.code === "23505" && /already submitted/i.test(error.message || "")) {
+        removePendingSubmission(item.id);
+        localStorage.setItem(
+          "laya_quiz_completed_" + item.student_id + "_" + item.quiz_id,
+          "true"
+        );
+        syncResult.duplicateRejected = true;
+        const note = document.getElementById("quizSyncNote");
+        if (note) note.textContent = "This quiz was already submitted on another device. The one-attempt rule prevented another result from being recorded.";
       } else {
         const note = document.getElementById("quizSyncNote");
         if (note) note.textContent = "Sync failed: " + error.message;
@@ -234,6 +286,7 @@
         break;
       }
     }
+    return syncResult;
   }
 
   // Student-facing Grade 7 Term 1 lesson content. Correct answers are not included here.
@@ -299,7 +352,7 @@
     weeksView.classList.remove("hidden");
   }
 
-  function renderLesson(lesson, termNumber, weekNumber) {
+  function renderLesson(lesson, termNumber, weekNumber, quizState = "available") {
     const objectives = lesson.objectives.map(item => "<li>" + escapeHTML(item) + "</li>").join("");
     const discussions = lesson.lessons.map(item =>
       '<section class="lesson-section"><h3>' + escapeHTML(item.heading) +
@@ -348,10 +401,45 @@
       '<p class="sync-note" id="quizSyncNote">Your score is saved on this device first. It will sync to the administrator when internet access is available.</p></section>' +
       '<p class="note">Reading reminder: Use the complete literary text or poem provided by your teacher. The portal provides lesson guidance and does not reproduce complete copyrighted works.</p>';
 
+    if (quizState === "submitted" || quizState === "unverified") {
+      const quizForm = document.getElementById("weeklyQuizForm");
+      const quizSection = quizForm.closest(".lesson-section");
+      if (quizState === "submitted") {
+        quizSection.innerHTML =
+          '<h3>Weekly Knowledge Check</h3>' +
+          '<div class="lesson-banner"><p>You have already submitted this quiz. Only one attempt is allowed. Your first accepted score is your official result.</p></div>';
+      } else {
+        quizSection.innerHTML =
+          '<h3>Weekly Knowledge Check</h3>' +
+          '<p>We could not verify whether this quiz has already been submitted. Connect to the internet and reopen this week before attempting it.</p>';
+      }
+      return;
+    }
+
     document.getElementById("weeklyQuizForm").addEventListener("submit", async (event) => {
       event.preventDefault();
       const form = event.currentTarget;
       if (form.dataset.submitted === "true") return;
+      const submitButton = document.getElementById("submitQuizButton");
+      submitButton.disabled = true;
+      submitButton.textContent = "Checking submission...";
+
+      try {
+        if (await hasAlreadySubmittedQuiz(quizId)) {
+          form.dataset.submitted = "true";
+          form.querySelectorAll("input").forEach(input => input.disabled = true);
+          submitButton.textContent = "Already Submitted";
+          document.getElementById("quizResult").innerHTML =
+            '<div class="quiz-result"><p>You have already submitted this quiz. Only one attempt is allowed.</p></div>';
+          return;
+        }
+      } catch (error) {
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit Answers";
+        document.getElementById("quizSyncNote").textContent = error.message;
+        return;
+      }
+
       const answers = [];
       let score = 0;
       lesson.quiz.forEach((item, index) => {
@@ -367,7 +455,6 @@
       });
       form.dataset.submitted = "true";
       form.querySelectorAll("input").forEach(input => input.disabled = true);
-      const submitButton = document.getElementById("submitQuizButton");
       submitButton.disabled = true;
       submitButton.textContent = "Quiz Submitted";
       const resultBox = document.getElementById("quizResult");
@@ -401,26 +488,44 @@
           "Your score was checked, but no signed-in student session was found. Please reconnect and sign in before taking another quiz.";
         return;
       }
+      localStorage.setItem(
+        "laya_quiz_completed_" + currentUser.id + "_" + quizId,
+        "true"
+      );
       savePendingSubmission(submission);
       document.getElementById("quizSyncNote").textContent = navigator.onLine
         ? "Your score is saved on this device. Syncing it to the administrator…"
         : "Your score is saved on this device. It will sync automatically when internet access returns.";
-      await syncPendingResults();
+      const syncResult = await syncPendingResults();
       const pending = getPendingSubmissions().some(item => item.id === submission.id);
-      document.getElementById("quizSyncNote").textContent = pending
-        ? "Saved on this device. Waiting for an internet connection to sync with the administrator."
-        : "Your score has been synced to the administrator's results dashboard.";
+      if (syncResult?.duplicateRejected) {
+        document.getElementById("quizSyncNote").textContent =
+          "This quiz was already submitted on another device. The one-attempt rule prevented another result from being recorded.";
+      } else {
+        document.getElementById("quizSyncNote").textContent = pending
+          ? "Saved on this device. Waiting for an internet connection to sync with the administrator."
+          : "Your score has been synced to the administrator's results dashboard.";
+      }
     });
   }
 
-  function openWeek(termNumber, weekNumber) {
+  async function openWeek(termNumber, weekNumber) {
     document.getElementById("weekDetailTitle").textContent =
       "TERM " + termNumber + " — WEEK " + weekNumber;
 
     if (currentGradeLevel === "Grade 7" && Number(termNumber) === 1) {
       const lesson = GRADE7_TERM1.find(item => item.week === weekNumber);
       if (lesson) {
-        renderLesson(lesson, termNumber, weekNumber);
+        const gradeSlug = String(currentGradeLevel || "Grade").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        const quizId = gradeSlug + "-term-" + Number(termNumber) + "-week-" + Number(weekNumber);
+        let quizState = "available";
+        try {
+          if (await hasAlreadySubmittedQuiz(quizId)) quizState = "submitted";
+        } catch (error) {
+          console.error("Quiz attempt verification failed:", error);
+          quizState = "unverified";
+        }
+        renderLesson(lesson, termNumber, weekNumber, quizState);
       } else {
         lessonContent.innerHTML = "<p>Learning materials for this week are not available yet.</p>";
       }
