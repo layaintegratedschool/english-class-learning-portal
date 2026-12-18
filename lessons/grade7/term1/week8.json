@@ -1,146 +1,227 @@
 {
   "week": 8,
-  "title": "Purpose and Features of Poetry",
-  "overview": "Poetry may be narrative, lyric, or dramatic. Poems also use structural elements such as speaker, character, plot, setting, conflict, rhyme, meter, diction, tone, mood, and figures of speech.",
+  "title": "Types and Structure of Poetry",
+  "overview": "Poems can tell stories, express feelings, or present dramatic situations. Learn the three main types of poetry and the structure elements that help create meaning.",
   "objectives": [
-    "Distinguish narrative, lyric, and dramatic poetry.",
-    "Identify structural and language features of poetry.",
-    "Analyze selected poem excerpts using evidence.",
-    "Compose a poem for a family member or another meaningful person."
+    "Identify narrative, lyric, and dramatic poetry and explain their purposes.",
+    "Describe important structure elements found in poems.",
+    "Use evidence from a poem to identify its structure elements.",
+    "Apply poetic structure when composing and revising an original poem."
   ],
   "lessons": [
     {
-      "heading": "Three types of poetry",
-      "body": "Narrative poetry tells a story and often includes characters and events. Lyric poetry expresses personal feelings or thoughts. Dramatic poetry presents a situation through a speaker or character, often in a dramatic voice."
+      "heading": "1. Three main types of poetry",
+      "body": "Poetry is a form of literature that uses carefully chosen words, lines, sound, and imagery to communicate ideas and feelings. Poems may tell a story, express personal emotions, or present a situation through a speaker. The three types discussed in this lesson are narrative, lyric, and dramatic poetry."
     },
     {
-      "heading": "Structural elements",
-      "body": "Some poems include characters, setting, plot, and conflict, especially narrative and dramatic poems. The speaker is the voice that communicates the poem. The speaker is not automatically the poet."
+      "heading": "2. Narrative poetry",
+      "body": "Narrative poetry tells a story. It usually has characters, a setting, and a sequence of events called a plot. It may include a problem or conflict that the characters face. A ballad is a type of narrative poem that often tells a story in a musical or song-like way. For example, a poem about a traveler who leaves home, faces difficulties, and returns has a narrative structure because events unfold like a story."
     },
     {
-      "heading": "Language and sound",
-      "body": "Diction means word choice. Tone is the speaker’s or poet’s attitude toward the subject. Mood is the feeling created for the reader. Style is the distinctive way ideas are expressed. Rhyme and meter create sound patterns; figures of speech and imagery deepen meaning."
+      "heading": "3. Lyric poetry",
+      "body": "Lyric poetry expresses the speaker’s personal thoughts, feelings, or emotions. It often focuses on one experience or idea, such as love, sadness, hope, or appreciation. Lyric poems commonly use imagery, rhythm, and figurative language to make feelings clear to readers. Sonnets and many poems about love or nature are examples of lyric poetry. Unlike narrative poetry, lyric poetry does not need to tell a complete story."
     },
     {
-      "heading": "Patterns and motifs",
-      "body": "A pattern is a repeated arrangement, such as rhyme or rhythm. A motif is a recurring image, symbol, or idea that contributes to a poem’s meaning. Point of view and narrative techniques shape how a poem presents its subject."
+      "heading": "4. Dramatic poetry",
+      "body": "Dramatic poetry presents a situation through the words of a character or speaker. It may use dialogue, or a monologue in which one character speaks at length. It often reveals strong emotions, decisions, or conflict. A dramatic monologue is a poem in which one speaker addresses a listener and reveals the speaker’s thoughts or personality. A scene from a Senakulo can also show dramatic features because characters speak and act out a situation."
     },
     {
-      "heading": "Composing poetry",
-      "body": "Choose a subject and purpose. Decide what feeling or idea you want to express. Select words and images that support it. Arrange lines and stanzas intentionally. Read the poem aloud and revise words or sounds that do not fit your meaning."
+      "heading": "5. Conflict, character, and plot",
+      "body": "Conflict is the struggle between opposing forces, such as a person versus another person, society, nature, or an inner problem. A character is a person or voice presented in the poem. Characterization is how the writer shows a character’s personality through words, actions, thoughts, and reactions. Plot is the sequence of events in a narrative poem. These elements help readers understand what happens and why it matters."
+    },
+    {
+      "heading": "6. Rhyme, meter, and diction",
+      "body": "Rhyme is the repetition of similar sounds, often at the ends of lines; for example, “light” and “night.” Meter is the pattern of stressed and unstressed syllables that creates a poem’s rhythm. Diction means the poet’s choice of words. A poet may choose simple, formal, emotional, or descriptive words to create a particular effect. Read a poem aloud to notice its sound and rhythm."
+    },
+    {
+      "heading": "7. Tone, mood, style, patterns, and motifs",
+      "body": "Tone is the poet’s attitude toward the subject, such as joyful, serious, angry, or hopeful. Mood is the feeling or atmosphere created for the reader, such as peaceful, tense, or gloomy. Style is the writer’s distinctive way of using language and structure. A pattern is a repeated feature, such as a rhyme or rhythm pattern. A motif is a recurring image, symbol, or idea that helps develop the poem’s message."
+    },
+    {
+      "heading": "8. Figures of speech, sound devices, and point of view",
+      "body": "Figures of speech use imaginative language. A simile compares using “like” or “as”; a metaphor describes one thing as another; personification gives human qualities to something nonhuman. Sound devices create musical effects: alliteration repeats beginning consonant sounds, assonance repeats vowel sounds, and onomatopoeia uses words that imitate sounds, such as “buzz.” Point of view tells whose perspective is presented: first person uses I or we, second person uses you, and third person uses he, she, or they. Poems may also use dialogue, imagery, and symbolism to communicate meaning."
+    },
+    {
+      "heading": "9. How to analyze a poem",
+      "body": "Read the poem more than once. First, identify what it is mainly about. Next, decide whether it is narrative, lyric, or dramatic by looking for a story, personal feelings, or a character’s speech. Then look for structure elements such as conflict, characters, rhyme, diction, tone, mood, imagery, and point of view. Finally, cite a word, line, or detail as evidence and explain what it shows. Do not simply name an element—connect it to the poem’s meaning."
+    },
+    {
+      "heading": "10. Using structure when writing a poem",
+      "body": "When composing a poem, begin with a subject or message. Decide whether you want to tell a story, express a feeling, or present a character’s situation. Choose words that fit your purpose and consider using imagery, rhyme, rhythm, or figures of speech. Read your draft aloud, check whether the ideas are clear, and revise words or lines that do not support your message. A poem does not need to rhyme, but its structure should help communicate its meaning."
     }
   ],
   "practice": [
     {
-      "q": "A poem that tells a sequence of events is ____ poetry.",
+      "q": "A poem that tells about a character's journey and events is usually _____.",
       "choices": [
-        "narrative",
-        "lyric",
-        "dramatic",
-        "informative"
+        "narrative poetry",
+        "lyric poetry",
+        "dramatic poetry",
+        "a dictionary"
       ]
     },
     {
-      "q": "A poem that mainly expresses personal feelings is ____ poetry.",
+      "q": "A poem that mainly expresses the speaker's feelings about love is likely _____.",
       "choices": [
-        "narrative",
-        "lyric",
-        "dramatic",
-        "expository"
+        "lyric poetry",
+        "narrative poetry",
+        "dramatic poetry",
+        "a news report"
       ]
     },
     {
-      "q": "The attitude expressed by the speaker is the _____.",
+      "q": "The struggle between opposing forces is called _____.",
+      "choices": [
+        "conflict",
+        "diction",
+        "meter",
+        "mood"
+      ]
+    },
+    {
+      "q": "The repetition of similar sounds at the ends of lines is _____.",
+      "choices": [
+        "rhyme",
+        "plot",
+        "tone",
+        "characterization"
+      ]
+    },
+    {
+      "q": "The poet's attitude toward the subject is the _____.",
       "choices": [
         "tone",
         "mood",
         "setting",
-        "plot"
+        "meter"
       ]
     },
     {
-      "q": "The feeling created in the reader is the _____.",
+      "q": "The feeling or atmosphere experienced by the reader is the _____.",
       "choices": [
         "mood",
-        "tone",
         "diction",
-        "meter"
+        "plot",
+        "point of view"
+      ]
+    },
+    {
+      "q": "Words such as 'buzz' and 'clang' are examples of _____.",
+      "choices": [
+        "onomatopoeia",
+        "metaphor",
+        "assonance",
+        "personification"
+      ]
+    },
+    {
+      "q": "The poet's choice of words is called _____.",
+      "choices": [
+        "diction",
+        "conflict",
+        "meter",
+        "motif"
       ]
     }
   ],
-  "task": "Compose an original 8–12-line poem for a family member or another person who is important to you. Choose a clear purpose and tone. Use at least one image or figure of speech. Add a short note identifying the type of poetry you attempted.",
+  "task": "Write a short poem of 6–10 lines for a family member or someone important to you. Choose a clear feeling or message. Use at least two poetic elements, such as imagery, rhyme, a figure of speech, or a clear point of view. Give your poem a title, then revise it so the words and structure support your message.",
   "quiz": [
     {
-      "question": "Which type of poetry tells a story?",
+      "question": "Which type of poetry mainly tells a story?",
       "options": [
-        "Narrative",
-        "Lyric",
-        "Dramatic",
+        "Narrative poetry",
+        "Lyric poetry",
+        "Dramatic poetry",
         "Free verse only"
       ]
     },
     {
-      "question": "Which type of poetry focuses on personal feelings?",
+      "question": "Which type of poetry focuses mainly on personal thoughts and emotions?",
       "options": [
-        "Lyric",
-        "Narrative",
-        "Dramatic",
-        "Epic only"
+        "Lyric poetry",
+        "Narrative poetry",
+        "Dramatic poetry",
+        "A play script"
       ]
     },
     {
-      "question": "Which type presents a situation through a speaker or character?",
+      "question": "A poem presented through a character's speech or dialogue is likely _____.",
       "options": [
-        "Dramatic",
-        "Lyric",
-        "Narrative",
-        "Informative"
+        "dramatic poetry",
+        "lyric poetry",
+        "narrative poetry",
+        "a factual report"
       ]
     },
     {
-      "question": "What is diction?",
+      "question": "What is conflict in a poem?",
       "options": [
-        "The poet’s choice of words",
-        "The reader’s mood",
-        "The poem’s setting",
-        "The number of characters"
+        "A struggle between opposing forces",
+        "The poet's choice of words",
+        "The repeated end sounds",
+        "The feeling of the reader"
       ]
     },
     {
-      "question": "Tone refers to the _____.",
+      "question": "What does plot refer to?",
       "options": [
-        "speaker’s or poet’s attitude",
-        "reader’s emotional response",
-        "number of stanzas",
-        "story’s location"
+        "The sequence of events",
+        "The poet's attitude",
+        "The poem's sound pattern",
+        "The reader's feelings"
       ]
     },
     {
-      "question": "Mood refers to the _____.",
+      "question": "Which statement correctly describes meter?",
       "options": [
-        "feeling created for the reader",
-        "author’s biography",
-        "poem’s line count",
-        "rhyme pattern only"
+        "A pattern of stressed and unstressed syllables",
+        "The repetition of end sounds",
+        "The poet's choice of words",
+        "The speaker's point of view"
       ]
     },
     {
-      "question": "A recurring image or idea in a poem may be a _____.",
+      "question": "The poet's attitude toward the subject is called _____.",
+      "options": [
+        "tone",
+        "mood",
+        "motif",
+        "setting"
+      ]
+    },
+    {
+      "question": "Which device gives human qualities to something nonhuman?",
+      "options": [
+        "personification",
+        "alliteration",
+        "rhyme",
+        "assonance"
+      ]
+    },
+    {
+      "question": "A repeated image, symbol, or idea in a poem is a _____.",
       "options": [
         "motif",
-        "climax",
-        "resolution",
-        "antagonist"
+        "meter",
+        "conflict",
+        "character"
       ]
     },
     {
-      "question": "Who is the speaker?",
+      "question": "Why should a writer revise a poem?",
       "options": [
-        "The voice that communicates the poem",
-        "Always the poet in real life",
-        "The reader",
-        "The title"
+        "To make its language, structure, and message clearer",
+        "To remove every poetic element",
+        "To make every line the same length",
+        "To avoid expressing an idea"
       ]
+    }
+  ],
+  "illustrations": [
+    {
+      "src": "week8-poetry-types-and-structure.png",
+      "alt": "Infographic showing narrative, lyric, and dramatic poetry and key poem structure elements.",
+      "caption": "Three types of poetry and important structure elements to notice when reading and writing poems."
     }
   ]
 }
