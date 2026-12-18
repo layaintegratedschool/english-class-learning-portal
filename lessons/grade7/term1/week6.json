@@ -9,36 +9,39 @@
     "Use words or lines from a poem as evidence when explaining a literary device.",
     "Collaborate in a poetry one-pager and communicate an interpretation clearly."
   ],
-  "illustrations": {
-    "src": "week6-literary-devices.jpg",
-    "alt": "Colorful infographic explaining imagery, simile, metaphor, personification, symbolism, rhyme, tone, mood, alliteration, hyperbole, onomatopoeia, and rhyme schemes.",
-    "caption": "Literary devices are the tools poets use to bring ideas, sounds, and feelings to life."
-  },
+  "illustrations": [
+    {
+      "src": "week6-literary-devices.jpg",
+      "alt": "Infographic explaining imagery, simile, metaphor, personification, symbolism, rhyme, tone, mood, alliteration, hyperbole, onomatopoeia, and rhyme schemes.",
+      "caption": "Literary devices are the tools poets use to bring ideas, sounds, and feelings to life."
+    }
+  ],
   "lessons": [
     {
-      "title": "Session 1: What Are Literary Devices?",
-      "content": "Literary devices are special techniques writers use to make a text more vivid, meaningful, and interesting. In poetry, they help readers imagine scenes, notice sounds, and understand feelings or ideas. Begin by recalling the previous lesson on poetry. Complete these reflection prompts: “My best moment…,” “I could do a little better here…,” and “Next time I will….” Then unscramble the words: YERAGMI (imagery), NTOE (tone), DOOM (mood), HRYEM (rhyme), and MILISE (simile). Imagery uses descriptive details that appeal to the senses. Tone is the writer's attitude toward the subject. Mood is the emotional atmosphere experienced by the reader. Rhyme is the repetition of similar sounds. A simile compares two unlike things using like or as. Literary devices help poems communicate more than their literal words."
+      "heading": "Session 1: What Are Literary Devices?",
+      "body": "Literary devices are special techniques writers use to make a text more vivid, meaningful, and interesting. In poetry, they help readers imagine scenes, notice sounds, and understand feelings or ideas. Begin by recalling the previous lesson on poetry. Complete these reflection prompts: “My best moment…,” “I could do a little better here…,” and “Next time I will….” Then unscramble the words: YERAGMI (imagery), NTOE (tone), DOOM (mood), HRYEM (rhyme), and MILISE (simile). Imagery uses descriptive details that appeal to the senses. Tone is the writer's attitude toward the subject. Mood is the emotional atmosphere experienced by the reader. Rhyme is the repetition of similar sounds. A simile compares two unlike things using like or as. Literary devices help poems communicate more than their literal words."
     },
     {
-      "title": "Session 2: Common Literary Devices and Sound Patterns",
-      "content": "Study these devices and notice the clues in each example. Imagery: descriptive language that appeals to the senses, such as “The scent of fresh rain rested on the earth.” Simile: comparison using like or as, such as “Her smile was as bright as the sun.” Metaphor: direct comparison without like or as, such as “Time is a thief.” Personification: giving human qualities to non-human things, such as “The wind whispered through the trees.” Symbolism: an object or image represents a deeper idea; a dove may represent peace, a red rose love, and a rainbow hope. Rhyme: similar sounds, often at line endings. Common rhyme schemes include AABB, ABAB, and ABCB. Tone is the writer's attitude and may be playful, serious, nostalgic, melancholic, sarcastic, hopeful, or reflective. Mood is the feeling created for readers. Alliteration repeats initial consonant sounds, as in “Peter Piper picked…” Hyperbole is deliberate exaggeration, as in “I have told you a million times.” Onomatopoeia uses words that imitate sounds, such as buzz, bang, and splash. After the discussion, identify the device in sample lines and explain the clue that helped you."
+      "heading": "Session 2: Common Literary Devices and Sound Patterns",
+      "body": "Study these devices and notice the clues in each example. Imagery: descriptive language that appeals to the senses, such as “The scent of fresh rain rested on the earth.” Simile: comparison using like or as, such as “Her smile was as bright as the sun.” Metaphor: direct comparison without like or as, such as “Time is a thief.” Personification: giving human qualities to non-human things, such as “The wind whispered through the trees.” Symbolism: an object or image represents a deeper idea; a dove may represent peace, a red rose love, and a rainbow hope. Rhyme: similar sounds, often at line endings. Common rhyme schemes include AABB, ABAB, and ABCB. Tone is the writer's attitude and may be playful, serious, nostalgic, melancholic, sarcastic, hopeful, or reflective. Mood is the feeling created for readers. Alliteration repeats initial consonant sounds, as in “Peter Piper picked…” Hyperbole is deliberate exaggeration, as in “I have told you a million times.” Onomatopoeia uses words that imitate sounds, such as buzz, bang, and splash. After the discussion, identify the device in sample lines and explain the clue that helped you."
     },
     {
-      "title": "Session 3: Reading Closely and Interpreting a Poem",
-      "content": "Poetry can be approached like a treasure island: readers look carefully for meaningful words, sounds, and images. Work with a partner on the poem excerpts provided by the teacher. Discuss the speaker's condition or situation, how the speaker describes God, the sound device in the indicated lines, the qualities or gifts described, and the effect of the poem's line arrangement and sounds. Use only the excerpt supplied by the teacher; do not assume that one device explains the entire poem. Support each response with a word, phrase, or line from the excerpt. Share one answer with the class. Listen respectfully because readers may notice different details, but interpretations should be supported by textual evidence."
+      "heading": "Session 3: Reading Closely and Interpreting a Poem",
+      "body": "Poetry can be approached like a treasure island: readers look carefully for meaningful words, sounds, and images. Work with a partner on the poem excerpts provided by the teacher. Discuss the speaker's condition or situation, how the speaker describes God, the sound device in the indicated lines, the qualities or gifts described, and the effect of the poem's line arrangement and sounds. Use only the excerpt supplied by the teacher; do not assume that one device explains the entire poem. Support each response with a word, phrase, or line from the excerpt. Share one answer with the class. Listen respectfully because readers may notice different details, but interpretations should be supported by textual evidence."
     },
     {
-      "title": "Session 4: Poetry One-Pager and Gallery Walk",
-      "content": "In groups, create a poetry one-pager on manila paper using the poem or excerpt assigned by the teacher. Read it carefully. Identify literary devices such as imagery, simile, metaphor, personification, symbolism, rhyme, tone, mood, alliteration, hyperbole, and onomatopoeia. Write a short explanation of each device you identify and include the exact clue from the assigned text. Add illustrations that help communicate the poem's meaning. Make sure every group member has a task. Display the finished one-pagers for a gallery walk. Visit other groups' work and leave constructive feedback. During processing, discuss which device was easiest to identify, how illustrations helped explain meaning, and which peer comment improved your understanding."
+      "heading": "Session 4: Poetry One-Pager and Gallery Walk",
+      "body": "In groups, create a poetry one-pager on manila paper using the poem or excerpt assigned by the teacher. Read it carefully. Identify literary devices such as imagery, simile, metaphor, personification, symbolism, rhyme, tone, mood, alliteration, hyperbole, and onomatopoeia. Write a short explanation of each device you identify and include the exact clue from the assigned text. Add illustrations that help communicate the poem's meaning. Make sure every group member has a task. Display the finished one-pagers for a gallery walk. Visit other groups' work and leave constructive feedback. During processing, discuss which device was easiest to identify, how illustrations helped explain meaning, and which peer comment improved your understanding."
     },
     {
-      "title": "Session 5: Review and Assessment",
-      "content": "Review the difference between tone and mood and recall examples of simile, metaphor, alliteration, and personification. Read every assessment direction carefully. Complete the 15-item True-or-False assessment on literary devices. After checking your work, complete the Takeoff Ticket: (1) Rocketing Reflections—write three things you learned; (2) Cosmic Curiosities—list two things you want to learn more about; and (3) Interstellar Inquiry—write one question you still have. Use your responses to identify which literary devices you understand well and which ones need more practice."
+      "heading": "Session 5: Review and Assessment",
+      "body": "Review the difference between tone and mood and recall examples of simile, metaphor, alliteration, and personification. Read every assessment direction carefully. Complete the 15-item True-or-False assessment on literary devices. After checking your work, complete the Takeoff Ticket: (1) Rocketing Reflections—write three things you learned; (2) Cosmic Curiosities—list two things you want to learn more about; and (3) Interstellar Inquiry—write one question you still have. Use your responses to identify which literary devices you understand well and which ones need more practice."
     }
   ],
   "practice": [
     {
       "q": "Which literary device uses descriptive details that appeal to the senses?",
+      "a": "Imagery",
       "choices": [
         "Imagery",
         "Hyperbole",
@@ -48,6 +51,7 @@
     },
     {
       "q": "“Her voice was as soft as a feather.” Which device is used?",
+      "a": "Simile",
       "choices": [
         "Simile",
         "Metaphor",
@@ -57,6 +61,7 @@
     },
     {
       "q": "“The classroom was a zoo.” Which device is used?",
+      "a": "Metaphor",
       "choices": [
         "Metaphor",
         "Simile",
@@ -66,6 +71,7 @@
     },
     {
       "q": "“The leaves danced in the wind.” Which device gives human action to something non-human?",
+      "a": "Personification",
       "choices": [
         "Personification",
         "Hyperbole",
@@ -75,6 +81,7 @@
     },
     {
       "q": "A dove used to represent peace is an example of:",
+      "a": "Symbolism",
       "choices": [
         "Symbolism",
         "Onomatopoeia",
@@ -84,6 +91,7 @@
     },
     {
       "q": "Which device repeats initial consonant sounds in nearby words?",
+      "a": "Alliteration",
       "choices": [
         "Alliteration",
         "Assonance",
@@ -93,6 +101,7 @@
     },
     {
       "q": "“The bees buzzed near the flowers.” Which device imitates a sound?",
+      "a": "Onomatopoeia",
       "choices": [
         "Onomatopoeia",
         "Symbolism",
@@ -102,6 +111,7 @@
     },
     {
       "q": "What is the difference between tone and mood?",
+      "a": "Tone is the writer's attitude; mood is the feeling created for the reader.",
       "choices": [
         "Tone is the writer's attitude; mood is the feeling created for the reader.",
         "Tone is the poem's rhyme scheme; mood is its number of lines.",
@@ -112,77 +122,69 @@
   ],
   "task": "Create a poetry one-pager based on the poem or excerpt assigned by your teacher. Include at least three literary devices, quote or identify the words that provide evidence, explain the effect of each device, and add illustrations that support the poem's meaning. Participate in the gallery walk and use feedback to improve your explanations.",
   "quiz": [
-    {
-      "question": "“I have told you a million times.” Which literary device is used?",
-      "options": [
-        "Hyperbole",
-        "Simile",
-        "Symbolism",
-        "Rhyme"
-      ]
-    },
-    {
-      "question": "“The stars winked at us.” Which literary device is used?",
-      "options": [
-        "Personification",
-        "Alliteration",
-        "Onomatopoeia",
-        "Imagery"
-      ]
-    },
-    {
-      "question": "“Bright birds bounced beyond the bridge.” Which sound device is used?",
-      "options": [
-        "Alliteration",
-        "Metaphor",
-        "Mood",
-        "Symbolism"
-      ]
-    },
-    {
-      "question": "Which statement best defines mood in poetry?",
-      "options": [
-        "The emotional atmosphere or feeling experienced by the reader",
-        "The writer's attitude toward the subject",
-        "The pattern of end rhymes",
-        "The number of stanzas"
-      ]
-    },
-    {
-      "question": "Which statement best defines tone?",
-      "options": [
-        "The writer's attitude toward the subject or poem",
-        "The reader's emotional response",
-        "A repeated sound at the end of lines",
-        "A comparison using like or as"
-      ]
-    },
-    {
-      "question": "“The rain tapped on the roof.” Which device is most clearly shown by the word tapped?",
-      "options": [
-        "Onomatopoeia",
-        "Hyperbole",
-        "Metaphor",
-        "Symbolism"
-      ]
-    },
-    {
-      "question": "What should a reader do when explaining a literary device in a poem?",
-      "options": [
-        "Point to a word or line as evidence and explain its effect",
-        "Guess based only on the title",
-        "List devices without explaining them",
-        "Copy another reader's interpretation without checking the text"
-      ]
-    },
-    {
-      "question": "Which rhyme scheme follows the pattern first line with second, third line with fourth?",
-      "options": [
-        "AABB",
-        "ABAB",
-        "ABCB",
-        "ABBA"
-      ]
-    }
+    [
+      "“I have told you a million times.” Which literary device is used?",
+      "Hyperbole",
+      "Simile",
+      "Symbolism",
+      "Rhyme",
+      0
+    ],
+    [
+      "“The stars winked at us.” Which literary device is used?",
+      "Personification",
+      "Alliteration",
+      "Onomatopoeia",
+      "Imagery",
+      0
+    ],
+    [
+      "“Bright birds bounced beyond the bridge.” Which sound device is used?",
+      "Alliteration",
+      "Metaphor",
+      "Mood",
+      "Symbolism",
+      0
+    ],
+    [
+      "Which statement best defines mood in poetry?",
+      "The emotional atmosphere or feeling experienced by the reader",
+      "The writer's attitude toward the subject",
+      "The pattern of end rhymes",
+      "The number of stanzas",
+      0
+    ],
+    [
+      "Which statement best defines tone?",
+      "The writer's attitude toward the subject or poem",
+      "The reader's emotional response",
+      "A repeated sound at the end of lines",
+      "A comparison using like or as",
+      0
+    ],
+    [
+      "“The rain tapped on the roof.” Which device is most clearly shown by the word tapped?",
+      "Onomatopoeia",
+      "Hyperbole",
+      "Metaphor",
+      "Symbolism",
+      0
+    ],
+    [
+      "What should a reader do when explaining a literary device in a poem?",
+      "Point to a word or line as evidence and explain its effect",
+      "Guess based only on the title",
+      "List devices without explaining them",
+      "Copy another reader's interpretation without checking the text",
+      0
+    ],
+    [
+      "Which rhyme scheme follows the pattern first line with second, third line with fourth?",
+      "AABB",
+      "ABAB",
+      "ABCB",
+      "ABBA",
+      0
+    ]
   ]
 }
