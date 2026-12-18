@@ -1,124 +1,224 @@
 {
   "week": 10,
   "title": "Publishing an Original Literary Text",
-  "overview": "Publishing is the final stage of the writing process. Writers prepare a polished version, check that it meets its purpose and audience needs, and choose an appropriate way to share it.",
+  "overview": "Publishing is the final step in the writing process. It allows writers to share their finished stories with readers. In this lesson, learn different ways to publish, how to adapt a story into another form, and how stories can express identity, culture, and experiences.",
   "objectives": [
-    "Review the stages of the writing process.",
-    "Revise and edit a completed literary text.",
-    "Apply a checklist or rubric to improve a draft.",
-    "Publish and present an original literary text."
+    "Explain the meaning and importance of publishing an original literary text.",
+    "Identify different print and digital ways of sharing written work.",
+    "Explain how a story can be presented in another form while keeping its main message.",
+    "Prepare and present a clear, complete, and polished original literary text.",
+    "Recognize how stories communicate personal identity, culture, community, and values."
   ],
   "lessons": [
     {
-      "heading": "What publishing means",
-      "body": "Publishing means preparing a final version of a text and making it available to readers. It may be shared as a printed page, class booklet, reading presentation, or digital document."
+      "heading": "1. What is publishing?",
+      "body": "Publishing is the final step in the writing process. It means preparing and sharing a finished piece of writing with an audience. A writer may publish a story in a class book, school display, magazine, blog, or another suitable format. Publishing allows readers to learn from, enjoy, and connect with the writer’s ideas. Before sharing, the writer should make sure the work is complete, clear, and ready for readers."
     },
     {
-      "heading": "Before publishing",
-      "body": "Check that the text has a clear purpose, understandable organization, developed characters or ideas, connected events, and an appropriate ending. Review grammar, spelling, capitalization, and punctuation."
+      "heading": "2. Different ways to publish a story",
+      "body": "A story may be shared in printed or digital form. Printed forms include a class anthology (a collection of stories by different writers), a booklet, a school magazine, or a printed book. Digital forms include a blog post, an online school publication, or a digital book. Stories may also be presented through a classroom reading, storytelling, or a school display. The best format depends on the audience, the purpose, available resources, and the writer’s needs."
     },
     {
-      "heading": "Peer feedback",
-      "body": "Useful feedback is specific, respectful, and focused on the writing. A reader can identify a strong part, ask a question, and suggest one improvement. The writer decides how to use feedback to strengthen the text."
+      "heading": "3. Choose the right audience and format",
+      "body": "An audience is the group of people who will read or listen to a text. Writers should think about their audience before choosing how to publish. For example, a short story written for classmates may be included in a class book or read aloud during a class activity. A story meant for a wider audience may be prepared for a school magazine or an approved digital publication. A clear title, readable layout, and suitable language help readers understand and enjoy the work."
     },
     {
-      "heading": "Final presentation",
-      "body": "Prepare a clean copy with a suitable title and readable layout. If presenting orally, speak clearly and introduce the purpose or main idea of the work. Give credit for any sources or borrowed material used."
+      "heading": "4. What is republishing?",
+      "body": "Republishing means presenting a story again in a different form or format. For example, a written story can be turned into a comic strip, an illustrated booklet, an oral storytelling presentation, or a short summary. When changing the form, keep the main message and important events clear. The new version may look different, but it should still communicate the central idea of the original story."
+    },
+    {
+      "heading": "5. Summarizing before adapting a story",
+      "body": "A summary is a short explanation of the most important ideas or events in a text. It leaves out minor details and focuses on the main characters, central problem, important events, and ending. To prepare a summary, identify what the story is mostly about, select the key events, and explain them in your own words and in the correct order. A good summary is shorter than the original and does not change its main meaning."
+    },
+    {
+      "heading": "6. Stories express identity and culture",
+      "body": "Stories can show identity, which means the qualities and experiences that help describe who a person or group is. They may also reflect culture: the beliefs, traditions, language, practices, and ways of life shared by a community. A story about a family celebration, a local tradition, or helping neighbors can show values such as respect, cooperation, courage, and kindness. Stories preserve experiences and help readers understand people and communities."
+    },
+    {
+      "heading": "7. Prepare your final copy",
+      "body": "Before publishing, prepare a neat and complete final copy. Check that the story has an appropriate title, organized paragraphs, clear events, and a satisfying ending. Review grammar, spelling, capitalization, and punctuation. Make sure the writing is readable and any illustrations or page designs support the story. Ask a classmate or teacher for feedback when possible. Use suggestions that make the work clearer while keeping your own ideas and voice."
+    },
+    {
+      "heading": "8. Share your work responsibly",
+      "body": "When sharing a story, choose a safe and respectful way to present it. If using an online platform, follow school rules and ask for permission when required. Do not include private information, such as a home address, phone number, passwords, or details that identify another person without permission. Use your own work and give credit when you include ideas or materials created by others. Listen respectfully when classmates present and give helpful feedback about their writing."
+    },
+    {
+      "heading": "9. Presenting and reflecting on your published story",
+      "body": "A writer may present a finished story by reading it aloud, displaying it, or contributing it to a class collection. Speak clearly, introduce the title, and briefly explain what inspired the story or what message it shares. As an audience member, listen attentively and respond politely. After publishing, reflect on what you learned: What part of writing was challenging? What are you proud of? How did sharing your story help you express an idea, experience, or part of your culture?"
     }
   ],
   "practice": [
     {
-      "q": "The final stage of the writing process is _____.",
+      "q": "What is publishing?",
       "choices": [
-        "publishing",
+        "Preparing and sharing finished writing with readers",
+        "Choosing a topic before writing",
+        "Correcting spelling only",
+        "Listing ideas without organizing them"
+      ]
+    },
+    {
+      "q": "A collection of stories written by different people is called a _____.",
+      "choices": [
+        "anthology",
+        "timeline",
+        "dictionary",
+        "dialogue"
+      ]
+    },
+    {
+      "q": "What is an audience?",
+      "choices": [
+        "The people who read or listen to a text",
+        "The title of a story",
+        "The place where a story happens",
+        "The list of characters"
+      ]
+    },
+    {
+      "q": "Turning a written story into a comic strip is an example of _____.",
+      "choices": [
+        "republishing",
         "prewriting",
-        "drafting",
+        "editing",
         "brainstorming"
       ]
     },
     {
-      "q": "Which is the most useful peer feedback?",
+      "q": "What should a good summary include?",
       "choices": [
-        "Your ending is clear; consider adding one detail to explain the character’s choice.",
-        "This is bad.",
-        "I do not like stories.",
-        "Make it longer without explaining why."
+        "The main idea and important events",
+        "Every small detail",
+        "Only the writer's name",
+        "New events that were not in the story"
       ]
     },
     {
-      "q": "A final copy should be _____.",
+      "q": "Which of these may be reflected in a story about a community celebration?",
       "choices": [
-        "clear, readable, and carefully checked",
-        "left with spelling errors",
-        "missing a title",
-        "copied without review"
+        "Culture and shared values",
+        "Only punctuation rules",
+        "The number of paragraphs",
+        "The font size"
+      ]
+    },
+    {
+      "q": "Which should be checked before publishing?",
+      "choices": [
+        "Clarity, organization, spelling, and punctuation",
+        "Only the color of the paper",
+        "Only the length of the title",
+        "Whether every sentence rhymes"
+      ]
+    },
+    {
+      "q": "Which is a responsible way to share a story online?",
+      "choices": [
+        "Follow school rules and protect private information",
+        "Post other people's personal details",
+        "Share passwords with readers",
+        "Use someone else's work without credit"
       ]
     }
   ],
-  "task": "Publish your original literary text from Week 9. Submit a polished copy with a title. Include a short writer’s note explaining your purpose, intended audience, and one revision you made after feedback.",
+  "task": "Return to the original short story you planned and drafted in Week 9. Revise and edit it, then prepare a neat final copy with a title and organized paragraphs. Choose a suitable way to publish it: contribute it to a class story collection, create a small illustrated booklet or comic version, display it, or read it aloud. If you adapt it into another form, keep its main message and important events. Be ready to introduce your story and explain one idea, experience, or value it expresses.",
   "quiz": [
     {
-      "question": "What does publishing mean?",
+      "question": "What is the main purpose of publishing?",
       "options": [
-        "Preparing and sharing the final version of a text",
-        "Writing the first rough idea",
-        "Choosing a topic only",
-        "Correcting one spelling error only"
+        "To share finished writing with an audience",
+        "To begin brainstorming ideas",
+        "To list possible story characters",
+        "To correct one spelling mistake"
       ]
     },
     {
-      "question": "Which should be checked before publishing?",
+      "question": "Which is an example of a printed way to publish a story?",
       "options": [
-        "Organization, clarity, grammar, spelling, and punctuation",
-        "Only the color of the paper",
-        "Only the number of pages",
-        "Only the writer’s handwriting"
+        "A class anthology",
+        "A private password",
+        "A spoken conversation only",
+        "A brainstorming list"
       ]
     },
     {
-      "question": "What makes peer feedback useful?",
+      "question": "What does the word audience mean?",
       "options": [
-        "It is specific, respectful, and gives a possible improvement.",
-        "It insults the writer.",
-        "It gives no reason.",
-        "It changes the topic completely."
+        "The people who read or listen to the work",
+        "The events in the middle of a story",
+        "The writer's list of ideas",
+        "The place where a story happens"
       ]
     },
     {
-      "question": "Which is a suitable way to publish a student story?",
+      "question": "Presenting a story in a new form while keeping its main message is called _____.",
       "options": [
-        "A class booklet or digital document",
-        "A private unfinished draft only",
-        "An unlabelled page",
-        "A random list of sentences"
+        "republishing",
+        "prewriting",
+        "proofreading",
+        "brainstorming"
       ]
     },
     {
-      "question": "Why is a title important?",
+      "question": "Which is the best description of a summary?",
       "options": [
-        "It gives readers an idea of the text’s subject or focus.",
-        "It replaces the story.",
-        "It tells the entire ending.",
-        "It removes the need for paragraphs."
+        "A brief account of the main idea and important events",
+        "A copy of every sentence in the original",
+        "A list of unrelated details",
+        "A new story with a different message"
       ]
     },
     {
-      "question": "What should a writer do with feedback?",
+      "question": "A story about a local festival may help preserve _____.",
       "options": [
-        "Consider it and revise where it improves the work.",
-        "Accept every suggestion without thinking.",
-        "Ignore all comments automatically.",
-        "Delete the entire story."
+        "Culture, traditions, and community experiences",
+        "Only spelling and punctuation",
+        "Only the writer's handwriting",
+        "The number of pages in a book"
       ]
     },
     {
-      "question": "What should a writer do when using borrowed material?",
+      "question": "Which action helps prepare a story for publication?",
       "options": [
-        "Give appropriate credit to its source.",
-        "Claim it as entirely original.",
-        "Remove the source name.",
-        "Copy it without acknowledgment."
+        "Checking organization, clarity, grammar, and mechanics",
+        "Removing the title and paragraphs",
+        "Adding unrelated events",
+        "Ignoring feedback"
       ]
+    },
+    {
+      "question": "Which is an appropriate way to respond to a classmate's published story?",
+      "options": [
+        "Listen respectfully and give helpful feedback",
+        "Make fun of the writer's ideas",
+        "Interrupt the presentation",
+        "Share the story without permission"
+      ]
+    },
+    {
+      "question": "What should a learner avoid when sharing work online?",
+      "options": [
+        "Posting private information",
+        "Using a clear title",
+        "Checking the final copy",
+        "Following school rules"
+      ]
+    },
+    {
+      "question": "Why are stories important to individuals and communities?",
+      "options": [
+        "They can express experiences, identity, culture, and values",
+        "They always have to be published online",
+        "They must all have the same characters",
+        "They are only written for school grades"
+      ]
+    }
+  ],
+  "illustrations": [
+    {
+      "src": "week10-publishing-original-literary-text.png",
+      "alt": "Infographic explaining publishing, print and digital formats, republishing, final-copy checks, and the cultural meaning of stories.",
+      "caption": "Ways to publish and republish stories, prepare a final copy, and share writing responsibly."
     }
   ]
 }
