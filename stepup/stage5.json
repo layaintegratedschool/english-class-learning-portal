@@ -1,0 +1,625 @@
+{
+  "stage": 5,
+  "name": "PARAGRAPH — Building Connected Meaning",
+  "audience": "Junior High School learners in Grades 7–10 who need support understanding connected sentences in a paragraph.",
+  "description": "This stage helps learners understand how sentences work together to communicate one clear idea. Learners practise finding the topic and main idea, identifying supporting details, following connections between sentences, answering questions, making careful inferences, and explaining answers with evidence from a paragraph.",
+  "lessons": [
+    {
+      "id": "stage5-lesson-1",
+      "title": "1. What Is a Paragraph?",
+      "focus": "Recognize a paragraph as a group of connected sentences about one main topic.",
+      "introduction": "Sometimes we read one sentence at a time. But writers often put several sentences together to explain one idea. This group of connected sentences is called a paragraph. In this lesson, you will learn what makes sentences belong together and how to notice the beginning, middle, and ending of a paragraph.",
+      "sections": [
+        {
+          "heading": "1. A paragraph is a group of sentences",
+          "body": "A paragraph is a group of sentences that work together to tell us about one topic or idea. A paragraph usually begins on a new line. The first line may start a little farther from the left side; this space is called an indent. A paragraph may have three, four, five, or more sentences. The number of sentences can change, but the sentences should belong together.",
+          "examples": [
+            "These sentences are about one topic: caring for a class plant. They belong in one paragraph because each sentence tells something about the plant.",
+            "A sentence about a basketball game would not usually belong in a paragraph about caring for a plant. It is a different topic."
+          ]
+        },
+        {
+          "heading": "2. The topic tells what the paragraph is about",
+          "body": "The topic is the person, place, thing, event, or idea discussed in the paragraph. It can often be named in a few words. For example, if the paragraph tells how learners keep their classroom clean, the topic is classroom cleanliness. The topic is not the whole message. It only names what the paragraph discusses.",
+          "examples": [
+            "Paragraph topic: a school garden.",
+            "Paragraph topic: preparing for a typhoon.",
+            "Paragraph topic: helping an elderly neighbour."
+          ]
+        },
+        {
+          "heading": "3. Sentences have different jobs",
+          "body": "The first sentence often introduces the topic. Other sentences give more information. These are supporting sentences. A final sentence may give an ending thought or remind the reader of the main point. Not every paragraph follows exactly the same pattern, but all its sentences should help explain the same central idea.",
+          "examples": [
+            "Opening: Our class has a small vegetable garden.",
+            "Middle: We loosen the soil, water the plants, and remove weeds. These jobs help the vegetables grow.",
+            "Ending: Because we care for the garden, it gives us fresh vegetables and a place to learn."
+          ]
+        },
+        {
+          "heading": "4. Read a complete example",
+          "body": "Read the paragraph slowly. Notice that every sentence is connected to the same topic. Sentence 1 introduces the topic. Sentences 2 and 3 explain what the learners do. Sentence 4 tells why their work matters.",
+          "examples": [
+            "Our class takes care of a small garden behind the school. Every morning, two learners water the plants. On Fridays, the class removes weeds and gathers dry leaves. These simple tasks help the vegetables grow. The garden also teaches us to work together."
+          ]
+        },
+        {
+          "heading": "5. Check whether a sentence belongs",
+          "body": "Ask: Does this sentence give information about the same topic? Does it explain, describe, or add something useful? If the answer is no, the sentence may not belong in that paragraph. A sentence can be true but still be unrelated to the paragraph.",
+          "examples": [
+            "Paragraph topic: keeping a school garden healthy. 'We water the plants every morning' belongs. 'My uncle bought a new radio' does not belong because it does not explain the garden."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the topic and connected sentences",
+          "instructions": "Read each paragraph. Write its topic. Then identify one sentence that gives information about that topic. Answer in your own words.",
+          "items": [
+            {
+              "prompt": "1. The school library is a quiet place for reading. Learners borrow books and return them on time. The librarian helps them find books that they need.",
+              "placeholder": "Topic: ... One connected sentence: ..."
+            },
+            {
+              "prompt": "2. Our family prepares before a strong storm. We keep drinking water and canned food in a safe place. We also listen to weather updates.",
+              "placeholder": "Topic: ... One connected sentence: ..."
+            },
+            {
+              "prompt": "3. The basketball team practises after class. The players work on passing, running, and shooting. Their coach reminds them to cooperate.",
+              "placeholder": "Topic: ... One connected sentence: ..."
+            },
+            {
+              "prompt": "4. Mangroves grow along some coastal areas. Their roots help hold the soil in place. They also provide shelter for small sea animals.",
+              "placeholder": "Topic: ... One connected sentence: ..."
+            },
+            {
+              "prompt": "5. Carlo learned to manage his time. He wrote his tasks in a notebook. He finished his schoolwork before playing outside.",
+              "placeholder": "Topic: ... One connected sentence: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Does the sentence belong?",
+          "instructions": "Read each short paragraph and the extra sentence. Decide whether the extra sentence belongs with the paragraph. Write YES or NO, then explain why.",
+          "items": [
+            {
+              "prompt": "1. Paragraph: Mina waters the vegetable plants each afternoon. She removes weeds and checks the leaves. Extra sentence: Her careful work helps the plants stay healthy.",
+              "placeholder": "YES or NO? Why? ..."
+            },
+            {
+              "prompt": "2. Paragraph: The class visited the local museum. They saw old tools and photographs. Extra sentence: A puppy slept under our table at home.",
+              "placeholder": "YES or NO? Why? ..."
+            },
+            {
+              "prompt": "3. Paragraph: Drinking clean water helps the body work well. It helps replace water lost during the day. Extra sentence: People should bring safe drinking water when they travel.",
+              "placeholder": "YES or NO? Why? ..."
+            },
+            {
+              "prompt": "4. Paragraph: The school held a reading day. Learners read stories and shared their favourite parts. Extra sentence: The school gate is painted blue.",
+              "placeholder": "YES or NO? Why? ..."
+            },
+            {
+              "prompt": "5. Paragraph: A safe path helps people cross the road. Pedestrians should use the crossing and watch for vehicles. Extra sentence: Looking both ways helps people notice traffic.",
+              "placeholder": "YES or NO? Why? ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage5-lesson-2",
+      "title": "2. Finding the Main Idea of a Paragraph",
+      "focus": "Identify the central message of a paragraph and tell it apart from the topic and small details.",
+      "introduction": "Every paragraph has a topic, but it also communicates a main idea. The main idea tells the most important point the writer wants readers to understand about the topic. This lesson will help you find that point, even when it is not written in one exact sentence.",
+      "sections": [
+        {
+          "heading": "1. Topic and main idea are not the same",
+          "body": "The topic names what the paragraph is about. The main idea tells what the paragraph says about that topic. The topic is often short, such as 'school gardens'. The main idea is a complete thought, such as 'School gardens help learners practise responsibility and teamwork.'",
+          "examples": [
+            "Topic: school gardens. Main idea: School gardens teach learners to care for plants and work together.",
+            "Topic: saving water. Main idea: Small actions at home can help save water."
+          ]
+        },
+        {
+          "heading": "2. Look for a sentence that states the main idea",
+          "body": "Sometimes the writer states the main idea clearly in one sentence. This sentence is often near the beginning, but it can also appear in the middle or at the end. Read all the sentences before deciding. Do not choose a sentence only because it is first.",
+          "examples": [
+            "Paragraph: Reading every day can build useful skills. It helps learners meet new words. It also gives them practice understanding ideas. Over time, regular reading can make school tasks easier. Main idea: Reading every day helps learners build useful skills."
+          ]
+        },
+        {
+          "heading": "3. Find the main idea when it is not directly stated",
+          "body": "Sometimes no single sentence gives the full main idea. The writer gives several details and expects the reader to put them together. Read the whole paragraph. Ask: What idea do these sentences keep explaining? Then say that idea in one clear sentence.",
+          "examples": [
+            "Paragraph: Ben checks the class plants before going home. He waters dry soil and removes dead leaves. When he sees an insect, he tells the teacher. Main idea: Ben takes responsibility for caring for the class plants. The paragraph does not state this exact sentence, but the details show it."
+          ]
+        },
+        {
+          "heading": "4. Use repeated words and ideas as clues",
+          "body": "Writers may repeat important words or use words with similar meanings. Repeated ideas can help you notice the main idea. For example, words such as 'reuse', 'repair', 'use again', and 'less waste' may point to the idea of reducing rubbish.",
+          "examples": [
+            "If a paragraph mentions turning off taps, fixing leaks, and using only the water needed, its main idea may be 'People can save water through simple daily actions.'"
+          ]
+        },
+        {
+          "heading": "5. Check your answer",
+          "body": "A good main idea covers the whole paragraph. It is not too broad and not too narrow. A detail is too narrow because it tells only one small fact. A very broad answer may not match the paragraph closely. Check whether your sentence includes the paragraph's most important point.",
+          "examples": [
+            "Too narrow: 'The learners water the plants.' This is only one detail.",
+            "Better: 'The learners work together to care for their school garden.' This covers the whole paragraph."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Topic or main idea?",
+          "instructions": "Read each paragraph. Write the topic in a few words. Then write the main idea as a complete sentence.",
+          "items": [
+            {
+              "prompt": "1. Some learners walk to school. Others ride bicycles or take a public vehicle. Whatever way they travel, they should follow road safety rules.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "2. A good study place does not need expensive furniture. A clean table, enough light, and a quiet space can help a learner focus.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "3. The river provides water for nearby farms. Some families also use it for washing and other daily needs. Keeping the river clean protects an important resource.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "4. When the class plans a project, each learner can take a task. One group gathers materials, another prepares the display, and others explain the work. Sharing tasks helps the project move forward.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "5. Many local stories teach lessons about courage, kindness, or honesty. They also help young people learn about the experiences and values of earlier generations.",
+              "placeholder": "Topic: ... Main idea: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — State the main idea in your own words",
+          "instructions": "Read each paragraph. Write one sentence that tells the main idea. Do not copy only one small detail.",
+          "items": [
+            {
+              "prompt": "1. The health centre reminds families to keep their surroundings clean. People should cover water containers and throw rubbish in proper bins. These actions can help prevent pests from spreading.",
+              "placeholder": "The main idea is ..."
+            },
+            {
+              "prompt": "2. Liza wanted to improve her reading. She read a short passage each evening and wrote down unfamiliar words. When she did not understand a sentence, she read it again slowly.",
+              "placeholder": "The main idea is ..."
+            },
+            {
+              "prompt": "3. During the school clean-up, learners swept the rooms, arranged books, and picked up litter. Teachers and parents also helped. Working together made the school ready for classes.",
+              "placeholder": "The main idea is ..."
+            },
+            {
+              "prompt": "4. A map can help travellers plan a route. It shows places and the roads between them. Some maps also use symbols to show rivers, buildings, and other features.",
+              "placeholder": "The main idea is ..."
+            },
+            {
+              "prompt": "5. A balanced meal includes different kinds of food. Rice or other grains give energy, while vegetables and fruits provide important nutrients. Eating different foods helps the body get what it needs.",
+              "placeholder": "The main idea is ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage5-lesson-3",
+      "title": "3. Understanding Supporting Details",
+      "focus": "Identify details that explain, describe, prove, or give examples of the main idea.",
+      "introduction": "The main idea is the most important point in a paragraph. Supporting details are the facts, examples, reasons, or descriptions that help explain that point. Without details, a main idea may be difficult to understand. In this lesson, you will learn which details support the main idea and which details do not belong.",
+      "sections": [
+        {
+          "heading": "1. What are supporting details?",
+          "body": "Supporting details give more information about the main idea. They may tell who, what, where, when, why, or how. They can describe something, give an example, explain a reason, or show what happened. A detail should help the reader understand the main idea.",
+          "examples": [
+            "Main idea: Exercise helps people stay active and healthy. Supporting detail: Walking, dancing, and playing sports are ways to move the body.",
+            "Main idea: A class garden needs regular care. Supporting detail: Plants need water, sunlight, and healthy soil."
+          ]
+        },
+        {
+          "heading": "2. Details can give examples or reasons",
+          "body": "An example names one or more things that show an idea. A reason explains why something happens or why it matters. Look for words such as 'for example', 'because', 'since', and 'one reason'. These words may introduce useful details.",
+          "examples": [
+            "Example: 'For example, learners can reuse clean jars as pencil holders.' This gives an example of reusing materials.",
+            "Reason: 'Plants need water because water helps them grow.' This explains why water is important."
+          ]
+        },
+        {
+          "heading": "3. Relevant and irrelevant details",
+          "body": "A relevant detail is connected to the main idea and helps explain it. An irrelevant detail does not help explain the main idea. It may be true, but it is about something else. To test a detail, ask: Does this information help me understand the paragraph's main point?",
+          "examples": [
+            "Main idea: The school library helps learners study. Relevant: It has books and quiet reading spaces. Irrelevant: The school canteen sells bananas. The canteen detail does not explain the library."
+          ]
+        },
+        {
+          "heading": "4. A paragraph may contain several supporting details",
+          "body": "Do not stop after finding the first detail. Read the whole paragraph and notice how each sentence adds information. Some details may explain what people did. Others may tell the result or give an example. Together, they make the main idea clearer.",
+          "examples": [
+            "Main idea: The community prepared for heavy rain. Details: Families stored clean water; the local office shared weather updates; workers cleared blocked drains. Each detail shows one way people prepared."
+          ]
+        },
+        {
+          "heading": "5. Connect each detail to the main idea",
+          "body": "When you choose a supporting detail, be ready to explain how it connects. You can use a sentence frame: 'This detail supports the main idea because it shows…' This helps you move beyond copying words and understand their purpose.",
+          "examples": [
+            "Main idea: Reading helps learners develop language skills. Detail: Reading introduces learners to new words. Explanation: This supports the main idea because learning new words is one way reading develops language skills."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the supporting details",
+          "instructions": "Read each paragraph. Write its main idea and two details that support it. Use information from the paragraph.",
+          "items": [
+            {
+              "prompt": "1. The barangay library gives residents a place to read and study. It has storybooks for children and reference books for students. People can also borrow books and return them later.",
+              "placeholder": "Main idea: ... Detail 1: ... Detail 2: ..."
+            },
+            {
+              "prompt": "2. Trees are useful to a community. They provide shade on hot days and give birds places to rest. Their roots can also help hold soil in place.",
+              "placeholder": "Main idea: ... Detail 1: ... Detail 2: ..."
+            },
+            {
+              "prompt": "3. Niko prepared for his class report. He read his notes, practised speaking clearly, and checked that his pictures were ready. These steps helped him feel prepared.",
+              "placeholder": "Main idea: ... Detail 1: ... Detail 2: ..."
+            },
+            {
+              "prompt": "4. Safe food handling helps prevent illness. People should wash their hands before preparing food. They should also keep raw and cooked food separate and cover food that is not being served.",
+              "placeholder": "Main idea: ... Detail 1: ... Detail 2: ..."
+            },
+            {
+              "prompt": "5. The school team improved its cooperation. Players listened to one another, shared the ball, and encouraged teammates after mistakes. They learned that teamwork matters as much as individual skill.",
+              "placeholder": "Main idea: ... Detail 1: ... Detail 2: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Relevant or irrelevant?",
+          "instructions": "Read the main idea and the details. Label each detail RELEVANT or IRRELEVANT. Explain your choice in a short sentence.",
+          "items": [
+            {
+              "prompt": "1. Main idea: Learners can save electricity at school. Detail: Turn off lights when a room is empty.",
+              "placeholder": "Relevant or irrelevant? Why? ..."
+            },
+            {
+              "prompt": "2. Main idea: A healthy garden needs care. Detail: The school flag is raised every Monday.",
+              "placeholder": "Relevant or irrelevant? Why? ..."
+            },
+            {
+              "prompt": "3. Main idea: Preparing a school bag the night before can save time. Detail: Check the timetable and place needed books in the bag.",
+              "placeholder": "Relevant or irrelevant? Why? ..."
+            },
+            {
+              "prompt": "4. Main idea: Local festivals bring people together. Detail: Families and neighbours join activities and share local food.",
+              "placeholder": "Relevant or irrelevant? Why? ..."
+            },
+            {
+              "prompt": "5. Main idea: Reading instructions carefully can prevent mistakes. Detail: A learner should check each step before starting an activity.",
+              "placeholder": "Relevant or irrelevant? Why? ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage5-lesson-4",
+      "title": "4. How Sentences Work Together",
+      "focus": "Follow links between sentences using sequence, addition, cause and result, contrast, and reference words.",
+      "introduction": "A paragraph is not just a list of separate sentences. The sentences are connected. One sentence may add information to another. It may tell what happened next, give a reason, show a result, or show a difference. Words such as 'first', 'also', 'because', 'so', and 'but' help readers follow these connections.",
+      "sections": [
+        {
+          "heading": "1. Sequence: what happens first, next, and last",
+          "body": "Sequence means the order in which actions or events happen. Writers may use words such as 'first', 'next', 'then', 'after that', and 'finally'. These words help you follow steps or events in the correct order.",
+          "examples": [
+            "First, Mara washed the vegetables. Next, she cut them with help from an adult. Finally, she placed them in a bowl.",
+            "If you mix up the order, the paragraph may become confusing. Look for time words and think about which action must happen before another."
+          ]
+        },
+        {
+          "heading": "2. Addition: another related idea",
+          "body": "Writers use addition words to give more information. Common words include 'also', 'and', 'another', and 'in addition'. The new sentence adds to what the reader already knows.",
+          "examples": [
+            "The school planted trees near the walkway. The learners also placed small plants beside the library. The word 'also' shows that the second action is an additional activity."
+          ]
+        },
+        {
+          "heading": "3. Cause and result: why something happens",
+          "body": "A cause is the reason something happens. A result is what happens because of that cause. Words such as 'because', 'so', 'therefore', and 'as a result' can show this relationship. Read carefully to see which part gives the reason and which part gives the outcome.",
+          "examples": [
+            "The rain was heavy, so the match was postponed. Cause: the rain was heavy. Result: the match was postponed.",
+            "The path was slippery because it had rained. Cause: it had rained. Result: the path was slippery."
+          ]
+        },
+        {
+          "heading": "4. Contrast: showing a difference",
+          "body": "Contrast means showing how two things are different or showing an unexpected difference. Words such as 'but', 'however', and 'although' can signal contrast. The ideas are connected, but they do not say the same thing.",
+          "examples": [
+            "Rina wanted to join the game, but she had to finish her task first. The word 'but' shows a difference between what she wanted and what she needed to do.",
+            "The road was narrow. However, the driver moved slowly and safely. 'However' introduces a different or surprising point."
+          ]
+        },
+        {
+          "heading": "5. Reference words: who or what does the word mean?",
+          "body": "Writers sometimes use words such as 'he', 'she', 'it', 'they', 'this', and 'these' instead of repeating a name or thing. These are reference words. To understand them, look at the sentence before and ask which person or thing the word points to.",
+          "examples": [
+            "Tomas found a small bird near the gate. It could not fly well. The word 'it' refers to the small bird.",
+            "The learners collected plastic bottles. They placed the bottles in a recycling box. The word 'they' refers to the learners."
+          ]
+        },
+        {
+          "heading": "6. Read the links across a paragraph",
+          "body": "When reading, do not understand each sentence alone. Notice how one sentence connects to the next. Ask: Is this the next step? Is it another detail? Is it a reason or result? Does it show a difference? What does a reference word point to?",
+          "examples": [
+            "The class noticed litter near the creek. Because the area was dirty, they planned a clean-up. They invited other learners to help. As a result, the creek path became cleaner. 'Because' introduces the reason; 'they' refers to the class; 'as a result' introduces the outcome."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Identify the connection",
+          "instructions": "Read each pair of sentences. Name the relationship: SEQUENCE, ADDITION, CAUSE AND RESULT, or CONTRAST. Then explain what the connecting word tells you.",
+          "items": [
+            {
+              "prompt": "1. First, the learners gathered the materials. Next, they arranged them on the table.",
+              "placeholder": "Relationship: ... Connecting words show ..."
+            },
+            {
+              "prompt": "2. The clinic gives health advice. It also provides basic check-ups.",
+              "placeholder": "Relationship: ... Connecting word shows ..."
+            },
+            {
+              "prompt": "3. The road was flooded, so the driver chose another route.",
+              "placeholder": "Relationship: ... Connecting word shows ..."
+            },
+            {
+              "prompt": "4. Paolo was tired, but he completed his assigned task.",
+              "placeholder": "Relationship: ... Connecting word shows ..."
+            },
+            {
+              "prompt": "5. The class planted vegetables. In addition, they planted herbs near the fence.",
+              "placeholder": "Relationship: ... Connecting words show ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Follow the sentences",
+          "instructions": "Read each paragraph. Answer the questions about order, reasons, results, contrast, or reference words. Use complete sentences when possible.",
+          "items": [
+            {
+              "prompt": "1. First, Joel checked the weather report. Then he placed his raincoat in his bag. Finally, he left for school. Question: What did Joel do before placing his raincoat in his bag?",
+              "placeholder": "Answer: ..."
+            },
+            {
+              "prompt": "2. The class wanted to save paper. They used both sides of each sheet. They also reused clean paper for practice work. Question: What are two actions the class took to save paper?",
+              "placeholder": "Answer: ..."
+            },
+            {
+              "prompt": "3. The plants did not grow well because the soil was too dry. The learners began watering them regularly. After some days, new leaves appeared. Question: What caused the plants to grow poorly at first?",
+              "placeholder": "Answer: ..."
+            },
+            {
+              "prompt": "4. The first path was shorter, but it was muddy. The second path was longer. However, it was safer to walk on. Question: Why might a person choose the second path?",
+              "placeholder": "Answer: ..."
+            },
+            {
+              "prompt": "5. Lani and her brother repaired an old chair. They tightened the loose parts and cleaned the surface. It became useful again. Question: What does 'It' refer to?",
+              "placeholder": "Answer: ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage5-lesson-5",
+      "title": "5. Making Inferences from a Paragraph",
+      "focus": "Use clues from more than one sentence and what you already know to understand information that is not directly stated.",
+      "introduction": "Sometimes a paragraph does not tell us everything directly. The writer gives clues and expects the reader to think about them. An inference is a reasonable idea based on clues in the text and what we already know. An inference is not a wild guess. You must be able to point to the clues that helped you reach it.",
+      "sections": [
+        {
+          "heading": "1. What is an inference?",
+          "body": "An inference is an idea you reach by putting information together. The text gives clues. Your own knowledge helps you understand what those clues may mean. A good inference fits the clues. It does not add details that the paragraph cannot support.",
+          "examples": [
+            "Text: Lito opened his umbrella before leaving the house. Water was falling from the roof. Inference: It was raining. Clues: the umbrella and water falling from the roof.",
+            "Text: The room was dark, and no one answered when Mira called. Inference: No one may have been in the room. This is possible, but it is not certain unless more clues support it."
+          ]
+        },
+        {
+          "heading": "2. Use clues from different sentences",
+          "body": "One sentence may give only part of the information. Another sentence may give a second clue. Read the whole paragraph and connect the clues before deciding what they suggest.",
+          "examples": [
+            "Text: Ana looked at the clock. She placed her books in her bag and hurried toward the gate. The school bell had already rung. Inference: Ana was probably late or trying not to be late. Clues: she checked the time, hurried, and the bell had rung."
+          ]
+        },
+        {
+          "heading": "3. Combine text clues with what you know",
+          "body": "Readers use everyday knowledge to understand a text. For example, if a person is carrying a wet raincoat and shaking water from an umbrella, you know these things are often used in rainy weather. But your knowledge must match the text. Do not assume something just because it often happens.",
+          "examples": [
+            "Text: The learners wore gloves and placed young trees into holes in the soil. They covered the roots and watered each tree. What you know: people plant trees by putting them in soil and watering them. Inference: The learners were taking part in a tree-planting activity."
+          ]
+        },
+        {
+          "heading": "4. Tell the difference between a fact and an inference",
+          "body": "A fact from the paragraph is directly stated. An inference is an idea you work out from clues. Both can be useful, but they are not the same. When a question asks what the text suggests or what you can infer, look for clues rather than copying one sentence.",
+          "examples": [
+            "Text fact: 'The floor was wet.' Inference: Someone may have spilled water or brought in rainwater. The text does not tell us exactly why the floor was wet, so we should not claim one cause as certain."
+          ]
+        },
+        {
+          "heading": "5. Explain the clues behind your inference",
+          "body": "A strong inference answer includes both the idea and the clues. You can use this pattern: 'I think ___ because the paragraph says ___ and ___.' This shows how you reached your answer. If more than one answer is possible, choose the one best supported by the details.",
+          "examples": [
+            "Inference: The learners were proud of their work. Evidence: They showed their finished project to other classes and explained how they made it. Explanation: Their actions suggest that they valued the work they completed."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Make an inference from clues",
+          "instructions": "Read each paragraph. Write one reasonable inference. Then copy or describe at least two clues that support it.",
+          "items": [
+            {
+              "prompt": "1. When the visitors arrived, Nena quickly arranged the chairs and placed clean cups on the table. Her mother brought food from the kitchen.",
+              "placeholder": "Inference: ... Clue 1: ... Clue 2: ..."
+            },
+            {
+              "prompt": "2. The sky became dark. Strong wind moved the leaves, and people began taking clothes from the clothesline.",
+              "placeholder": "Inference: ... Clue 1: ... Clue 2: ..."
+            },
+            {
+              "prompt": "3. Arman read the instructions twice. He checked each part of his project and corrected a missing label before submitting it.",
+              "placeholder": "Inference: ... Clue 1: ... Clue 2: ..."
+            },
+            {
+              "prompt": "4. The small store had its shutters closed. A sign on the door said, 'Back at 2:00 p.m.' The clock showed 1:30 p.m.",
+              "placeholder": "Inference: ... Clue 1: ... Clue 2: ..."
+            },
+            {
+              "prompt": "5. The learners spoke quietly as they entered the room. Some were carrying books, and the teacher pointed to the reading corner.",
+              "placeholder": "Inference: ... Clue 1: ... Clue 2: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Fact, inference, and evidence",
+          "instructions": "For each item, write one fact that is directly stated. Then write one inference and explain which clues support it.",
+          "items": [
+            {
+              "prompt": "1. The path was covered with fallen leaves. A gardener carried a broom and began sweeping near the entrance.",
+              "placeholder": "Fact: ... Inference: ... Evidence: ..."
+            },
+            {
+              "prompt": "2. May brought a small box to class. Inside were clean bottle caps, string, and coloured paper. She showed the materials to her group.",
+              "placeholder": "Fact: ... Inference: ... Evidence: ..."
+            },
+            {
+              "prompt": "3. The dog stayed near the door and wagged its tail when Ben arrived. Ben placed his bag down and took the dog outside.",
+              "placeholder": "Fact: ... Inference: ... Evidence: ..."
+            },
+            {
+              "prompt": "4. The learners looked at the dark clouds. Their teacher asked them to move the outdoor activity into the covered court.",
+              "placeholder": "Fact: ... Inference: ... Evidence: ..."
+            },
+            {
+              "prompt": "5. Rosa read the same paragraph again. She underlined two sentences and wrote a short note beside them.",
+              "placeholder": "Fact: ... Inference: ... Evidence: ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage5-lesson-6",
+      "title": "6. Reading and Understanding a Complete Paragraph",
+      "focus": "Read a complete paragraph, identify its main idea and details, answer literal and inferential questions, and support answers with evidence.",
+      "introduction": "In this final lesson, you will use the skills from the earlier lessons together. You will read a complete paragraph, think about its topic and main idea, find details, follow connections between sentences, and make an inference when needed. Read the whole paragraph before answering. A careful reader returns to the text to check an answer.",
+      "sections": [
+        {
+          "heading": "1. Read the whole paragraph first",
+          "body": "Read from the first sentence to the last sentence before answering questions. Try to understand what the paragraph is mostly about. Do not stop at a word you do not know. Read the rest of the sentence and paragraph for clues. Then return to the difficult part if you need to.",
+          "examples": [
+            "If a paragraph is about a community clean-up, later sentences may explain where people worked and what changed. Reading the whole paragraph helps you understand the full event."
+          ]
+        },
+        {
+          "heading": "2. Find the topic and main idea",
+          "body": "The topic names what the paragraph discusses. The main idea tells the most important point about that topic. Ask: What is the paragraph about? Then ask: What does the writer want me to understand about it? Make sure your main idea covers the whole paragraph, not just one sentence.",
+          "examples": [
+            "Topic: keeping the creek clean. Main idea: Community members can help protect the creek by preventing rubbish from entering it."
+          ]
+        },
+        {
+          "heading": "3. Find details and follow their connections",
+          "body": "Look for facts, examples, reasons, and results. Notice words that show order, addition, cause, or contrast. Check what pronouns such as 'they', 'it', and 'this' refer to. These connections help you understand how the paragraph develops its idea.",
+          "examples": [
+            "In 'The residents collected rubbish. They placed it in separate bags,' the word 'they' refers to the residents. The second sentence tells what the residents did next."
+          ]
+        },
+        {
+          "heading": "4. Answer literal questions with text information",
+          "body": "A literal question asks for information that is directly stated. It may ask who, what, where, when, why, or how. Find the sentence that gives the answer. You may use your own words, but keep the meaning accurate.",
+          "examples": [
+            "Question: Where did the learners plant the seedlings? Text: 'They planted the seedlings beside the school fence.' Answer: They planted them beside the school fence."
+          ]
+        },
+        {
+          "heading": "5. Answer inferential questions with clues",
+          "body": "An inferential question asks you to work out an idea that is not stated directly. Connect clues from the paragraph. Do not make a guess that has no support. Explain the clue or clues that helped you decide.",
+          "examples": [
+            "Text: The ground was wet, and the learners placed their umbrellas near the door. Inference: It had probably rained. Clues: the wet ground and the umbrellas."
+          ]
+        },
+        {
+          "heading": "6. Support your answer with evidence",
+          "body": "Evidence is information from the text that supports an answer. Evidence may be a word, phrase, or sentence. You can quote a short part or explain the detail in your own words. Then tell how it supports your answer. A useful answer pattern is: 'I think ___ because the paragraph says ___. This shows ___.'",
+          "examples": [
+            "Question: How do we know the group worked together? Answer: They shared the tasks. The paragraph says one learner gathered materials while the others prepared the display. This shows that each person helped with the project."
+          ]
+        },
+        {
+          "heading": "7. Read, think, and respond",
+          "body": "A response tells what you think about an idea in the paragraph. A good response stays connected to the text. You may agree, disagree, explain a lesson, or say what action you would take. Give a reason for your response and use a detail from the paragraph when possible.",
+          "examples": [
+            "If a paragraph describes learners helping an older neighbour, you might respond: 'I think helping neighbours is important because people may need support with daily tasks. The paragraph shows that even small acts can be useful.'"
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Understand the whole paragraph",
+          "instructions": "Read each paragraph carefully. Answer the questions. Use details from the paragraph and write in your own words where possible.",
+          "items": [
+            {
+              "prompt": "1. The learners noticed that the school garden had many dry leaves. On Friday, they worked in groups. Some removed the leaves, while others watered the plants and loosened the soil. Their teacher explained that regular care helps plants grow. Question A: What is the paragraph mostly about? Question B: Name two jobs the learners did. Question C: Why is regular care important?",
+              "placeholder": "A. Main idea: ... B. Two jobs: ... C. Why: ..."
+            },
+            {
+              "prompt": "2. Every morning, the local market becomes busy. Farmers bring vegetables and fruits from nearby communities. Buyers compare prices and choose fresh food. Before going home, sellers clean their spaces and put rubbish in proper containers. Question A: Where do farmers bring their products? Question B: What do buyers do? Question C: What does the last sentence tell you about keeping the market clean?",
+              "placeholder": "A. ... B. ... C. ..."
+            },
+            {
+              "prompt": "3. When the class began its reading project, some learners were unsure which book to choose. The teacher showed them how to read the title and look at the short description. The learners then selected books that matched their interests. After reading, they shared one important idea with a partner. Question A: What problem did some learners have? Question B: How did the teacher help? Question C: What happened after the learners read?",
+              "placeholder": "A. ... B. ... C. ..."
+            },
+            {
+              "prompt": "4. The footpath near the river became difficult to use after several days of rain. The soil was soft, and water had collected in low areas. Residents placed a warning sign near the path and asked children to use the safer road. Question A: Why was the footpath difficult to use? Question B: What did the residents do? Question C: Why do you think they asked children to use another road?",
+              "placeholder": "A. ... B. ... C. ..."
+            },
+            {
+              "prompt": "5. Paolo wanted to help his younger sister with her reading. He listened while she read a short story. When she stopped at a difficult word, he encouraged her to sound it out and read the whole sentence again. She finished the story and told him what happened. Question A: What did Paolo do to help? Question B: What did his sister do when she met a difficult word? Question C: What does the paragraph suggest about Paolo? Give a clue.",
+              "placeholder": "A. ... B. ... C. Inference and clue: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Read, infer, and support your response",
+          "instructions": "Read each paragraph. Answer the questions. For an inference or opinion, give a clue or detail from the paragraph that supports your answer.",
+          "items": [
+            {
+              "prompt": "1. The school placed labelled bins near the canteen. One bin was for paper, another was for plastic bottles, and a third was for other rubbish. Learners read the labels before throwing things away. After a few weeks, the school collected clean materials that could be reused or recycled. Question A: What was the purpose of the labelled bins? Question B: What happened after a few weeks? Question C: What can you infer about the learners' actions?",
+              "placeholder": "A. ... B. ... C. Inference with evidence: ..."
+            },
+            {
+              "prompt": "2. At first, the community meeting was quiet. Then a resident suggested repairing the broken streetlight near the crossing. Other people shared their concerns about walking there at night. The group wrote down the problem and agreed to report it to the local office. Question A: What problem did the resident mention? Question B: What did the group decide to do? Question C: What does the paragraph suggest about discussing community problems together?",
+              "placeholder": "A. ... B. ... C. Response with a clue: ..."
+            },
+            {
+              "prompt": "3. Mira borrowed a book about local animals. She read about where the animals live and what they eat. One animal was active at night, so Mira looked up the meaning of the word 'nocturnal' in the glossary. She wrote the meaning in her notebook and used it in a sentence. Question A: What was the book about? Question B: What does 'nocturnal' mean in this paragraph? Question C: What can you infer about how Mira learns new words?",
+              "placeholder": "A. ... B. ... C. Inference with evidence: ..."
+            },
+            {
+              "prompt": "4. The river looked clear near the bridge, but rubbish had gathered along the bank farther downstream. Volunteers collected the rubbish and reminded visitors to use the bins. They also placed a sign asking people not to leave waste near the water. Question A: Where had rubbish gathered? Question B: Name two actions the volunteers took. Question C: Why is it not enough to look only at the water near the bridge when judging the river's condition?",
+              "placeholder": "A. ... B. ... C. Explain using paragraph clues: ..."
+            },
+            {
+              "prompt": "5. During a group task, each learner had a different role. One read the instructions, one gathered the materials, and another recorded the group's ideas. When they disagreed, they listened and explained their reasons. The group finished the task and presented one answer. Question A: What roles did the learners have? Question B: How did they handle disagreement? Question C: What lesson about working in a group can you take from the paragraph? Support your response with a detail.",
+              "placeholder": "A. ... B. ... C. Lesson and evidence: ..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

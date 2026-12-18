@@ -1,0 +1,615 @@
+{
+  "stage": 6,
+  "name": "TEXT & RESPONSE — Understanding and Responding to Text",
+  "audience": "Junior High School learners, Grades 7–10",
+  "description": "Learn to understand a longer text, identify its main idea and important details, make inferences, understand words in context, follow events and changes, and support answers with evidence from the text.",
+  "lessons": [
+    {
+      "id": "read-a-whole-text",
+      "title": "Read a Whole Text and Find Its Message",
+      "focus": "Understand a short text as one complete message, not just separate sentences.",
+      "introduction": "In the earlier stages, you learned to understand words, sentences, added details, and connections between ideas. Now you will read a longer piece of writing. A text may have several sentences or paragraphs. All its parts work together to tell something. When you read, do not stop after understanding one sentence. Ask: What is the whole text mostly telling me? What happens? Who is involved? What important information should I remember?",
+      "sections": [
+        {
+          "heading": "1. A text has a topic",
+          "body": "The topic is the person, place, thing, event, or idea that the text is about. A text may talk about a school garden, a family, a storm, or helping others. The topic is usually only a few words. It is not yet the full message.",
+          "examples": [
+            "A text tells how learners planted vegetables behind their school. Topic: the school garden.",
+            "A text tells about a family preparing for a heavy rain. Topic: a family preparing for rain.",
+            "A text tells how a boy learned to share. Topic: sharing."
+          ]
+        },
+        {
+          "heading": "2. The main idea tells the most important point",
+          "body": "The main idea is what the writer wants you to understand about the topic. It is more than one topic word. Ask: What is the most important thing the text says about this topic?",
+          "examples": [
+            "Topic: school garden. Main idea: Learners worked together to grow vegetables in their school garden.",
+            "Topic: preparing for rain. Main idea: The family prepared their home and supplies before the heavy rain.",
+            "Topic: sharing. Main idea: Sharing helped the boy become a better friend."
+          ]
+        },
+        {
+          "heading": "3. Read all the parts before deciding",
+          "body": "The first sentence may introduce the topic. The next sentences may give actions, reasons, examples, or results. The last sentence may tell what happened in the end. Read the whole text before choosing its main idea.",
+          "examples": [
+            "Mara saw that the classroom was messy. She asked her classmates to help. Some swept the floor while others arranged the books. Soon, the room was clean. The text is not only about Mara seeing a messy room. The whole text is about classmates working together to clean their classroom."
+          ]
+        },
+        {
+          "heading": "4. Notice repeated or important information",
+          "body": "Writers sometimes repeat an idea using different words. They may also give several details about one important point. These details can help you find the main idea. Do not choose a small detail as the main idea if the whole text says something bigger.",
+          "examples": [
+            "A text says the garden needs water, the plants were dry, and the learners made a watering schedule. These details support the bigger idea that the learners cared for the garden.",
+            "A text says Ben carried books, opened the door, and helped an older neighbour. These actions support the idea that Ben was helpful."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "First identify the topic. Then read every sentence. Ask what the whole text is mostly saying. The main idea should include the most important message, not just one small detail.",
+          "examples": [
+            "Topic: helping at home. Main idea: Children can help their family by doing simple household tasks."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Identify the topic and main idea",
+          "instructions": "Read each short text. Write its topic and the main idea. Use your own words. The main idea should tell what the whole text is mostly about.",
+          "items": [
+            {
+              "prompt": "1. Every Friday, the learners clean the school garden. They remove dry leaves, water the plants, and check for insects. Their regular care helps the vegetables grow.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "2. Lito wanted to learn how to cook rice. His grandmother showed him each step. He watched carefully and tried again when the rice was too hard. After some practice, he could cook it well.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "3. The footbridge became slippery after the rain. The barangay placed a warning sign near it. People began walking slowly and carefully when they crossed.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "4. A class collected used paper for recycling. They placed boxes in each room and explained what could be recycled. At the end of the month, they had collected many bundles of paper.",
+              "placeholder": "Topic: ... Main idea: ..."
+            },
+            {
+              "prompt": "5. Ana was afraid to speak in front of the class. She practised her short report at home. Her friend listened and gave kind advice. Ana became more confident during her presentation.",
+              "placeholder": "Topic: ... Main idea: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Choose the whole message",
+          "instructions": "Read each text. Explain the message that connects the details. Avoid writing only one small event.",
+          "items": [
+            {
+              "prompt": "1. Carlo forgot his notebook. He borrowed paper from a classmate and copied the important notes. After class, he placed a reminder in his school bag. What is the whole text mostly telling you?",
+              "placeholder": "The text is mostly about ..."
+            },
+            {
+              "prompt": "2. The creek near the village was full of plastic. Some residents picked up the rubbish. Others placed bins near the path and reminded children not to throw waste into the water. What is the whole text mostly telling you?",
+              "placeholder": "The text is mostly about ..."
+            },
+            {
+              "prompt": "3. Nita's younger brother could not tie his shoes. Nita showed him slowly and let him try. He made mistakes, but she stayed patient. What is the whole text mostly telling you?",
+              "placeholder": "The text is mostly about ..."
+            },
+            {
+              "prompt": "4. The school library was quiet and clean. Learners returned books to the shelves and spoke softly. Many learners visited because they could read and study there comfortably. What is the whole text mostly telling you?",
+              "placeholder": "The text is mostly about ..."
+            },
+            {
+              "prompt": "5. A strong wind damaged some plants in the garden. The learners placed sticks beside the weak stems and moved the pots to a safer place. They checked the plants again the next day. What is the whole text mostly telling you?",
+              "placeholder": "The text is mostly about ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find-important-details",
+      "title": "Find Important Details in a Text",
+      "focus": "Separate details that support the message from details that are less important.",
+      "introduction": "A text gives information through details. A detail is a small piece of information. Some details are very important because they explain the main idea. Other details give extra information, such as a colour or a name. When answering a question, look for the detail that matches what is being asked. Read the whole sentence around it so you do not take the information out of context.",
+      "sections": [
+        {
+          "heading": "1. What is a detail?",
+          "body": "A detail tells more about a person, place, event, or idea. It may tell who did something, what happened, where it happened, when it happened, or why it happened.",
+          "examples": [
+            "Text: The Grade 8 learners planted tomato seeds behind the science room on Monday. Details: who — Grade 8 learners; what — planted tomato seeds; where — behind the science room; when — Monday.",
+            "Text: Joel brought water because the workers were thirsty. Detail: Joel brought water. Reason: the workers were thirsty."
+          ]
+        },
+        {
+          "heading": "2. Important details support the main idea",
+          "body": "An important detail helps explain the main idea. If the main idea is that learners prepared for a storm, details may tell how they secured windows, stored clean water, and listened to weather updates.",
+          "examples": [
+            "Main idea: The family prepared for the storm. Supporting detail: They placed important papers in a waterproof bag.",
+            "Main idea: The class improved its reading corner. Supporting detail: Learners donated books and arranged the shelves."
+          ]
+        },
+        {
+          "heading": "3. Match the question to the text",
+          "body": "Look for key words in the question. If it asks WHO, find a person or group. If it asks WHERE, find a place. If it asks WHY, look for a reason. If it asks HOW, look for the way something was done. Read the nearby words too.",
+          "examples": [
+            "Question: Where did the learners meet? Text: The learners met under the acacia tree beside the school gate. Answer: under the acacia tree, beside the school gate.",
+            "Question: Why did Mila close the window? Text: Mila closed the window because rain was entering the room. Answer: because rain was entering the room."
+          ]
+        },
+        {
+          "heading": "4. Do not confuse a small detail with the main idea",
+          "body": "A text may mention a red bag, a Tuesday, or a small room. These may be true details, but they may not be the most important point. Ask whether the detail helps explain the whole message.",
+          "examples": [
+            "Text: The learners cleaned the riverbank to make the area safer and cleaner. One learner wore a yellow shirt. The yellow shirt is a detail, but it does not explain the main message.",
+            "Text: A family saved money each week to buy a water container. The container was blue. The colour is less important than the family's plan to save money."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Read the question carefully. Find the sentence that gives the answer. Use the exact information from the text, then explain it in your own words when asked.",
+          "examples": [
+            "Question: What did the class collect? Text: The class collected old newspapers for recycling. Answer: They collected old newspapers."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the information",
+          "instructions": "Read each text and answer the question using information from the text. Write a complete answer when possible.",
+          "items": [
+            {
+              "prompt": "1. On Wednesday, the learners placed three rubbish bins near the canteen. They labelled the bins for paper, plastic, and food waste. Where did the learners place the bins?",
+              "placeholder": "They placed the bins ..."
+            },
+            {
+              "prompt": "2. Rina brought an extra pencil because her seatmate had lost hers. Why did Rina bring an extra pencil?",
+              "placeholder": "Rina brought an extra pencil because ..."
+            },
+            {
+              "prompt": "3. The farmers started working early in the morning to avoid the strong afternoon heat. When did the farmers start working?",
+              "placeholder": "They started working ..."
+            },
+            {
+              "prompt": "4. The school nurse taught the learners how to wash their hands properly. Who taught the learners?",
+              "placeholder": "The person who taught them was ..."
+            },
+            {
+              "prompt": "5. The team carried the books in strong boxes so that the books would not get wet. How did the team carry the books?",
+              "placeholder": "The team carried the books ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Important or extra detail?",
+          "instructions": "Read each short text. Write one detail that strongly supports the main idea. Then name one detail that is less important to the main message.",
+          "items": [
+            {
+              "prompt": "1. Main idea: The learners made their classroom safer. Text: They moved bags away from the walkway, fixed a loose shelf, and placed a small blue poster near the door.",
+              "placeholder": "Important detail: ... Less important detail: ..."
+            },
+            {
+              "prompt": "2. Main idea: The family saved water during a dry week. Text: They used a pail to collect rainwater, closed taps tightly, and kept the water container beside a green wall.",
+              "placeholder": "Important detail: ... Less important detail: ..."
+            },
+            {
+              "prompt": "3. Main idea: The reading club helped learners practise reading. Text: Members read short stories aloud, explained new words, and met every Thursday in Room 4.",
+              "placeholder": "Important detail: ... Less important detail: ..."
+            },
+            {
+              "prompt": "4. Main idea: The villagers prepared for a possible flood. Text: They moved important things to higher places, checked the warning updates, and tied a brown dog near the house.",
+              "placeholder": "Important detail: ... Less important detail: ..."
+            },
+            {
+              "prompt": "5. Main idea: The school team practised for the sports meet. Text: They trained after class, followed their coach's instructions, and used a new orange ball.",
+              "placeholder": "Important detail: ... Less important detail: ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "understand-inferences",
+      "title": "Understand What the Text Suggests",
+      "focus": "Make simple inferences using clues from the text and what you already know.",
+      "introduction": "Sometimes a writer does not say every fact directly. The text gives clues, and you use those clues with what you already know. A conclusion you make in this way is called an inference. An inference is not a wild guess. It must have a reason from the text. Read carefully, find the clue, and think about what the clue suggests.",
+      "sections": [
+        {
+          "heading": "1. A clue is information that helps you think",
+          "body": "A clue is a word, action, or fact in the text that helps you understand something. Writers may show how a person feels through actions instead of naming the feeling.",
+          "examples": [
+            "Text: Ben looked at the dark clouds and quickly brought the clothes inside. Clue: dark clouds; brought clothes inside. This suggests he thought rain might come.",
+            "Text: Liza read the same paragraph three times and asked for the meaning of two words. Clue: she read again and asked about words. This suggests she wanted to understand the paragraph."
+          ]
+        },
+        {
+          "heading": "2. Use the text and what you know",
+          "body": "First, find a clue in the text. Next, connect it to something you already know. Then make a careful conclusion. Do not add details that the text does not support.",
+          "examples": [
+            "Text: The floor was wet, and people walked slowly near the door. What you know: A wet floor can be slippery. Inference: People walked slowly to avoid slipping.",
+            "Text: Nilo packed a lunch, a water bottle, and a hat before leaving for a long walk. What you know: A long walk can make a person hungry or thirsty, and the sun can be hot. Inference: Nilo was preparing for the walk."
+          ]
+        },
+        {
+          "heading": "3. Feelings can be shown through actions",
+          "body": "A character may not say, 'I am worried' or 'I am happy.' Look at what the character says and does. These actions can give clues about feelings.",
+          "examples": [
+            "Text: When the teacher called her name, May held her paper tightly and spoke in a very soft voice. Inference: May may feel nervous. Clue: she held the paper tightly and spoke softly.",
+            "Text: Arman jumped up, clapped, and told his family the good news. Inference: Arman may feel excited or happy. Clue: he jumped, clapped, and shared the news."
+          ]
+        },
+        {
+          "heading": "4. Check whether your inference makes sense",
+          "body": "Ask: Which words or actions support my answer? Could another answer also fit the clues? A good inference explains the clue. If you cannot point to a clue, your answer may only be a guess.",
+          "examples": [
+            "Text: The lights went out, and the room became dark. Inference: There may be a power interruption. Clue: the lights went out. This is reasonable, but the text does not tell the exact cause.",
+            "Text: Sara put on a raincoat before walking outside. Inference: She may expect rain or want protection from rain. Clue: she wore a raincoat."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "An inference combines a clue from the text with what you know. Always explain the clue that helped you reach your answer.",
+          "examples": [
+            "Text: The dog ran to the gate and wagged its tail when Ana arrived. Inference: The dog may be happy to see Ana. Clue: it ran to her and wagged its tail."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Make an inference",
+          "instructions": "Read each situation. Write what you think may be true. Then copy or describe the clue that supports your answer.",
+          "items": [
+            {
+              "prompt": "1. The ground was muddy. Carlo's shoes were covered with mud when he entered the house. What can you infer about where Carlo had been? What is your clue?",
+              "placeholder": "I infer that ... My clue is ..."
+            },
+            {
+              "prompt": "2. Dina checked the clock many times while waiting near the school gate. What might Dina be feeling or waiting for? Give a clue.",
+              "placeholder": "I infer that ... My clue is ..."
+            },
+            {
+              "prompt": "3. The classroom became quiet when the principal entered. What can you infer about what the learners did? What clue supports your answer?",
+              "placeholder": "I infer that ... My clue is ..."
+            },
+            {
+              "prompt": "4. Paolo placed his wet umbrella near the door and removed his shoes. What can you infer about the weather before he came inside? Give the clue.",
+              "placeholder": "I infer that ... My clue is ..."
+            },
+            {
+              "prompt": "5. Mira practised her speech every afternoon and asked her sister to listen. What can you infer about Mira's goal? Which details support your answer?",
+              "placeholder": "I infer that ... My clues are ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Explain the clue",
+          "instructions": "Read each short text. Make one reasonable inference and explain how the text supports it. More than one answer may be possible if it fits the clues.",
+          "items": [
+            {
+              "prompt": "1. The sky became dark. Strong wind moved the leaves, and people began bringing their things indoors. What may happen next? Explain the clues.",
+              "placeholder": "I think ... may happen next because ..."
+            },
+            {
+              "prompt": "2. Jessa opened her lunch box and saw that it was empty. She looked at her bag and remembered that she had left her food on the kitchen table. What can you infer about Jessa's lunch?",
+              "placeholder": "I infer that ... The clue is ..."
+            },
+            {
+              "prompt": "3. The small plant leaned toward the window. Its leaves looked dry, and the soil felt hard. What might the plant need? Explain your answer using clues.",
+              "placeholder": "The plant may need ... because ..."
+            },
+            {
+              "prompt": "4. A learner read the instructions, checked each step, and asked one question before starting the activity. What can you infer about the learner's approach?",
+              "placeholder": "I infer that the learner ... The clues are ..."
+            },
+            {
+              "prompt": "5. The road was crowded. A long line of vehicles moved slowly, and several people checked the time. What can you infer about travel on that road at that moment?",
+              "placeholder": "I infer that ... because ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "understand-words-in-context",
+      "title": "Understand Words and Phrases in Context",
+      "focus": "Use nearby sentences and the situation to understand unfamiliar words and expressions.",
+      "introduction": "You may meet a word that you do not know. Do not stop reading at once. Read the words before and after it. Look at what is happening in the text. These clues may help you understand the word. A phrase is a group of words that work together. Sometimes a phrase has a meaning that is different from the exact meaning of each word. Context means the words and sentences around a word or phrase.",
+      "sections": [
+        {
+          "heading": "1. Read around an unfamiliar word",
+          "body": "The sentence before or after an unfamiliar word may explain it. Look for an example, a description, a reason, or a result.",
+          "examples": [
+            "Text: The path was narrow. Only one person could walk on it at a time. The words after narrow explain that it means not wide.",
+            "Text: The room was silent. No one spoke, and even the learners stopped moving. The next sentence helps show that silent means very quiet."
+          ]
+        },
+        {
+          "heading": "2. Use examples as clues",
+          "body": "A writer may give examples to explain a new word. Words such as for example, such as, and including can introduce examples.",
+          "examples": [
+            "Text: We saw several insects, such as ants, beetles, and butterflies. The examples help explain that insects are small living creatures with six legs.",
+            "Text: The family packed supplies, including water, rice, and canned food. The examples show that supplies are things needed for a purpose."
+          ]
+        },
+        {
+          "heading": "3. Use actions and results as clues",
+          "body": "What a person does or what happens next can help explain an unfamiliar word.",
+          "examples": [
+            "Text: The child was exhausted, so she sat down and rested after the long walk. The action of resting suggests exhausted means very tired.",
+            "Text: The glass was fragile, so Ben carried it carefully. The careful action suggests fragile means easy to break."
+          ]
+        },
+        {
+          "heading": "4. Understand a phrase from the whole sentence",
+          "body": "Some phrases are not meant to be understood word by word. For example, 'keep an eye on' means watch or take care of something. Use the whole sentence to understand the phrase.",
+          "examples": [
+            "Please keep an eye on the soup while I answer the door. Meaning: Watch the soup so it does not boil over.",
+            "After the long walk, we were all in the same boat. Meaning: We were all in the same situation."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "When a word is unfamiliar, read around it. Find a clue. Try a meaning that fits the whole sentence. Then reread the sentence with your meaning to check whether it makes sense.",
+          "examples": [
+            "Text: The heavy box was difficult to lift, so two learners carried it together. The word difficult means not easy. The action of needing two learners is a clue."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Use context clues",
+          "instructions": "Read each text. Explain the meaning of the bold idea using the clues around it. Do not use a dictionary first; try the clues in the text.",
+          "items": [
+            {
+              "prompt": "1. The path was slippery after the rain. Lani held the rail and walked slowly so she would not fall. What does slippery mean? Which clue helped you?",
+              "placeholder": "Slippery means ... My clue is ..."
+            },
+            {
+              "prompt": "2. The old chair was sturdy. Even when the heavy bag was placed on it, the chair did not shake or break. What does sturdy mean?",
+              "placeholder": "Sturdy means ... The text tells me this because ..."
+            },
+            {
+              "prompt": "3. The room was crowded. Many people stood near the door, and there were no empty seats. What does crowded mean?",
+              "placeholder": "Crowded means ... My clue is ..."
+            },
+            {
+              "prompt": "4. The farmer was relieved when the rain finally came. He smiled because the dry plants could receive water. What does relieved mean?",
+              "placeholder": "Relieved means ... The clue is ..."
+            },
+            {
+              "prompt": "5. The instructions were clear. Everyone understood what to do and started the task without asking for more explanation. What does clear mean in this text?",
+              "placeholder": "Clear means ... because ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Explain a phrase in context",
+          "instructions": "Read each sentence. Explain what the phrase means in that situation. Use a complete sentence.",
+          "items": [
+            {
+              "prompt": "1. 'Please look after my younger brother while I buy some food.' What does look after mean here?",
+              "placeholder": "Look after means ..."
+            },
+            {
+              "prompt": "2. 'We ran out of water, so we had to ask a neighbour for some.' What does ran out of mean?",
+              "placeholder": "Ran out of means ..."
+            },
+            {
+              "prompt": "3. 'The team worked together to finish the task.' What does worked together mean in this sentence?",
+              "placeholder": "Worked together means ..."
+            },
+            {
+              "prompt": "4. 'Mika gave up trying to open the jar and asked for help.' What does gave up mean here?",
+              "placeholder": "Gave up means ..."
+            },
+            {
+              "prompt": "5. 'The teacher asked us to keep in mind the safety rules.' What does keep in mind mean?",
+              "placeholder": "Keep in mind means ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "follow-events-and-changes",
+      "title": "Follow Events, Causes, and Changes in a Text",
+      "focus": "Understand how events happen, why they happen, and how a situation changes from beginning to end.",
+      "introduction": "A text often tells about events. An event is something that happens. To understand a story or an information text, follow what happens from the beginning to the end. Notice what causes an event, what happens because of it, and how people or situations change. This helps you understand the whole text instead of remembering only one part.",
+      "sections": [
+        {
+          "heading": "1. Follow the order of events",
+          "body": "Events are often told in time order. Words such as first, next, then, later, and finally help show the order. Sometimes a writer tells about an earlier event after describing a later one, so pay attention to time clues.",
+          "examples": [
+            "First, Niko filled a pail. Next, he carried it to the garden. Then, he watered the plants. Finally, he returned the pail.",
+            "In the morning, the road was clear. Later, heavy rain began. By afternoon, water covered part of the road."
+          ]
+        },
+        {
+          "heading": "2. Find what caused an event",
+          "body": "A cause explains why something happened. Ask WHY did this happen? Look for words such as because, since, and as. A cause may also be shown through the facts in the text without a joining word.",
+          "examples": [
+            "The match stopped because the rain became heavy. Cause: heavy rain. Event: the match stopped.",
+            "The plants dried because no one watered them. Cause: no water. Event: the plants dried."
+          ]
+        },
+        {
+          "heading": "3. Find what happened as a result",
+          "body": "An effect or result is what happens because of a cause. Ask WHAT happened after this? A text may use so, therefore, or as a result to show an effect.",
+          "examples": [
+            "The rain became heavy, so the match stopped. Cause: heavy rain. Result: the match stopped.",
+            "The learners practised every day. As a result, they became more confident. Cause: regular practice. Result: greater confidence."
+          ]
+        },
+        {
+          "heading": "4. Notice changes",
+          "body": "A person, place, or situation may be different at the end of a text. Compare the beginning and the ending. Ask: What was it like before? What is it like now? What caused the change?",
+          "examples": [
+            "At first, the reading corner had few books. Learners donated books and arranged them. By the end, the corner had many books and more learners used it. Change: the reading corner became more useful.",
+            "At first, Ben was unsure how to plant seeds. After watching his aunt and practising, he planted them correctly. Change: Ben learned a new skill."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Put events in order, find causes and results, and compare the beginning with the ending. These steps help you explain how the text develops.",
+          "examples": [
+            "The creek was dirty. Residents cleaned it and placed bins nearby. Later, less rubbish was seen along the bank. The cleaning and bins helped improve the creek area."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Follow the events",
+          "instructions": "Read each text. Write the important events in the correct order. Use first, next, then, and finally when helpful.",
+          "items": [
+            {
+              "prompt": "1. Tessa prepared a seed tray. She placed soil in it, made small holes, dropped seeds into the holes, and covered them lightly. What happened first, next, then, and last?",
+              "placeholder": "First ... Next ... Then ... Finally ..."
+            },
+            {
+              "prompt": "2. The power went out during the evening. The family found a flashlight, checked that everyone was safe, and waited until the lights returned. Put the events in order.",
+              "placeholder": "First ... Next ... Then ... Finally ..."
+            },
+            {
+              "prompt": "3. A learner noticed a leak in the classroom roof. She informed the teacher. The teacher moved the books away and reported the problem. What happened in order?",
+              "placeholder": "First ... Next ... Then ... Finally ..."
+            },
+            {
+              "prompt": "4. The class planned a reading activity. They chose a short story, read it quietly, discussed the characters, and wrote a short response. Put the events in order.",
+              "placeholder": "First ... Next ... Then ... Finally ..."
+            },
+            {
+              "prompt": "5. A family noticed that their water container was almost empty. They checked the tap, found a leak, and asked someone to repair it. What happened in order?",
+              "placeholder": "First ... Next ... Then ... Finally ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Explain causes and changes",
+          "instructions": "Read each text. Identify the cause and result, or explain what changed from the beginning to the end.",
+          "items": [
+            {
+              "prompt": "1. The learners watered the plants every morning. After several days, new leaves appeared. What was the cause? What was the result?",
+              "placeholder": "Cause: ... Result: ..."
+            },
+            {
+              "prompt": "2. The road became flooded after hours of heavy rain. Vehicles could not pass through the lowest part of the road. What caused the problem, and what happened because of it?",
+              "placeholder": "Cause: ... Result: ..."
+            },
+            {
+              "prompt": "3. At first, the classroom library was disorganized. The learners sorted the books by topic and placed labels on the shelves. At the end, books were easier to find. What changed?",
+              "placeholder": "At first ... By the end ... The change happened because ..."
+            },
+            {
+              "prompt": "4. Paolo forgot to bring his assignment. He wrote a reminder in his notebook and placed the assignment beside his school bag that evening. What caused Paolo to make a reminder?",
+              "placeholder": "He made a reminder because ..."
+            },
+            {
+              "prompt": "5. The team listened to one another and shared the work fairly. They finished the project before the deadline. What helped the team finish on time?",
+              "placeholder": "The team finished on time because ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support-answers-with-evidence",
+      "title": "Support Your Answers with Evidence",
+      "focus": "Use words or facts from a text to explain why an answer is reasonable.",
+      "introduction": "When you answer a question about a text, it is important to show how you know. Evidence is information from the text that supports an answer. Evidence may be a sentence, an action, a fact, or a detail. You do not need to copy a whole paragraph. Choose the part that best supports your answer and explain how it connects.",
+      "sections": [
+        {
+          "heading": "1. What is evidence?",
+          "body": "Evidence is a detail from the text that helps prove or support an answer. If you say that a character is helpful, find an action in the text that shows the character helping someone.",
+          "examples": [
+            "Answer: Lani is helpful. Evidence: She carried her neighbour's groceries when the neighbour was tired.",
+            "Answer: The weather may change soon. Evidence: The text says dark clouds gathered and strong wind began."
+          ]
+        },
+        {
+          "heading": "2. Match evidence to the question",
+          "body": "Read the question and your answer. Then find a detail that directly supports it. A detail that is true but unrelated is not good evidence.",
+          "examples": [
+            "Question: How do we know the learners cared for the garden? Good evidence: They watered the plants and removed weeds. Unrelated detail: The garden was behind the classroom.",
+            "Question: Why did the family leave early? Good evidence: The text says they wanted to avoid the heavy traffic. Unrelated detail: They carried a blue bag."
+          ]
+        },
+        {
+          "heading": "3. Use a simple answer-and-evidence pattern",
+          "body": "You can answer in two parts: (1) give your answer; (2) give the evidence. You may use the words 'I think this because the text says...' or 'The text shows this when...'.",
+          "examples": [
+            "Question: Was Dina prepared? Answer: Yes, Dina was prepared. Evidence: She packed her books and finished her homework the night before.",
+            "Question: Did the group cooperate? Answer: Yes. Evidence: Each member completed a different task and they combined their work."
+          ]
+        },
+        {
+          "heading": "4. Explain the evidence in your own words",
+          "body": "Sometimes you need to explain why a detail supports your answer. Do not only copy the text. Tell what the detail shows.",
+          "examples": [
+            "Text: Carlo gave his seat to an older passenger. Answer: Carlo was considerate. Explanation: Giving his seat shows that he noticed another person's need and tried to help.",
+            "Text: The learners checked their work before submitting it. Answer: They were careful. Explanation: Checking helped them find and correct mistakes."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "A strong answer is connected to the text. State what you think, point to a detail, and explain how the detail supports your answer. If the text does not give enough information, say that you cannot be sure.",
+          "examples": [
+            "The text says that May practised her speech each afternoon. This supports the idea that she prepared for her presentation."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find evidence",
+          "instructions": "Read each short text. Answer the question and identify the detail that supports your answer.",
+          "items": [
+            {
+              "prompt": "1. The learners noticed that the school path was dark at night. They reported it and asked for a working light near the gate. What shows that the learners wanted the path to be safer?",
+              "placeholder": "Answer: ... Evidence: ..."
+            },
+            {
+              "prompt": "2. Every afternoon, Ruel reviewed his notes and asked his teacher about difficult parts. How do we know Ruel was trying to understand his lessons?",
+              "placeholder": "Answer: ... Evidence: ..."
+            },
+            {
+              "prompt": "3. A storm warning was announced. The family secured the windows, prepared drinking water, and kept a flashlight ready. What shows that the family prepared for the storm?",
+              "placeholder": "Answer: ... Evidence: ..."
+            },
+            {
+              "prompt": "4. Mia saw a younger learner carrying many books. She offered to carry some of them. What detail supports the idea that Mia was helpful?",
+              "placeholder": "Answer: ... Evidence: ..."
+            },
+            {
+              "prompt": "5. The group divided the project into tasks. Each member completed a part, and they checked the final work together. What shows that the group cooperated?",
+              "placeholder": "Answer: ... Evidence: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Answer and explain",
+          "instructions": "Read each text. Give an answer, point to evidence, and explain how the evidence supports your answer. Use your own words.",
+          "items": [
+            {
+              "prompt": "1. At first, the creek was full of rubbish. Residents organized a clean-up and placed bins near the path. A week later, the area looked cleaner. Did the residents' actions help? Explain with evidence.",
+              "placeholder": "I think ... The text says ... This supports my answer because ..."
+            },
+            {
+              "prompt": "2. Ben wanted to improve his reading. He chose a short book, read a few pages each day, and wrote down words he did not understand. What shows that Ben made an effort to improve?",
+              "placeholder": "Ben made an effort because ... Evidence: ... This shows ..."
+            },
+            {
+              "prompt": "3. The class had little time to finish a poster. They agreed on a plan, shared the materials, and worked on different parts at the same time. What helped them finish? Use evidence.",
+              "placeholder": "They finished because ... The evidence is ... This shows ..."
+            },
+            {
+              "prompt": "4. The text says that Liza returned a lost wallet to the school office instead of keeping it. What can you infer about Liza's honesty? Give evidence and explain.",
+              "placeholder": "I infer that ... The text says ... This shows ..."
+            },
+            {
+              "prompt": "5. A farmer noticed that some plants were turning yellow. He checked the soil, added the needed care, and observed the plants for several days. What does this show about the farmer? Support your answer with evidence.",
+              "placeholder": "I think the farmer is ... Evidence: ... This shows ..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
