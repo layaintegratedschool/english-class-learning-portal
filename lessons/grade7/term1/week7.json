@@ -1,29 +1,37 @@
 {
   "week": 7,
   "title": "Types and Purposes of Literary Text",
-  "overview": "Literary texts come in different forms. Readers can identify a text type and consider whether its main purpose is to persuade, inform, or entertain.",
+  "overview": "Literary texts have different forms, such as fables, short stories, novels, poems, and plays. Writers also have purposes: to persuade, inform, or entertain. Learning to recognize both helps readers understand why a text was written.",
   "objectives": [
-    "Identify familiar literary text types.",
-    "Explain the purposes to persuade, inform, and entertain.",
-    "Classify texts using clues from their content and language.",
-    "Explain a selected author’s likely purpose."
+    "Identify common types of literary texts and describe their features.",
+    "Explain the three purposes of writing: persuade, inform, and entertain.",
+    "Use details and language in a text to identify its type and purpose.",
+    "Explain an author's purpose using evidence from the text."
   ],
   "lessons": [
     {
-      "heading": "Types of literary texts",
-      "body": "Common literary forms include fables, short stories, novels, poems, and plays. A fable is a brief story that often teaches a lesson and may use animal characters. A short story is a brief work of fiction. A novel is a longer work of fiction. A poem uses carefully arranged language. A play is written to be performed."
+      "heading": "1. What are literary texts?",
+      "body": "A literary text is a written or spoken work that communicates ideas, experiences, feelings, or imagination through language. Literary texts may tell stories, express emotions, or present events and characters. Examples include fables, short stories, novels, poems, myths, legends, and plays. Each form has features that help readers recognize it."
     },
     {
-      "heading": "Three common purposes: PIE",
-      "body": "Persuade: the writer wants readers to agree with an idea or take action. Inform: the writer wants to explain or give information. Entertain: the writer wants to engage readers through an interesting experience, story, or performance."
+      "heading": "2. Common types of literary texts",
+      "body": "A fable is a short story that teaches a lesson or moral, often using animals as characters; “The Hare and the Tortoise” is an example. A short story is a brief work of fiction that usually focuses on a few characters and one main problem or event. A novel is a longer work of fiction with more developed characters, events, and settings. A poem uses carefully chosen words, lines, and sometimes rhythm or rhyme to express ideas and feelings. A play or drama is written mainly to be performed by actors through dialogue and actions. Myths and legends are traditional stories that explain beliefs, origins, or remarkable people and events."
     },
     {
-      "heading": "Finding the purpose",
-      "body": "Look at the writer’s language and the text’s content. Reasons, opinions, and calls to action may signal persuasion. Facts and explanations may signal informing. A story, humor, suspense, or imaginative events may signal entertainment. Some texts have more than one purpose."
+      "heading": "3. What is the author's purpose?",
+      "body": "An author's purpose is the reason a writer creates a text. The writer may want readers to learn something, agree with an idea, take action, or enjoy a story. To identify the purpose, ask: “What does the writer want me to think, know, feel, or do?” A text's topic alone does not always reveal its purpose; look at the details and the way the writer presents them."
     },
     {
-      "heading": "Author’s purpose",
-      "body": "Ask: What does the writer want the reader to think, know, feel, or do? Support your answer with clues from the text rather than relying only on the title."
+      "heading": "4. The three purposes of writing: PIE",
+      "body": "Remember PIE: Persuade, Inform, Entertain. To persuade means to convince readers to agree with an opinion or do something. Example: a speech asking students to keep the school clean and giving reasons why they should. To inform means to give facts, explain a topic, or teach how something works. Example: a passage explaining how rain forms. To entertain means to interest or amuse readers through a story, humor, adventure, or imaginative events. Example: a funny story about a student's unexpected school day."
+    },
+    {
+      "heading": "5. Clues that help identify the purpose",
+      "body": "A persuasive text often includes an opinion, reasons, supporting examples, and words that encourage action, such as “should” or “join us.” An informative text commonly uses facts, explanations, definitions, and examples. An entertaining text often includes characters, dialogue, humor, suspense, or interesting events. These are clues, not fixed rules: one text can have more than one purpose. Choose the main purpose by asking what the writer is mostly trying to achieve."
+    },
+    {
+      "heading": "6. Text type and purpose are not the same",
+      "body": "Text type tells what kind of text it is; purpose tells why it was written. For example, a speech is a text type or form, while its purpose may be to persuade, inform, or entertain. A short story is a text type, and its main purpose is often to entertain, although it may also teach a lesson. A useful answer names the type, identifies the purpose, and gives a clue from the text. Example: “This is a fable because animals act as characters, and its purpose is to entertain readers while teaching a lesson.”"
     }
   ],
   "practice": [
