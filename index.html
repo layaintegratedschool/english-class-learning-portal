@@ -167,10 +167,10 @@
         <div class="stage-container">
           <button class="stage-card" type="button" data-stepup-stage="1"><h3>STAGE 1 — WORD</h3><p>Word recognition, sound patterns, decoding, blending, and vocabulary.</p></button>
           <button class="stage-card" type="button" data-stepup-stage="2"><h3>STAGE 2 — CORE SENTENCE</h3><p>Learn how words work together to make complete sentences and understand who, what, where, when, and why.</p></button>
-          <div class="stage-card"><h3>STAGE 3 — SENTENCE EXPANSION</h3><p>Instructional materials are being prepared.</p></div>
-          <div class="stage-card"><h3>STAGE 4 — CONNECTING IDEAS</h3><p>Instructional materials are being prepared.</p></div>
-          <div class="stage-card"><h3>STAGE 5 — PARAGRAPH</h3><p>Instructional materials are being prepared.</p></div>
-          <div class="stage-card"><h3>STAGE 6 — TEXT &amp; RESPONSE</h3><p>Instructional materials are being prepared.</p></div>
+          <button class="stage-card" type="button" data-stepup-stage="3"><h3>STAGE 3 — SENTENCE EXPANSION</h3><p>Understand added details and learn how to make a sentence clearer and more complete.</p></button>
+          <button class="stage-card" type="button" data-stepup-stage="4"><h3>STAGE 4 — CONNECTING IDEAS</h3><p>Understand how ideas are connected through reasons, results, and differences.</p></button>
+          <button class="stage-card" type="button" data-stepup-stage="5"><h3>STAGE 5 — PARAGRAPH</h3><p>Understand the main idea, important details, and meaning in a paragraph.</p></button>
+          <button class="stage-card" type="button" data-stepup-stage="6"><h3>STAGE 6 — TEXT &amp; RESPONSE</h3><p>Read longer texts, understand what they mean, and explain your answers.</p></button>
         </div>
       </div>
 
@@ -638,7 +638,15 @@
   }
 
   // STEP-UP learner-facing stage materials and workbook. Answers are stored locally on this device.
-  const stepupStages = {1:{file:"./stepup/stage1.json",cache:"laya_stepup_stage1_word_content_v1",label:"STAGE 1 · WORD"},2:{file:"./stepup/stage2.json",cache:"laya_stepup_stage2_core_sentence_content_v1",label:"STAGE 2 · CORE SENTENCE"}};
+  // Stage files are independent. Add a new stepup/stageN.json file to publish a stage; no further index.html edit is needed.
+  const stepupStages = {
+    1:{file:"./stepup/stage1.json",cache:"laya_stepup_stage1_word_content_v1",label:"STAGE 1 · WORD",heading:"STAGE 1 — WORD"},
+    2:{file:"./stepup/stage2.json",cache:"laya_stepup_stage2_core_sentence_content_v1",label:"STAGE 2 · CORE SENTENCE",heading:"STAGE 2 — CORE SENTENCE"},
+    3:{file:"./stepup/stage3.json",cache:"laya_stepup_stage3_sentence_expansion_content_v1",label:"STAGE 3 · SENTENCE EXPANSION",heading:"STAGE 3 — SENTENCE EXPANSION"},
+    4:{file:"./stepup/stage4.json",cache:"laya_stepup_stage4_connecting_ideas_content_v1",label:"STAGE 4 · CONNECTING IDEAS",heading:"STAGE 4 — CONNECTING IDEAS"},
+    5:{file:"./stepup/stage5.json",cache:"laya_stepup_stage5_paragraph_content_v1",label:"STAGE 5 · PARAGRAPH",heading:"STAGE 5 — PARAGRAPH"},
+    6:{file:"./stepup/stage6.json",cache:"laya_stepup_stage6_text_response_content_v1",label:"STAGE 6 · TEXT & RESPONSE",heading:"STAGE 6 — TEXT & RESPONSE"}
+  };
   let activeStepupData = null;
   let activeStepupStage = 1;
   let activeStepupLesson = 0;
@@ -660,7 +668,7 @@
     activeStepupStage = stageNumberInt;
     activeStepupData = null;
     activeStepupLesson = 0;
-    document.getElementById("stepupViewHeading").textContent = "STEP-UP · " + (stageNumberInt === 1 ? "STAGE 1 — WORD" : "STAGE 2 — CORE SENTENCE");
+    document.getElementById("stepupViewHeading").textContent = "STEP-UP · " + stageConfig.heading;
     stepupLessonContent.innerHTML = '<p class="loading-message">Loading ' + stageConfig.label + ' materials…</p>';
     studentHome.classList.add("hidden"); weeksView.classList.add("hidden"); weekDetailView.classList.add("hidden");
     stepupView.classList.remove("hidden");
@@ -673,7 +681,7 @@
     } catch (error) {
       try { activeStepupData = JSON.parse(localStorage.getItem(stageConfig.cache) || "null"); } catch (_) {}
       if (!activeStepupData) {
-        stepupLessonContent.innerHTML = '<div class="lesson-banner"><h3>' + stageConfig.label + ' materials could not be loaded</h3><p>Reconnect to the internet and reload the page. Once loaded, the materials can be reopened on this device.</p></div>';
+        stepupLessonContent.innerHTML = '<div class="lesson-banner"><h3>' + escapeHTML(stageConfig.label) + ' materials are not available yet</h3><p>The learning materials for this stage have not been added to the website yet. Please return to the STEP-UP dashboard and open a stage with available lessons.</p></div>';
         return;
       }
     }
