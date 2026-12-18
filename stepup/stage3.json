@@ -1,0 +1,659 @@
+{
+  "stage": 3,
+  "name": "SENTENCE EXPANSION — Expanding Meaning",
+  "audience": "Junior High School learners, Grades 7–10",
+  "description": "Learn how extra words and groups of words add information to a basic sentence. Find details that describe people and things, and details that tell how, when, where, how often, and how long an action happens.",
+  "lessons": [
+    {
+      "id": "what-is-added-information",
+      "title": "What Is Added Information?",
+      "focus": "Understand how extra words add more information to a basic sentence",
+      "introduction": "A short sentence can tell us the main idea. We can add more words to give the reader a clearer picture. These extra words give more information. They can tell us what kind, how many, where, when, or how something happens. In this lesson, you will learn to notice the extra information and explain what it tells you.",
+      "sections": [
+        {
+          "heading": "1. Start with the main idea",
+          "body": "First, read the sentence and find its main idea. Ask: Who or what is the sentence about? What happens? These two answers help you understand the basic message.",
+          "examples": [
+            "The dog barked. — Who? The dog. What happened? It barked.",
+            "Mara carried a bag. — Who? Mara. What happened? She carried a bag.",
+            "The children played. — Who? The children. What happened? They played."
+          ]
+        },
+        {
+          "heading": "2. Add words to give more information",
+          "body": "Now look at what happens when we add details. A detail is a small piece of information. It helps us know more about a person, thing, action, place, or time.",
+          "examples": [
+            "The dog barked loudly. — The word loudly tells how the dog barked.",
+            "Mara carried a heavy bag. — Heavy tells what kind of bag it was.",
+            "The children played after class. — After class tells when they played."
+          ]
+        },
+        {
+          "heading": "3. Ask questions to find the detail",
+          "body": "You can find added information by asking simple questions. Ask WHAT KIND? HOW MANY? WHERE? WHEN? or HOW? The words that answer these questions give more information.",
+          "examples": [
+            "A small bird sang. — What kind of bird? A small bird.",
+            "Three pupils smiled. — How many pupils? Three.",
+            "We waited outside. — Where did we wait? Outside.",
+            "Lito walked slowly. — How did Lito walk? Slowly."
+          ]
+        },
+        {
+          "heading": "4. The main idea stays, but the picture becomes clearer",
+          "body": "When we add details, the main idea usually stays the same. We simply learn more about it. Read both sentences and notice the extra information.",
+          "examples": [
+            "Basic: The girl reads.",
+            "With detail: The young girl reads quietly in the library.",
+            "Both sentences tell us that the girl reads. The longer sentence also tells us what kind of girl, how she reads, and where she reads."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Added information gives the reader a clearer picture. Find the main idea first. Then ask what extra information the sentence gives.",
+          "examples": [
+            "The tired farmer rested under a tree at noon. — Main idea: The farmer rested. Details: tired (what kind of farmer), under a tree (where), at noon (when)."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the added information",
+          "instructions": "Read each pair. Write the word or words that give extra information. Then tell what question they answer: WHAT KIND, HOW MANY, WHERE, WHEN, or HOW.",
+          "items": [
+            {
+              "prompt": "1. Basic: The cat slept. Expanded: The fluffy cat slept.",
+              "placeholder": "Which words add information? What question do they answer?"
+            },
+            {
+              "prompt": "2. Basic: Ben has pencils. Expanded: Ben has five pencils.",
+              "placeholder": "Which words add information? What question do they answer?"
+            },
+            {
+              "prompt": "3. Basic: The class met. Expanded: The class met in the library.",
+              "placeholder": "Which words add information? What question do they answer?"
+            },
+            {
+              "prompt": "4. Basic: Ana spoke. Expanded: Ana spoke softly.",
+              "placeholder": "Which words add information? What question do they answer?"
+            },
+            {
+              "prompt": "5. Basic: We visited our aunt. Expanded: We visited our aunt last Sunday.",
+              "placeholder": "Which words add information? What question do they answer?"
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Explain what the detail tells",
+          "instructions": "Read each sentence. Identify the detail and explain what it helps you know. Use your own simple words.",
+          "items": [
+            {
+              "prompt": "1. The little boy kicked the ball.",
+              "placeholder": "What does little tell you?"
+            },
+            {
+              "prompt": "2. Four birds sat on the roof.",
+              "placeholder": "What does four tell you?"
+            },
+            {
+              "prompt": "3. Father arrived before sunrise.",
+              "placeholder": "What does before sunrise tell you?"
+            },
+            {
+              "prompt": "4. The students waited near the gate.",
+              "placeholder": "What does near the gate tell you?"
+            },
+            {
+              "prompt": "5. The old woman walked carefully.",
+              "placeholder": "What does carefully tell you?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describing-people-and-things",
+      "title": "Describing People, Animals, and Things",
+      "focus": "Understand describing words that tell what kind, which one, or how many",
+      "introduction": "Sometimes a sentence names a person or thing, but we want to know more about it. We can add describing words. A describing word gives more information about a person, animal, place, or thing. It can tell its size, color, shape, age, feeling, or number.",
+      "sections": [
+        {
+          "heading": "1. What is a describing word?",
+          "body": "A describing word tells more about a naming word. It helps us picture the person or thing in our mind. In grammar, many describing words are called adjectives. You can remember the simple question: WHAT KIND?",
+          "examples": [
+            "a red bag — What kind of bag? Red.",
+            "a kind teacher — What kind of teacher? Kind.",
+            "a noisy dog — What kind of dog? Noisy.",
+            "a round table — What kind of table? Round."
+          ]
+        },
+        {
+          "heading": "2. Describing words can tell color, size, shape, or feeling",
+          "body": "Look at the naming word. A describing word can tell what it looks like or how a person feels.",
+          "examples": [
+            "blue sky — blue tells the color.",
+            "large room — large tells the size.",
+            "square box — square tells the shape.",
+            "happy child — happy tells the feeling."
+          ]
+        },
+        {
+          "heading": "3. Words can tell which one or how many",
+          "body": "Some words point to a particular person or thing. Other words tell the number. These words help the reader know exactly which person or thing we mean.",
+          "examples": [
+            "that chair — that points to a particular chair.",
+            "my notebook — my tells whose notebook it is.",
+            "two apples — two tells how many apples.",
+            "many people — many tells that there are a lot of people."
+          ]
+        },
+        {
+          "heading": "4. Put describing words in a sentence",
+          "body": "A describing word often comes before the naming word. Read the whole group of words together. Do not stop after finding the describing word; understand what it describes.",
+          "examples": [
+            "The small puppy sleeps. — Small describes puppy.",
+            "Three young dancers practise. — Three tells how many; young tells what kind.",
+            "Our new classroom is bright. — Our tells whose classroom; new describes it; bright tells what it is like."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Describing words add information about naming words. Ask WHAT KIND? WHICH ONE? WHOSE? or HOW MANY? to understand the detail.",
+          "examples": [
+            "The two cheerful girls carried blue bags. — two = how many; cheerful = what kind of girls; blue = what kind of bags."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find what the word describes",
+          "instructions": "Read each sentence. Write the describing word and the naming word it describes.",
+          "items": [
+            {
+              "prompt": "1. The green leaves fell.",
+              "placeholder": "Which word describes what? Write both words."
+            },
+            {
+              "prompt": "2. A gentle horse walked past us.",
+              "placeholder": "Which word describes what? Write both words."
+            },
+            {
+              "prompt": "3. The round moon shone brightly.",
+              "placeholder": "Which word describes what? Write both words."
+            },
+            {
+              "prompt": "4. My younger sister smiled.",
+              "placeholder": "Which word describes what? Write both words."
+            },
+            {
+              "prompt": "5. The empty bottle rolled away.",
+              "placeholder": "Which word describes what? Write both words?"
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Add a useful description",
+          "instructions": "Add one or more describing words to make each sentence clearer. Then write the complete sentence.",
+          "items": [
+            {
+              "prompt": "1. The dog ran.",
+              "placeholder": "Describe the dog or tell how it ran."
+            },
+            {
+              "prompt": "2. I bought a notebook.",
+              "placeholder": "Describe the notebook."
+            },
+            {
+              "prompt": "3. The pupils entered the room.",
+              "placeholder": "Tell how many pupils or what kind of room."
+            },
+            {
+              "prompt": "4. A bird sat on the branch.",
+              "placeholder": "Describe the bird or the branch."
+            },
+            {
+              "prompt": "5. The child opened the box.",
+              "placeholder": "Describe the child or the box."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telling-how-when-where",
+      "title": "Telling How, When, and Where Something Happens",
+      "focus": "Understand details that explain how, when, and where an action happens",
+      "introduction": "A sentence can tell what a person does. It can also tell how the person does it, when it happens, and where it happens. These details help us imagine the action and understand the message more clearly.",
+      "sections": [
+        {
+          "heading": "1. Details that tell HOW",
+          "body": "Ask HOW? to find out the way an action happens. The answer may tell whether someone moves quickly, speaks softly, works carefully, or acts happily.",
+          "examples": [
+            "The baby cried loudly. — How did the baby cry? Loudly.",
+            "Rosa writes neatly. — How does Rosa write? Neatly.",
+            "The old man walked slowly. — How did he walk? Slowly."
+          ]
+        },
+        {
+          "heading": "2. Details that tell WHEN",
+          "body": "Ask WHEN? to find the time of an action. The answer may be a time, a day, a date, or a time expression such as in the morning or after lunch.",
+          "examples": [
+            "We exercise every morning. — When do we exercise? Every morning.",
+            "The bus arrived at six o’clock. — When did it arrive? At six o’clock.",
+            "They will visit us tomorrow. — When will they visit? Tomorrow."
+          ]
+        },
+        {
+          "heading": "3. Details that tell WHERE",
+          "body": "Ask WHERE? to find the place of an action. The answer may name a room, building, town, or a position such as beside the door or under the table.",
+          "examples": [
+            "The children played in the yard. — Where did they play? In the yard.",
+            "My shoes are under the bed. — Where are the shoes? Under the bed.",
+            "We studied at the town library. — Where did we study? At the town library."
+          ]
+        },
+        {
+          "heading": "4. One sentence can give several details",
+          "body": "A sentence can tell how, when, and where in one message. Read the whole sentence. Find each detail and connect it to the action.",
+          "examples": [
+            "The pupils sang happily in the hall yesterday.",
+            "How? Happily. Where? In the hall. When? Yesterday.",
+            "The main action is sang. The other details tell us more about that action."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Ask HOW, WHEN, and WHERE. These questions help you find details about an action. A sentence may have one, two, or all three kinds of details.",
+          "examples": [
+            "Lina carefully placed the books on the shelf after class. — How? Carefully. Where? On the shelf. When? After class."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Ask the right question",
+          "instructions": "For each sentence, find the underlined idea described in the prompt. Write HOW, WHEN, or WHERE, then give the detail.",
+          "items": [
+            {
+              "prompt": "1. The pupils talked quietly. Find the detail about the way they talked.",
+              "placeholder": "Write the question and the answer."
+            },
+            {
+              "prompt": "2. We will clean the room on Friday. Find the time detail.",
+              "placeholder": "Write the question and the answer."
+            },
+            {
+              "prompt": "3. The puppy slept beside the door. Find the place detail.",
+              "placeholder": "Write the question and the answer."
+            },
+            {
+              "prompt": "4. My uncle drives carefully at night. Find the HOW detail.",
+              "placeholder": "Write the question and the answer."
+            },
+            {
+              "prompt": "5. The team practised at the gym yesterday. Find the WHEN detail.",
+              "placeholder": "Write the question and the answer."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Add a detail to the action",
+          "instructions": "Add a detail that answers the question. Write the whole sentence again.",
+          "items": [
+            {
+              "prompt": "1. The girl danced. Add HOW.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "2. Our family eats dinner. Add WHEN.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "3. The boys played football. Add WHERE.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "4. The teacher explained the task. Add HOW and WHEN.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "5. The children read books. Add WHERE and WHEN.",
+              "placeholder": "Write the expanded sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-about-actions",
+      "title": "Adding Details About Actions",
+      "focus": "Notice words and word groups that tell more about an action",
+      "introduction": "An action word tells what happens. We can add details to explain the action more fully. These details may tell how the action happens, how often it happens, how long it happens, or how much of something is involved. Learning to notice these details helps you make a clear picture of what is happening.",
+      "sections": [
+        {
+          "heading": "1. A detail can tell how an action happens",
+          "body": "Some words explain the way a person does something. They often answer HOW?",
+          "examples": [
+            "The teacher spoke clearly. — Clearly tells how the teacher spoke.",
+            "The child answered politely. — Politely tells how the child answered.",
+            "The workers lifted the box carefully. — Carefully tells how they lifted it."
+          ]
+        },
+        {
+          "heading": "2. A detail can tell how often",
+          "body": "Some details tell how many times or how regularly an action happens. Ask HOW OFTEN?",
+          "examples": [
+            "I brush my teeth twice a day. — Twice a day tells how often.",
+            "We visit our grandparents every month. — Every month tells how often.",
+            "The bell rings once. — Once tells how often."
+          ]
+        },
+        {
+          "heading": "3. A detail can tell how long",
+          "body": "Some details tell the length of time an action continues. Ask HOW LONG?",
+          "examples": [
+            "The class waited for ten minutes. — For ten minutes tells how long.",
+            "Mila studied all evening. — All evening tells how long.",
+            "The rain continued for two hours. — For two hours tells how long."
+          ]
+        },
+        {
+          "heading": "4. A detail can tell how much or how many",
+          "body": "A sentence may also tell the amount or number involved in an action. This helps us understand the size of the action or the amount of something.",
+          "examples": [
+            "He drank two glasses of water. — Two glasses tells how much he drank.",
+            "The pupils planted ten trees. — Ten tells how many trees they planted.",
+            "She added a little sugar. — A little tells the amount of sugar."
+          ]
+        },
+        {
+          "heading": "5. Do not confuse the action with its detail",
+          "body": "The action tells what happens. The detail gives extra information about the action or the thing involved. Read the sentence and ask what each part tells you.",
+          "examples": [
+            "The pupils worked quietly for an hour. — Action: worked. How? Quietly. How long? For an hour.",
+            "Nina reads two stories every night. — Action: reads. How many? Two stories. How often/when? Every night."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Details can tell how, how often, how long, or how much/how many. Find the action first, then ask the questions to understand the extra information.",
+          "examples": [
+            "The boys practised twice a week for one hour. — Action: practised. How often? Twice a week. How long? For one hour."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — What does the detail tell?",
+          "instructions": "Read each sentence. Identify the detail and write whether it tells HOW, HOW OFTEN, HOW LONG, or HOW MUCH/HOW MANY.",
+          "items": [
+            {
+              "prompt": "1. The nurse checked the patient carefully.",
+              "placeholder": "Find the detail and name the question it answers."
+            },
+            {
+              "prompt": "2. Our class meets every Monday.",
+              "placeholder": "Find the detail and name the question it answers."
+            },
+            {
+              "prompt": "3. The children played for thirty minutes.",
+              "placeholder": "Find the detail and name the question it answers."
+            },
+            {
+              "prompt": "4. Carlo bought six oranges.",
+              "placeholder": "Find the detail and name the question it answers."
+            },
+            {
+              "prompt": "5. Mother added a little salt.",
+              "placeholder": "Find the detail and name the question it answers."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Expand the action",
+          "instructions": "Add the kind of detail requested. Write a complete sentence.",
+          "items": [
+            {
+              "prompt": "1. The pupils listened. Add HOW.",
+              "placeholder": "Write your expanded sentence."
+            },
+            {
+              "prompt": "2. I practise reading. Add HOW OFTEN.",
+              "placeholder": "Write your expanded sentence."
+            },
+            {
+              "prompt": "3. The team trained. Add HOW LONG.",
+              "placeholder": "Write your expanded sentence."
+            },
+            {
+              "prompt": "4. She picked flowers. Add HOW MANY.",
+              "placeholder": "Write your expanded sentence."
+            },
+            {
+              "prompt": "5. He poured water. Add HOW MUCH.",
+              "placeholder": "Write your expanded sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combine-details",
+      "title": "Putting More Than One Detail Together",
+      "focus": "Understand how several details work together in one sentence",
+      "introduction": "A sentence can have more than one detail. One detail may describe a person or thing. Another may tell how, when, or where an action happens. When you read a longer sentence, do not feel that every word is a new main idea. Look for the main idea first. Then connect each detail to the part it explains.",
+      "sections": [
+        {
+          "heading": "1. Find the main idea before the details",
+          "body": "Long sentences can seem difficult because they have many words. Start by finding who or what the sentence is about and what happens. This gives you the basic message.",
+          "examples": [
+            "The young boy carried a box. — Who? The young boy. What happened? He carried a box.",
+            "The young boy carried a heavy box. — The main idea is still that the boy carried a box. Heavy describes the box."
+          ]
+        },
+        {
+          "heading": "2. One detail can describe a person or thing",
+          "body": "Look for words that tell what kind of person or thing is being talked about. These words help you picture the person or thing.",
+          "examples": [
+            "The tired farmer rested. — Tired describes the farmer.",
+            "A bright yellow kite flew. — Bright and yellow describe the kite.",
+            "Three little ducks swam. — Three tells how many; little describes the ducks."
+          ]
+        },
+        {
+          "heading": "3. Other details can explain the action",
+          "body": "Look for details that tell how, when, or where the action happens. These details connect to the action, not necessarily to the person or thing.",
+          "examples": [
+            "The tired farmer rested under the tree. — Under the tree tells where he rested.",
+            "The children sang happily after lunch. — Happily tells how they sang; after lunch tells when.",
+            "The driver stopped the bus near the bridge. — Near the bridge tells where the driver stopped it."
+          ]
+        },
+        {
+          "heading": "4. Read a sentence in parts",
+          "body": "When a sentence has many details, divide it into small parts to understand it. First find the main idea. Then ask a question for each extra detail. Put the answers together to understand the full message.",
+          "examples": [
+            "The three excited pupils walked quickly to the school library before class.",
+            "Main idea: The pupils walked.",
+            "Who? The pupils. How many/kind? Three excited pupils. How? Quickly. Where? To the school library. When? Before class.",
+            "Full meaning: Three excited pupils went quickly to the school library before class."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "A longer sentence may still have one main idea with several details. Find the main idea first. Then ask questions to understand what each detail adds.",
+          "examples": [
+            "The small brown dog slept peacefully beside the gate all afternoon. — Main idea: The dog slept. Details describe the dog, tell how it slept, where it slept, and when/how long."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Break the sentence into parts",
+          "instructions": "For each sentence, write the main idea first. Then identify at least two details and explain what each detail tells.",
+          "items": [
+            {
+              "prompt": "1. The two young boys ran quickly across the field after school.",
+              "placeholder": "Main idea: ... Details: ..."
+            },
+            {
+              "prompt": "2. Our kind teacher read a funny story to the class yesterday.",
+              "placeholder": "Main idea: ... Details: ..."
+            },
+            {
+              "prompt": "3. A small white cat slept quietly on the sofa all morning.",
+              "placeholder": "Main idea: ... Details: ..."
+            },
+            {
+              "prompt": "4. The hungry children ate warm soup in the kitchen.",
+              "placeholder": "Main idea: ... Details: ..."
+            },
+            {
+              "prompt": "5. My older brother carefully fixed the broken chair last night.",
+              "placeholder": "Main idea: ... Details: ..."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Build a sentence with details",
+          "instructions": "Start with the basic sentence. Add the details requested. You may choose your own words, but make sure the sentence is clear.",
+          "items": [
+            {
+              "prompt": "1. Basic: The girl smiled. Add what kind of girl and how she smiled.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "2. Basic: The birds flew. Add how many birds and where they flew.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "3. Basic: Father worked. Add how he worked and when.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "4. Basic: The pupils cleaned the room. Add which pupils and how they cleaned.",
+              "placeholder": "Write the expanded sentence."
+            },
+            {
+              "prompt": "5. Basic: The dog waited. Add where and how long it waited.",
+              "placeholder": "Write the expanded sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expand-and-compare-sentences",
+      "title": "Expand and Compare Sentences",
+      "focus": "Use details to make sentences clearer without changing the main idea",
+      "introduction": "You can make a sentence clearer by adding useful details. But more words do not always mean better meaning. The details should help the reader understand the person, thing, or action. In this lesson, you will compare short and expanded sentences, choose useful details, and write your own expanded sentences.",
+      "sections": [
+        {
+          "heading": "1. Compare a short sentence and an expanded sentence",
+          "body": "Read the two sentences. Ask what information the longer sentence adds. Check whether the main idea stays the same.",
+          "examples": [
+            "Short: The student answered.",
+            "Expanded: The nervous student answered the difficult question quietly.",
+            "Both tell us that the student answered. The expanded sentence tells what kind of student, what she answered, and how she answered."
+          ]
+        },
+        {
+          "heading": "2. Choose details that help the reader",
+          "body": "A useful detail gives information that helps us picture or understand the message. A detail should fit the sentence and make sense.",
+          "examples": [
+            "Clear: The little girl carried a heavy bag. — Heavy helps us picture the bag.",
+            "Clear: The pupils waited outside the office. — Outside the office tells where.",
+            "Does not fit: The pencil slept loudly. — The words do not make a sensible message because a pencil cannot sleep."
+          ]
+        },
+        {
+          "heading": "3. Add details without losing the main idea",
+          "body": "Keep the basic message. Add information that describes the person or thing, or explains the action. Read your new sentence to check that it still makes sense.",
+          "examples": [
+            "Basic: The farmer planted seeds.",
+            "Expanded: The hardworking farmer planted corn seeds carefully in the field early in the morning.",
+            "The main idea is still that the farmer planted seeds. The added words tell more about the farmer, the seeds, how, where, and when."
+          ]
+        },
+        {
+          "heading": "4. Read expanded sentences slowly",
+          "body": "When you see a long sentence, pause after each group of words. Find the main idea. Then connect each detail to the correct person, thing, or action. This makes a long sentence easier to understand.",
+          "examples": [
+            "The cheerful children from Grade 7 carried their colorful projects carefully to the hall before the program.",
+            "Main idea: The children carried their projects.",
+            "Who/which children? Cheerful children from Grade 7. What kind of projects? Colorful. How? Carefully. Where? To the hall. When? Before the program."
+          ]
+        },
+        {
+          "heading": "5. Check your expanded sentence",
+          "body": "After writing, ask yourself: Does my sentence tell a complete idea? Do the added words give useful information? Do the details match the person, thing, or action? Is the sentence easy to understand?",
+          "examples": [
+            "Basic: The woman spoke.",
+            "Expanded: The woman spoke clearly to the visitors during the meeting.",
+            "The sentence is complete. Clearly tells how; to the visitors tells who listened; during the meeting tells when."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Expand a sentence by adding details that make the main idea clearer. Keep the message sensible. Read the sentence again to check that all details fit.",
+          "examples": [
+            "Basic: The boy kicked the ball. Expanded: The young boy kicked the red ball hard across the yard."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Compare and understand",
+          "instructions": "Read each pair. Explain what the expanded sentence tells you that the short sentence does not.",
+          "items": [
+            {
+              "prompt": "1. Short: The dog barked. Expanded: The large black dog barked loudly at the stranger.",
+              "placeholder": "What extra information do you learn?"
+            },
+            {
+              "prompt": "2. Short: We studied. Expanded: We studied quietly in the classroom after lunch.",
+              "placeholder": "What extra information do you learn?"
+            },
+            {
+              "prompt": "3. Short: The girl drew a picture. Expanded: The young girl drew a colorful picture of a mountain.",
+              "placeholder": "What extra information do you learn?"
+            },
+            {
+              "prompt": "4. Short: The bus stopped. Expanded: The crowded bus stopped near the market at noon.",
+              "placeholder": "What extra information do you learn?"
+            },
+            {
+              "prompt": "5. Short: Father repaired the chair. Expanded: Father carefully repaired the broken wooden chair yesterday.",
+              "placeholder": "What extra information do you learn?"
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Expand your own sentences",
+          "instructions": "Rewrite each basic sentence. Add at least two useful details. Make sure the sentence remains clear and sensible.",
+          "items": [
+            {
+              "prompt": "1. The teacher entered.",
+              "placeholder": "Write an expanded sentence with at least two details."
+            },
+            {
+              "prompt": "2. The children played.",
+              "placeholder": "Write an expanded sentence with at least two details."
+            },
+            {
+              "prompt": "3. My friend helped me.",
+              "placeholder": "Write an expanded sentence with at least two details."
+            },
+            {
+              "prompt": "4. The rain fell.",
+              "placeholder": "Write an expanded sentence with at least two details."
+            },
+            {
+              "prompt": "5. The farmer worked.",
+              "placeholder": "Write an expanded sentence with at least two details."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
