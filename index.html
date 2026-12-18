@@ -71,6 +71,21 @@
     .admin-results th, .admin-results td { padding: 10px; border-bottom: 1px solid #e1e8e1; text-align: left; }
     .admin-results th { background: #f1f6f1; color: #173b32; }
 
+
+    .stage-card { width:100%; text-align:left; cursor:pointer; font:inherit; }
+    .stage-card:disabled { cursor:not-allowed; opacity:.65; }
+    .stage-card:not(:disabled):hover { background:#f2f5eb; transform:translateY(-1px); }
+    .stepup-lesson-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:18px 0; }
+    .stepup-lesson-button { margin:0; padding:14px; background:#f8faf7; color:#173b32; border:1px solid #dce5dd; text-align:left; }
+    .stepup-lesson-button.active { border:2px solid #245748; background:#edf4ee; }
+    .stepup-workbook { margin-top:18px; padding:18px; border:1px solid #dce5dd; border-radius:12px; background:#fff; }
+    .stepup-answer { width:100%; min-height:82px; margin:8px 0 14px; padding:12px; border:1px solid #dce2dc; border-radius:9px; font:inherit; resize:vertical; }
+    .stepup-save { max-width:260px; }
+    .stepup-status { color:#526057; font-size:13px; min-height:20px; }
+    .stepup-example { padding:12px 14px; margin:10px 0; border-left:4px solid #a47b35; background:#fbfaf6; border-radius:7px; }
+    .stepup-content { line-height:1.65; }
+    @media(max-width:520px){.stepup-lesson-grid{grid-template-columns:1fr;}}
+
     @media (max-width: 520px) { .login-card { padding: 22px; } .term-container, .week-container { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -150,12 +165,12 @@
         <h2 class="step-up-heading">STEP-UP Reading Intervention Program</h2>
         <p class="step-up-intro">Explore the reading intervention materials organized according to reading stages.</p>
         <div class="stage-container">
-          <div class="stage-card"><h3>STAGE 1 — WORD</h3><p>Reading intervention materials</p></div>
-          <div class="stage-card"><h3>STAGE 2 — CORE SENTENCE</h3><p>Reading intervention materials</p></div>
-          <div class="stage-card"><h3>STAGE 3 — SENTENCE EXPANSION</h3><p>Reading intervention materials</p></div>
-          <div class="stage-card"><h3>STAGE 4 — CONNECTING IDEAS</h3><p>Reading intervention materials</p></div>
-          <div class="stage-card"><h3>STAGE 5 — PARAGRAPH</h3><p>Reading intervention materials</p></div>
-          <div class="stage-card"><h3>STAGE 6 — TEXT &amp; RESPONSE</h3><p>Reading intervention materials</p></div>
+          <button class="stage-card" type="button" data-stepup-stage="1"><h3>STAGE 1 — WORD</h3><p>Word recognition, sound patterns, decoding, blending, and vocabulary.</p></button>
+          <div class="stage-card"><h3>STAGE 2 — CORE SENTENCE</h3><p>Instructional materials are being prepared.</p></div>
+          <div class="stage-card"><h3>STAGE 3 — SENTENCE EXPANSION</h3><p>Instructional materials are being prepared.</p></div>
+          <div class="stage-card"><h3>STAGE 4 — CONNECTING IDEAS</h3><p>Instructional materials are being prepared.</p></div>
+          <div class="stage-card"><h3>STAGE 5 — PARAGRAPH</h3><p>Instructional materials are being prepared.</p></div>
+          <div class="stage-card"><h3>STAGE 6 — TEXT &amp; RESPONSE</h3><p>Instructional materials are being prepared.</p></div>
         </div>
       </div>
 
@@ -170,6 +185,14 @@
         <button id="backToWeeksButton" class="back-button" type="button">← Back to Weeks</button>
         <h2 id="weekDetailTitle" class="view-heading">TERM 1 — WEEK 1</h2>
         <div id="lessonContent" class="lesson-content"></div>
+      </div>
+
+      <div id="stepupView" class="hidden">
+        <button id="backToStepupDashboard" class="back-button" type="button">← Back to Dashboard</button>
+        <h2 class="view-heading">STEP-UP · STAGE 1 — WORD</h2>
+        <p class="view-description">Work through the lessons in order. Read the explanations and examples, then complete the workbook activities directly on this page. Your answers are saved on this device.</p>
+        <div id="stepupLessonNav" class="stepup-lesson-grid"></div>
+        <div id="stepupLessonContent" class="stepup-content"></div>
       </div>
     </div>
 
@@ -356,6 +379,7 @@
     studentHome.classList.remove("hidden");
     weeksView.classList.add("hidden");
     weekDetailView.classList.add("hidden");
+    document.getElementById("stepupView").classList.add("hidden");
   }
 
   function escapeHTML(value) {
@@ -612,6 +636,90 @@
     weekDetailView.classList.remove("hidden");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
+
+  // STEP-UP learner-facing Stage 1 content and workbook. Answers are stored locally on this device.
+  let stepupStage1 = null;
+  let activeStepupLesson = 0;
+  const stepupView = document.getElementById("stepupView");
+  const stepupLessonNav = document.getElementById("stepupLessonNav");
+  const stepupLessonContent = document.getElementById("stepupLessonContent");
+
+  function stepupAnswerKey(lessonId, activityIndex, itemIndex) {
+    return "laya_stepup_" + (currentUser?.id || "guest") + "_stage1_" + lessonId + "_" + activityIndex + "_" + itemIndex;
+  }
+  function stepupCompletedKey(lessonId) {
+    return "laya_stepup_" + (currentUser?.id || "guest") + "_stage1_completed_" + lessonId;
+  }
+
+  async function openStepupStage(stageNumber) {
+    if (Number(stageNumber) !== 1) return;
+    stepupLessonContent.innerHTML = '<p class="loading-message">Loading Stage 1 materials…</p>';
+    studentHome.classList.add("hidden"); weeksView.classList.add("hidden"); weekDetailView.classList.add("hidden");
+    stepupView.classList.remove("hidden");
+    window.scrollTo({top:0,behavior:"smooth"});
+    if (!stepupStage1) {
+      const cacheKey = "laya_stepup_stage1_word_content_v1";
+      try {
+        const response = await fetch("./stepup/stage1.json", {cache:"no-cache"});
+        if (!response.ok) throw new Error("Stage 1 file was not found.");
+        stepupStage1 = await response.json();
+        try { localStorage.setItem(cacheKey, JSON.stringify(stepupStage1)); } catch (_) {}
+      } catch (error) {
+        try { stepupStage1 = JSON.parse(localStorage.getItem(cacheKey) || "null"); } catch (_) {}
+        if (!stepupStage1) {
+          stepupLessonContent.innerHTML = '<div class="lesson-banner"><h3>Stage 1 materials could not be loaded</h3><p>Reconnect to the internet and reload the page. Once loaded, the materials can be reopened on this device.</p></div>';
+          return;
+        }
+      }
+    }
+    renderStepupLessonNav();
+    renderStepupLesson(activeStepupLesson);
+  }
+
+  function renderStepupLessonNav() {
+    stepupLessonNav.innerHTML = "";
+    stepupStage1.lessons.forEach((lesson,index) => {
+      const button = document.createElement("button");
+      button.type = "button"; button.className = "stepup-lesson-button" + (index===activeStepupLesson?" active":"");
+      const completed = localStorage.getItem(stepupCompletedKey(lesson.id)) === "true";
+      button.innerHTML = '<strong>LESSON ' + (index+1) + '</strong><br>' + escapeHTML(lesson.title) + '<br><span class="note">' + (completed ? 'Workbook saved' : lesson.focus) + '</span>' ;
+      button.addEventListener("click",()=>{activeStepupLesson=index;renderStepupLessonNav();renderStepupLesson(index);});
+      stepupLessonNav.appendChild(button);
+    });
+  }
+
+  function renderStepupLesson(index) {
+    const lesson = stepupStage1.lessons[index];
+    if (!lesson) return;
+    const sections = lesson.sections.map(section => '<section class="lesson-section"><h3>' + escapeHTML(section.heading) + '</h3><p>' + escapeHTML(section.body) + '</p>' + (section.examples||[]).map(example=>'<div class="stepup-example">' + escapeHTML(example) + '</div>').join("") + '</section>').join("");
+    const activities = lesson.activities.map((activity,aIndex) => {
+      const prompts = activity.items.map((item,iIndex) => {
+        const key=stepupAnswerKey(lesson.id,aIndex,iIndex);
+        let saved=""; try{saved=localStorage.getItem(key)||"";}catch(_){}
+        return '<label for="' + key + '">' + escapeHTML(item.prompt) + '</label><textarea class="stepup-answer" id="' + key + '" data-stepup-answer="' + key + '" placeholder="' + escapeHTML(item.placeholder||"Type your answer here…") + '">' + escapeHTML(saved) + '</textarea>';
+      }).join("");
+      return '<section class="stepup-workbook"><h3>' + escapeHTML(activity.title) + '</h3><p>' + escapeHTML(activity.instructions) + '</p>' + prompts + '</section>';
+    }).join("");
+    const saved = localStorage.getItem(stepupCompletedKey(lesson.id)) === "true";
+    stepupLessonContent.innerHTML = '<div class="lesson-banner"><p><strong>STAGE 1 · WORD · LESSON ' + (index+1) + ' OF ' + stepupStage1.lessons.length + '</strong></p><h2>' + escapeHTML(lesson.title) + '</h2><p>' + escapeHTML(lesson.introduction) + '</p></div>' + sections + '<h2>My Learner Workbook</h2><p class="view-description">Write your answers in the spaces below. Your work is saved in this browser on this device when you select Save My Answers.</p>' + activities + '<button class="stepup-save" id="saveStepupAnswers" type="button">Save My Answers</button><p id="stepupSaveStatus" class="stepup-status" role="status">' + (saved?'Your answers were previously saved on this device.':'Your answers have not been marked as saved yet.') + '</p>' + (index < stepupStage1.lessons.length-1 ? '<button class="stepup-save" id="nextStepupLesson" type="button">Save and Continue to Next Lesson →</button>' : '<div class="lesson-banner"><strong>You have reached the final Stage 1 lesson.</strong><p>Review your saved answers and ask your teacher to check your progress.</p></div>');
+    function saveStepupAnswers(){
+      document.querySelectorAll("[data-stepup-answer]").forEach(field=>{try{localStorage.setItem(field.dataset.stepupAnswer,field.value);}catch(_){}});
+      localStorage.setItem(stepupCompletedKey(lesson.id),"true");
+      const status=document.getElementById("stepupSaveStatus"); if(status) status.textContent="Your answers have been saved on this device.";
+      renderStepupLessonNav();
+    }
+    document.querySelectorAll("[data-stepup-answer]").forEach(field=>field.addEventListener("input",()=>{
+      try { localStorage.setItem(field.dataset.stepupAnswer, field.value); } catch (_) {}
+      const status=document.getElementById("stepupSaveStatus");
+      if(status) status.textContent="Your latest changes are being saved on this device. Select Save My Answers when you finish this lesson.";
+    }));
+    document.getElementById("saveStepupAnswers").addEventListener("click",saveStepupAnswers);
+    const next=document.getElementById("nextStepupLesson");
+    if(next) next.addEventListener("click",()=>{saveStepupAnswers();activeStepupLesson=index+1;renderStepupLessonNav();renderStepupLesson(activeStepupLesson);window.scrollTo({top:0,behavior:"smooth"});});
+  }
+
+  document.querySelectorAll("[data-stepup-stage]").forEach(button=>button.addEventListener("click",()=>openStepupStage(button.dataset.stepupStage)));
+  document.getElementById("backToStepupDashboard").addEventListener("click",showStudentHome);
 
   document.querySelectorAll(".term-card").forEach(card => {
     card.addEventListener("click", () => openTerm(card.dataset.term));
