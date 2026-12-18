@@ -1,142 +1,228 @@
 {
   "week": 9,
-  "title": "Revising Literary Texts for Coherence and Cohesion",
-  "overview": "This week develops the writing of an original short story through story mapping, plot sequencing, drafting, and improving coherence and cohesion. The lesson plan uses “We Filipinos Are Mild Drinkers” by Alejandro R. Roces as a reference text.",
+  "title": "Steps in the Writing Process: Constructing a Timeline of Events for a Short Story",
+  "overview": "Good stories are planned, organized, written, and improved. In this lesson, learn the five steps of the writing process and how a story timeline helps arrange events from beginning to end.",
   "objectives": [
-    "Identify the stages of the writing process.",
-    "Use story elements to plan a short story.",
-    "Arrange events in a timeline.",
-    "Develop a coherent draft from planned events."
+    "Identify and explain the five steps in the writing process.",
+    "Use a story map and timeline to organize the elements and events of a short story.",
+    "Develop a story draft with connected events and useful details.",
+    "Revise and edit a story to improve coherence, cohesion, and correctness.",
+    "Prepare and share a polished final story."
   ],
   "lessons": [
     {
-      "heading": "The writing process",
-      "body": "Prewriting: choose a topic, purpose, audience, and ideas. Drafting: turn ideas into sentences and paragraphs. Revising: improve ideas, organization, details, and clarity. Editing: correct grammar, spelling, capitalization, and punctuation. Publishing: prepare and share the final work."
+      "heading": "1. Writing is a process",
+      "body": "Writing a good story does not usually happen in one try. Writers plan their ideas, create a first version, improve it, check for errors, and share the finished work. These steps help make writing clear and enjoyable to read. The five steps are prewriting, drafting, revising, editing, and publishing."
     },
     {
-      "heading": "Plan before drafting",
-      "body": "A story plan identifies the characters, setting, conflict, important events, climax, and resolution. Planning helps writers avoid events that feel disconnected."
+      "heading": "2. Step 1 – Prewriting: Plan your ideas",
+      "body": "Prewriting is the planning stage before writing the actual story. A writer chooses a topic, thinks of ideas, gathers details, and organizes what may happen. Brainstorming means listing possible ideas without judging them right away. A story map is a graphic organizer that helps arrange important parts such as the characters, setting, theme, point of view, and plot. Planning first makes drafting easier because the writer already has a direction."
     },
     {
-      "heading": "Constructing a timeline",
-      "body": "A timeline places story events in chronological order. Begin with the situation, add events that develop the problem, identify the turning point, and finish with the outcome. Use transition words such as first, next, later, after that, and finally."
+      "heading": "3. Understand the parts of a story",
+      "body": "The setting tells where and when the story happens. Characters are the people or beings involved in the events. The theme is the central idea or message explored in the story. Point of view is the perspective from which the story is told, such as first person (I or we) or third person (he, she, or they). The plot is the sequence of events. Knowing these parts helps a writer plan a complete story."
     },
     {
-      "heading": "From timeline to paragraphs",
-      "body": "Turn each major timeline event into a scene or paragraph. Include actions, dialogue, and relevant details. Make sure each event connects logically to the next and contributes to the main conflict."
+      "heading": "4. Put events in order with a story timeline",
+      "body": "A story timeline is an organizer that places important events in the order they happen. Many stories follow five plot stages. Exposition introduces the characters and setting. Rising action develops the problem or conflict. Climax is the turning point or most intense moment. Falling action shows what happens after the climax as the problem moves toward a solution. Resolution brings the story to an ending. Example: In a story about a lost school project, the exposition introduces the learner and the classroom; the rising action shows the search; the climax reveals where the project went; the falling action shows the learner retrieving it; and the resolution explains what happens afterward."
+    },
+    {
+      "heading": "5. Step 2 – Drafting: Turn the plan into a story",
+      "body": "Drafting means turning planned ideas into sentences and paragraphs. A draft is the first written version of a story. Use the story map and timeline as guides. Add details about what characters do, say, think, and feel. Dialogue is the exact words spoken by characters and is usually placed inside quotation marks. Use connecting words such as first, next, meanwhile, later, because, and finally to help events flow. Do not worry about making every sentence perfect yet; the goal is to develop the story."
+    },
+    {
+      "heading": "6. Step 3 – Revising: Make the story better",
+      "body": "Revising means improving the ideas, details, organization, and clarity of a draft. It is more than correcting spelling. A writer may add an important event, remove repeated information, change confusing sentences, or move paragraphs into a better order. Coherence means that ideas make sense and follow a clear order. Cohesion means that sentences and paragraphs are smoothly connected through transition words, pronouns, and related ideas. Example: “Mia found a map. She followed it to the old tree.” The pronoun “She” connects the second sentence to Mia, helping the sentences flow."
+    },
+    {
+      "heading": "7. Step 4 – Editing: Make the story correct",
+      "body": "Editing focuses on the rules and correctness of writing. Check grammar, spelling, capitalization, punctuation, and complete sentences. Make sure each sentence has a clear subject and verb. Begin sentences and proper names with capital letters. Use punctuation marks correctly so readers understand where ideas begin and end. Example: “on monday, ben visited his lola” should be edited to “On Monday, Ben visited his lola.” Revising improves the content; editing corrects the writing."
+    },
+    {
+      "heading": "8. Step 5 – Publishing: Share the finished story",
+      "body": "Publishing means preparing and sharing the final version with an audience. A story may be read aloud, displayed in class, included in a collection, or shared digitally when permitted. Before publishing, check that the work has a title, clear paragraphs, complete events, and a neat presentation. Publishing gives readers a chance to enjoy the story and gives the writer a sense of accomplishment."
+    },
+    {
+      "heading": "9. Using a story checklist",
+      "body": "A checklist helps writers review their work. Ask: Does my story have a clear beginning, middle, and ending? Are the characters and setting introduced? Do the events follow a sensible order? Is the problem developed and resolved? Are my details clear and relevant? Do my sentences connect smoothly? Have I checked grammar, spelling, capitalization, and punctuation? A classmate may also read the draft and offer kind, useful suggestions. The writer decides which suggestions will improve the story."
+    },
+    {
+      "heading": "10. A helpful way to remember the process",
+      "body": "Think – Write – Improve – Correct – Share. Think means prewriting: plan the topic, characters, and events. Write means drafting: turn the plan into sentences and paragraphs. Improve means revising: strengthen ideas, order, and connections. Correct means editing: check grammar and mechanics. Share means publishing: prepare the final work for readers. Writers may return to an earlier step when they discover something that needs improvement."
     }
   ],
   "practice": [
     {
-      "q": "Improving ideas and organization is called _____.",
+      "q": "Which step involves brainstorming and making a story map?",
+      "choices": [
+        "Prewriting",
+        "Drafting",
+        "Editing",
+        "Publishing"
+      ]
+    },
+    {
+      "q": "What is the purpose of a story timeline?",
+      "choices": [
+        "To arrange important events in order",
+        "To correct spelling",
+        "To list difficult words",
+        "To decorate the story"
+      ]
+    },
+    {
+      "q": "Which plot stage introduces the characters and setting?",
+      "choices": [
+        "Exposition",
+        "Climax",
+        "Falling action",
+        "Resolution"
+      ]
+    },
+    {
+      "q": "What is the first written version of a story called?",
+      "choices": [
+        "A draft",
+        "A theme",
+        "A setting",
+        "A resolution"
+      ]
+    },
+    {
+      "q": "Improving the order and clarity of ideas is called _____.",
       "choices": [
         "revising",
         "editing",
         "publishing",
-        "copying"
-      ]
-    },
-    {
-      "q": "Correcting spelling and punctuation is called _____.",
-      "choices": [
-        "editing",
-        "prewriting",
-        "drafting",
         "brainstorming"
       ]
     },
     {
-      "q": "A timeline arranges events in ____ order.",
+      "q": "Checking spelling, grammar, and punctuation is called _____.",
       "choices": [
-        "chronological",
-        "alphabetical",
-        "random",
-        "dictionary"
+        "editing",
+        "prewriting",
+        "drafting",
+        "publishing"
       ]
     },
     {
-      "q": "The most intense turning point is the _____.",
+      "q": "What does coherence mean?",
       "choices": [
-        "climax",
-        "setting",
-        "exposition",
-        "theme"
+        "Ideas make sense and follow a clear order",
+        "Every line must rhyme",
+        "All sentences have the same length",
+        "The story has many characters"
+      ]
+    },
+    {
+      "q": "Which word can help show the order of events?",
+      "choices": [
+        "Finally",
+        "Although",
+        "Because",
+        "Unless"
       ]
     }
   ],
-  "task": "Plan an original short story using a timeline with at least six events. Label the exposition, rising action, climax, falling action, and resolution. Then draft the story using your timeline.",
+  "task": "Create a short story of 2–3 paragraphs about a simple experience or an imagined event. Before writing, complete a story map and a five-part timeline: exposition, rising action, climax, falling action, and resolution. Write your first draft, then revise it for clear ideas and connected events. Edit grammar, spelling, capitalization, and punctuation before preparing a neat final copy.",
   "quiz": [
     {
-      "question": "Which stage comes first in the writing process?",
+      "question": "What is the correct first step in the writing process?",
       "options": [
         "Prewriting",
+        "Drafting",
+        "Revising",
+        "Publishing"
+      ]
+    },
+    {
+      "question": "Which organizer helps a writer arrange story elements?",
+      "options": [
+        "Story map",
+        "Dictionary",
+        "Title page",
+        "Checklist for spelling only"
+      ]
+    },
+    {
+      "question": "What is the turning point or most intense part of a plot?",
+      "options": [
+        "Climax",
+        "Exposition",
+        "Resolution",
+        "Falling action"
+      ]
+    },
+    {
+      "question": "What does rising action usually develop?",
+      "options": [
+        "The problem or conflict",
+        "The final solution only",
+        "The author's biography",
+        "The list of characters only"
+      ]
+    },
+    {
+      "question": "Which step turns planned ideas into sentences and paragraphs?",
+      "options": [
+        "Drafting",
         "Editing",
         "Publishing",
         "Revising"
       ]
     },
     {
-      "question": "When does a writer produce the first version?",
+      "question": "Which statement best describes cohesion?",
       "options": [
-        "Drafting",
-        "Publishing",
-        "Editing",
-        "Proofreading"
+        "Sentences and paragraphs are smoothly connected",
+        "The story has no conflict",
+        "Every sentence is very long",
+        "The story uses only simple words"
       ]
     },
     {
-      "question": "Which stage improves ideas and organization?",
+      "question": "A writer adds a missing event and rearranges paragraphs to improve the story. Which step is this?",
       "options": [
         "Revising",
         "Editing",
         "Publishing",
-        "Printing"
+        "Prewriting"
       ]
     },
     {
-      "question": "Which stage corrects grammar, spelling, and punctuation?",
+      "question": "Which task belongs mainly to editing?",
       "options": [
-        "Editing",
+        "Correcting punctuation and spelling",
+        "Choosing a story topic",
+        "Planning the plot",
+        "Sharing the final story"
+      ]
+    },
+    {
+      "question": "What is the final step in the writing process?",
+      "options": [
+        "Publishing",
         "Prewriting",
         "Drafting",
-        "Brainstorming"
+        "Revising"
       ]
     },
     {
-      "question": "What does a timeline help a writer do?",
+      "question": "Why should a writer use a timeline before drafting?",
       "options": [
-        "Arrange events in sequence",
-        "Choose font size only",
-        "Count characters’ names",
-        "Replace the story’s conflict"
+        "It helps keep events in a clear and sensible order",
+        "It replaces the need for characters",
+        "It corrects all grammar automatically",
+        "It makes every story shorter"
       ]
-    },
+    }
+  ],
+  "illustrations": [
     {
-      "question": "Which transition word signals the final event?",
-      "options": [
-        "Finally",
-        "Meanwhile",
-        "Earlier",
-        "Before"
-      ]
-    },
-    {
-      "question": "What is the climax?",
-      "options": [
-        "The turning point or most intense moment",
-        "The list of characters",
-        "The opening description only",
-        "The title"
-      ]
-    },
-    {
-      "question": "Why should events connect logically?",
-      "options": [
-        "To make the story coherent and easy to follow",
-        "To make the story longer at any cost",
-        "To remove the resolution",
-        "To avoid having characters"
-      ]
+      "src": "week9-writing-process-and-story-timeline.png",
+      "alt": "Infographic showing the five writing process steps and the five stages of a story plot.",
+      "caption": "Use the writing process to develop a story, and use a timeline to organize its events."
     }
   ]
 }
