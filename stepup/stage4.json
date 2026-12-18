@@ -1,0 +1,463 @@
+{
+  "stage": 4,
+  "name": "CONNECTING IDEAS — Relating Meaning",
+  "audience": "Junior High School learners, Grades 7–10",
+  "description": "Learn how sentences and ideas are connected. Notice words that show reasons, results, differences, similarities, and order. Use the connection between ideas to understand what a speaker or writer means.",
+  "lessons": [
+    {
+      "id": "ideas-belong-together",
+      "title": "Ideas Can Be Connected",
+      "focus": "Understand that two ideas can be joined and that the connection helps explain the message",
+      "introduction": "A sentence gives an idea. Sometimes, a writer puts two ideas together because they are related. One idea may explain another idea. It may tell what happened next, give a reason, show a result, or show a difference. Words such as and, but, because, and so help us see how the ideas are connected. In this stage, do not only read each part. Ask how the parts belong together.",
+      "sections": [
+        {
+          "heading": "1. Find the ideas first",
+          "body": "Before you study the connection, find the ideas. Read a sentence slowly. Ask: What is the first idea? What is the second idea? Each idea tells us something.",
+          "examples": [
+            "Mina was hungry, so she ate a banana. — First idea: Mina was hungry. Second idea: She ate a banana.",
+            "The road was wet, but the game continued. — First idea: The road was wet. Second idea: The game continued.",
+            "Rico studied because he had a test. — First idea: Rico studied. Second idea: He had a test."
+          ]
+        },
+        {
+          "heading": "2. Look at the joining word",
+          "body": "A joining word connects ideas. It gives us a clue about the relationship. The word and adds information. The word but shows a difference. The word because gives a reason. The word so often introduces a result.",
+          "examples": [
+            "Lina washed the plates and swept the floor. — And adds another thing Lina did.",
+            "Lina was tired, but she finished her work. — But shows that being tired did not stop her.",
+            "Lina finished early because she started on time. — Because tells the reason.",
+            "Lina started on time, so she finished early. — So tells the result."
+          ]
+        },
+        {
+          "heading": "3. Ask how the ideas are related",
+          "body": "Do not guess from the joining word alone. Read the whole sentence. Ask: Does one idea give a reason? Does one idea show a result? Do the ideas show a difference? Or does the second idea simply add information?",
+          "examples": [
+            "The baby cried because she was hungry. — Her hunger is the reason for crying.",
+            "The baby was hungry, so she cried. — Crying is the result described in the sentence.",
+            "The baby was small, but she was strong. — Small and strong give contrasting information."
+          ]
+        },
+        {
+          "heading": "4. The connection changes the meaning",
+          "body": "Compare these sentences. They use similar ideas, but the joining word changes how the ideas relate. Because answers WHY. So points to WHAT HAPPENED AS A RESULT. But tells us to notice a difference.",
+          "examples": [
+            "The plants grew because it rained. — Rain is the reason the plants grew.",
+            "It rained, so the plants grew. — The growth is presented as a result of the rain.",
+            "It rained, but the children still played. — The rain and the children's action are different or unexpected together."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Find each idea, notice the joining word, and explain the relationship in your own words. A joining word is a clue. The whole sentence gives the complete meaning.",
+          "examples": [
+            "The bus was late, so Carlo arrived late. — The bus being late is connected to Carlo's late arrival as a result.",
+            "Carlo arrived late because the bus was late. — The second part gives the reason for his late arrival."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the two ideas",
+          "instructions": "Read each sentence. Write the first idea and the second idea. Do not explain the connection yet.",
+          "items": [
+            {"prompt": "1. The sky became dark, so we went inside.", "placeholder": "First idea: ... Second idea: ..."},
+            {"prompt": "2. Nena smiled because she received good news.", "placeholder": "First idea: ... Second idea: ..."},
+            {"prompt": "3. The bag is old, but it is still useful.", "placeholder": "First idea: ... Second idea: ..."},
+            {"prompt": "4. Paolo washed the cups and dried them.", "placeholder": "First idea: ... Second idea: ..."},
+            {"prompt": "5. The path was muddy, so we walked slowly.", "placeholder": "First idea: ... Second idea: ..."}
+          ]
+        },
+        {
+          "title": "Workbook 2 — Explain the connection",
+          "instructions": "Read each sentence. Name the joining word and explain what it tells you about the two ideas.",
+          "items": [
+            {"prompt": "1. I brought an umbrella because the clouds were dark.", "placeholder": "Which word connects the ideas? What relationship does it show?"},
+            {"prompt": "2. The clouds were dark, so I brought an umbrella.", "placeholder": "Which word connects the ideas? What relationship does it show?"},
+            {"prompt": "3. The room is small, but it is clean.", "placeholder": "Which word connects the ideas? What relationship does it show?"},
+            {"prompt": "4. We planted tomatoes and watered them.", "placeholder": "Which word connects the ideas? What relationship does it show?"},
+            {"prompt": "5. The team was tired, but it did not give up.", "placeholder": "Which word connects the ideas? What relationship does it show?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reasons-and-results",
+      "title": "Reasons and Results",
+      "focus": "Understand cause-and-effect relationships and distinguish a reason from a result",
+      "introduction": "Things happen for reasons. After something happens, another thing may happen because of it. A cause is the reason something happens. An effect is the result. For example, heavy rain may cause a river to rise. The river rising is the effect. Words such as because, since, so, and therefore can help us notice this relationship. Read carefully because the reason and result can appear in either order.",
+      "sections": [
+        {
+          "heading": "1. What is a cause?",
+          "body": "A cause tells why something happens. Ask WHY? or WHAT MADE IT HAPPEN? The answer is the cause or reason.",
+          "examples": [
+            "The ground became wet because it rained. — Why did the ground become wet? Because it rained. The rain is the cause.",
+            "The glass broke when it fell. — What made the glass break? It fell. The fall is the cause in this example.",
+            "Mila was absent because she had a fever. — Her fever explains why she was absent."
+          ]
+        },
+        {
+          "heading": "2. What is an effect?",
+          "body": "An effect is what happens because of a cause. Ask WHAT HAPPENED AS A RESULT? The answer is the effect.",
+          "examples": [
+            "It rained, so the ground became wet. — What happened as a result of the rain? The ground became wet.",
+            "The glass fell; therefore, it broke. — The glass breaking is the effect.",
+            "Mila had a fever, so she stayed home. — Staying home is the result described."
+          ]
+        },
+        {
+          "heading": "3. Because and so",
+          "body": "Because usually introduces a reason. So usually introduces a result. The same relationship can be written in two ways. Notice which part comes first.",
+          "examples": [
+            "The match stopped because it rained. — Because it rained gives the reason.",
+            "It rained, so the match stopped. — So the match stopped gives the result.",
+            "The road was blocked because a tree fell. / A tree fell, so the road was blocked. — Both sentences connect the same two events."
+          ]
+        },
+        {
+          "heading": "4. Do not confuse a reason with a result",
+          "body": "A reason answers WHY. A result answers WHAT HAPPENED. Read both parts and check which one explains the other. Sometimes a sentence does not use because or so. You must still think about the meaning.",
+          "examples": [
+            "The candle went out when the wind blew. — The wind is the cause; the candle going out is the effect.",
+            "The child practised every day, and she improved. — Daily practice is connected to improvement. The sentence suggests a cause-and-effect relationship.",
+            "The floor was slippery after the water spilled. — The spilled water explains why the floor became slippery."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Cause = reason. Effect = result. Ask WHY to find the cause. Ask WHAT HAPPENED because of it to find the effect. Do not depend only on the position of the words.",
+          "examples": [
+            "The power went out because a strong wind damaged a line. — Cause: the strong wind damaged a line. Effect: the power went out.",
+            "A strong wind damaged a line, so the power went out. — The order changed, but the relationship stayed the same."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Cause or effect?",
+          "instructions": "For each sentence, identify the cause and the effect. Write a complete answer when you can.",
+          "items": [
+            {"prompt": "1. The plants dried up because no one watered them.", "placeholder": "Cause: ... Effect: ..."},
+            {"prompt": "2. The alarm rang, so Ben woke up.", "placeholder": "Cause: ... Effect: ..."},
+            {"prompt": "3. The road became slippery because oil spilled on it.", "placeholder": "Cause: ... Effect: ..."},
+            {"prompt": "4. Ana saved her allowance, so she bought a notebook.", "placeholder": "Cause: ... Effect: ..."},
+            {"prompt": "5. The class became quiet when the principal entered.", "placeholder": "What caused the class to become quiet? What was the effect?"}
+          ]
+        },
+        {
+          "title": "Workbook 2 — Choose the relationship",
+          "instructions": "Explain which part gives the reason and which part gives the result. Then explain the meaning of the whole sentence.",
+          "items": [
+            {"prompt": "1. The baby cried because she was hungry.", "placeholder": "Reason: ... Result: ..."},
+            {"prompt": "2. The baby was hungry, so she cried.", "placeholder": "Reason: ... Result: ..."},
+            {"prompt": "3. The river rose after several hours of heavy rain.", "placeholder": "What is the likely cause? What is the result?"},
+            {"prompt": "4. The students understood the lesson because the examples were clear.", "placeholder": "Reason: ... Result: ..."},
+            {"prompt": "5. The lights went off; therefore, the room became dark.", "placeholder": "What does therefore tell you? Identify the cause and effect."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequence-and-time",
+      "title": "Order of Events: What Happened First and Next?",
+      "focus": "Use time and sequence words to understand the order and relationship of events",
+      "introduction": "When we tell what happened, the order is important. Sequence means the order in which things happen. Some words tell what happened first, next, later, or last. These words help the reader follow events. If you mix up the order, you may misunderstand what happened. Look for words such as first, next, then, before, after, while, and finally.",
+      "sections": [
+        {
+          "heading": "1. Events happen in an order",
+          "body": "An event is something that happens. A story or set of instructions often has several events. Find what happened first, then follow what happened next.",
+          "examples": [
+            "First, Jo washed the rice. Next, she added water. Finally, she cooked it. — The words show the order of the actions.",
+            "The pupils lined up before they entered the room. — Lining up happened earlier than entering.",
+            "We ate after the program ended. — The program ended first; eating happened later."
+          ]
+        },
+        {
+          "heading": "2. First, next, then, and finally",
+          "body": "These words guide the reader through a series of events. First tells the beginning. Next and then tell what follows. Finally tells the last event.",
+          "examples": [
+            "First, wash your hands. Then, prepare the food. Next, place it on a clean plate. Finally, serve it.",
+            "First, the bell rang. Next, the pupils packed their things. Finally, they left the classroom.",
+            "If a text says finally, look for the event that happens at the end."
+          ]
+        },
+        {
+          "heading": "3. Before and after",
+          "body": "Before tells that one event happens earlier than another. After tells that one event happens later than another. Read both actions and place them in the correct order.",
+          "examples": [
+            "Wash your hands before you eat. — First wash your hands; then eat.",
+            "We cleaned the room after the visitors left. — First the visitors left; then we cleaned.",
+            "Lito checked his bag before he went to school. — Checking the bag happened first."
+          ]
+        },
+        {
+          "heading": "4. While and at the same time",
+          "body": "While can show that two actions happen during the same period. Sometimes one action continues as another action happens. Do not automatically place one action completely before the other.",
+          "examples": [
+            "Mother cooked while Father set the table. — The two actions happened at the same time.",
+            "The pupils listened while the teacher read. — Listening happened during the reading.",
+            "I saw a bird while I was walking home. — The sighting happened during the walk."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Sequence words are clues about time and order. Ask: What happened first? What happened next? Did the actions happen at the same time? Use the words in the sentence to support your answer.",
+          "examples": [
+            "After Ana finished her homework, she watched television. — Homework came first; watching television came after.",
+            "Ana watched television while her brother read. — The two actions happened during the same period."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Put the events in order",
+          "instructions": "Read each group of events. Write them in the correct order. Use first, next, then, and finally when helpful.",
+          "items": [
+            {"prompt": "1. A. She dried the dishes. B. She washed the dishes. C. She put the dishes away.", "placeholder": "First: ... Next: ... Finally: ..."},
+            {"prompt": "2. A. The pupils entered the room. B. The bell rang. C. The pupils lined up.", "placeholder": "Write the events in the order they happened."},
+            {"prompt": "3. A. We ate lunch. B. We washed our hands. C. We prepared the food.", "placeholder": "Write the events in the order they happened."},
+            {"prompt": "4. A. He submitted his work. B. He checked his answers. C. He answered the questions.", "placeholder": "Write the events in the order they happened."},
+            {"prompt": "5. A. The seed grew into a small plant. B. The seed was planted. C. The seed was watered.", "placeholder": "Write the events in the order they happened."}
+          ]
+        },
+        {
+          "title": "Workbook 2 — Understand time connections",
+          "instructions": "Read each sentence. Explain which event happened first, which happened later, or whether the actions happened at the same time.",
+          "items": [
+            {"prompt": "1. Carlo packed his bag before he went to bed.", "placeholder": "Which action happened first? Which happened later?"},
+            {"prompt": "2. We played outside after the rain stopped.", "placeholder": "What happened first? What happened after?"},
+            {"prompt": "3. The baby slept while the adults talked.", "placeholder": "Did the actions happen one after the other or at the same time? Explain."},
+            {"prompt": "4. Finally, the team received its certificates.", "placeholder": "What does finally tell you about this event?"},
+            {"prompt": "5. Before the visitors arrived, the family cleaned the house.", "placeholder": "Which happened first: cleaning or the visitors' arrival? How do you know?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contrast-and-similarity",
+      "title": "Similarities and Differences",
+      "focus": "Recognize when ideas show something alike or something different",
+      "introduction": "Sometimes a writer connects two ideas to show how they are alike. Sometimes the writer connects them to show how they are different. A similarity tells what is the same or almost the same. A difference tells what is not the same. Words such as both, also, like, unlike, but, however, and although can give clues. You must compare the ideas, not just find the joining word.",
+      "sections": [
+        {
+          "heading": "1. What is a similarity?",
+          "body": "A similarity is something that two people, places, things, or ideas share. Ask: What is the same about them? Look for a shared quality, action, or experience.",
+          "examples": [
+            "Mia likes reading. Ben also likes reading. — Both enjoy reading. This is a similarity.",
+            "Both towns have a public market. — The towns share this feature.",
+            "A mango is sweet, and a ripe banana is sweet too. — Both fruits can have a sweet taste."
+          ]
+        },
+        {
+          "heading": "2. What is a difference?",
+          "body": "A difference is a way in which two things are not the same. Ask: What is different? Look carefully at the details being compared.",
+          "examples": [
+            "Mia walks to school, but Ben rides a bicycle. — Their ways of travelling are different.",
+            "The first bag is heavy, while the second bag is light. — The bags have different weights.",
+            "Unlike the quiet library, the playground is noisy. — The places are different in sound level."
+          ]
+        },
+        {
+          "heading": "3. Words that show similarity",
+          "body": "Both means the two share something. Also and too add a similar detail. Like can show that something is similar to another thing. Find the shared quality or action after noticing the clue word.",
+          "examples": [
+            "Both Ana and Liza joined the contest. — Ana and Liza both joined.",
+            "Ana joined the contest. Liza joined too. — Liza did the same action.",
+            "The new classroom is like the old one because both have large windows. — The shared detail is the large windows."
+          ]
+        },
+        {
+          "heading": "4. Words that show contrast",
+          "body": "But, however, although, and unlike can show contrast. Contrast means a difference between ideas. The second idea may be surprising or different from what you expect after reading the first idea.",
+          "examples": [
+            "The task was difficult, but Rina completed it. — The task was difficult; completing it shows a different or unexpected result.",
+            "Although the day was hot, the workers continued. — The heat did not stop the workers.",
+            "The north side is quiet. However, the south side is busy. — However introduces a different detail."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "When comparing, name the two things or ideas. Then state what they share or how they differ. Similarity means alike. Difference or contrast means not alike. Use details from the sentence as proof.",
+          "examples": [
+            "Both books tell stories, but one is funny and the other is serious. — Similarity: both tell stories. Difference: their moods are different.",
+            "Although the two roads are long, one is wide and the other is narrow. — Similarity: both are long. Difference: their widths are not the same."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Same or different?",
+          "instructions": "Read each sentence. Decide whether the connected ideas show a similarity or a difference. Explain what is alike or different.",
+          "items": [
+            {"prompt": "1. Both Lea and Mark enjoy drawing.", "placeholder": "Similarity or difference? What do they share?"},
+            {"prompt": "2. The mango is soft, but the guava is firm.", "placeholder": "Similarity or difference? What is different?"},
+            {"prompt": "3. My sister sings, and I sing too.", "placeholder": "Similarity or difference? What do we share?"},
+            {"prompt": "4. Although the box is small, it is very heavy.", "placeholder": "What two details are placed in contrast? Explain."},
+            {"prompt": "5. Unlike the busy town center, the village road is quiet.", "placeholder": "What difference does unlike show?"}
+          ]
+        },
+        {
+          "title": "Workbook 2 — Compare using details",
+          "instructions": "Answer in complete sentences. Use the information given. Do not add details that are not in the sentence.",
+          "items": [
+            {"prompt": "1. Both the library and the classroom have books. The library is quiet, but the classroom can be noisy.", "placeholder": "Write one similarity and one difference."},
+            {"prompt": "2. A bicycle has two wheels. A tricycle has three wheels. Both can be used for travel.", "placeholder": "What is one similarity? What is one difference?"},
+            {"prompt": "3. Joel prefers reading at night. His friend prefers reading in the morning.", "placeholder": "What is similar about Joel and his friend? What is different?"},
+            {"prompt": "4. The first story is short and funny. The second story is long and serious.", "placeholder": "Name two differences between the stories."},
+            {"prompt": "5. Both teams practised every day, but only one team won the final game.", "placeholder": "What did the teams share? What different result is described?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reasons-evidence-and-explanations",
+      "title": "Reasons, Evidence, and Explanations",
+      "focus": "Understand how a reason or evidence supports an idea or answer",
+      "introduction": "A writer may give an idea and then explain why it is true or why it matters. A reason tells why someone thinks or does something. Evidence is information that supports an idea. Evidence may be a fact, an example, or a detail from a text. Words such as because, since, for example, and this shows can help connect an idea to its support. A good answer does not only say what you think. It also tells what information supports your answer.",
+      "sections": [
+        {
+          "heading": "1. An idea tells what someone thinks or says",
+          "body": "An idea or claim is a statement a person wants the reader to understand or accept. It may be an opinion, an explanation, or an answer to a question. Find the main statement first.",
+          "examples": [
+            "We should keep the school yard clean. — This is the speaker's idea or claim.",
+            "Reading every day can help learners improve. — This is an idea about reading.",
+            "The community needs more trees. — This is a claim about what the community needs."
+          ]
+        },
+        {
+          "heading": "2. A reason explains why",
+          "body": "A reason answers WHY? It explains why a person believes something or why an action should happen. A reason may follow because or since.",
+          "examples": [
+            "We should keep the school yard clean because everyone uses it. — The reason is that everyone uses the yard.",
+            "Lara practises reading since she wants to become more fluent. — Wanting to become more fluent is her reason.",
+            "The class brought water because the day was hot. — The hot day explains why they brought water."
+          ]
+        },
+        {
+          "heading": "3. Evidence supports an idea",
+          "body": "Evidence is information that helps show why an idea may be correct. It can be a fact, an example, an observation, or a detail from something you read. Evidence should match the idea. A detail that is unrelated does not support it.",
+          "examples": [
+            "Idea: Exercise can strengthen the body. Evidence: Walking, running, and playing sports use the muscles. — The examples are related to exercise and the body.",
+            "Idea: The room was crowded. Evidence: There were thirty people in a room with only ten chairs. — The number of people and chairs supports the idea that it was crowded.",
+            "Idea: The character was helpful. Evidence: She carried the heavy boxes for an older neighbor. — The action is evidence of helpful behavior."
+          ]
+        },
+        {
+          "heading": "4. Connect the idea to its support",
+          "body": "When you read an explanation, ask: What is the idea? What reason or evidence supports it? How does that support connect to the idea? Words such as for example introduce an example. This shows can introduce what a detail helps us understand.",
+          "examples": [
+            "Plants need water. For example, a plant may wilt when its soil stays dry. — The example supports the idea that plants need water.",
+            "Nora is responsible. She finishes her tasks on time. This shows that she can be trusted to complete her work. — The action supports the description of Nora.",
+            "The path is unsafe because several stones are loose. — The loose stones are the reason the path is described as unsafe."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "An idea tells what is being said. A reason explains WHY. Evidence gives a detail or example that supports the idea. When answering a question about a text, use information from the text instead of making up a detail.",
+          "examples": [
+            "Text: The pupils placed labelled bins around the room. They put paper in one bin and food waste in another. Idea: The pupils are sorting waste. Evidence: They use different labelled bins for different kinds of waste.",
+            "A strong answer: The pupils are sorting waste because the text says they put paper and food waste in separate labelled bins."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the reason or evidence",
+          "instructions": "Read each statement. Identify the idea and the reason or evidence that supports it. Explain how they are connected.",
+          "items": [
+            {"prompt": "1. We should save water because clean water is important for people, animals, and plants.", "placeholder": "Idea: ... Reason: ... How does the reason support the idea?"},
+            {"prompt": "2. The classroom needs cleaning. There is paper on the floor and dust on the desks.", "placeholder": "Idea: ... Evidence: ... How does the evidence support the idea?"},
+            {"prompt": "3. Ben is a helpful classmate. He shares his notes with a classmate who was absent.", "placeholder": "Idea: ... Evidence: ... Explain the connection."},
+            {"prompt": "4. The road may be dangerous because it has deep holes and no warning signs.", "placeholder": "What is the idea? What details give the reason?"},
+            {"prompt": "5. Reading signs helps people find places. For example, a direction sign can show where the health center is.", "placeholder": "What idea is being explained? What example supports it?"}
+          ]
+        },
+        {
+          "title": "Workbook 2 — Support your answer with details",
+          "instructions": "Read the short information. Answer the question and include a detail from the information as support.",
+          "items": [
+            {"prompt": "1. Text: Every Friday, the pupils water the plants near their classroom. They remove dry leaves and keep the soil moist. Question: Are the pupils caring for the plants?", "placeholder": "Answer: ... Evidence from the text: ..."},
+            {"prompt": "2. Text: Ramil returned a wallet he found near the gate. He gave it to the school office so the owner could claim it. Question: Does Ramil act honestly?", "placeholder": "Answer: ... Evidence from the text: ..."},
+            {"prompt": "3. Text: The footbridge has a broken rail. People are asked to use the other path until it is repaired. Question: Why should people avoid the footbridge?", "placeholder": "Answer: ... Evidence from the text: ..."},
+            {"prompt": "4. Text: The class collected used paper for recycling. They placed the paper in labelled boxes and brought it to the collection area. Question: What shows that the class prepared the paper for recycling?", "placeholder": "Answer: ... Evidence from the text: ..."},
+            {"prompt": "5. Text: Dina read the instructions twice. She checked each step before starting the activity. Question: What details show that Dina was careful?", "placeholder": "Answer: ... Evidence from the text: ..."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connect-ideas-in-a-short-text",
+      "title": "Connect Ideas in a Short Text",
+      "focus": "Use clues across sentences to understand relationships in a short passage",
+      "introduction": "A paragraph or short text may contain several connected ideas. The connection may not be shown by one joining word. You may need to read two or more sentences and think about how they fit together. One sentence may give a reason for another. A later sentence may show a result. Two sentences may show a difference or continue the same event. Read the whole part before answering.",
+      "sections": [
+        {
+          "heading": "1. Read more than one sentence",
+          "body": "Sometimes the first sentence gives an idea and the next sentence explains it. Do not stop after reading one sentence. Read the next sentence to see whether it gives a reason, an example, a result, or another detail.",
+          "examples": [
+            "The school garden looked dry. No rain had fallen for many days. — The second sentence explains why the garden looked dry.",
+            "Tomas forgot his notebook. He borrowed paper from a classmate. — The second sentence tells what Tomas did after forgetting his notebook.",
+            "The room was crowded. However, everyone remained calm. — The second sentence contrasts with what a reader might expect in a crowded room."
+          ]
+        },
+        {
+          "heading": "2. Notice clues between sentences",
+          "body": "A clue can be a joining word, a repeated word, or an idea that continues from the sentence before it. Words such as this, these, they, and it may point back to something already mentioned. Find what the word refers to.",
+          "examples": [
+            "The pupils collected plastic bottles. They placed them in a large sack. — They refers to the pupils.",
+            "Mara found a small puppy. It was wet and cold. — It refers to the puppy.",
+            "The path was covered with leaves. This made walking difficult. — This refers to the path being covered with leaves."
+          ]
+        },
+        {
+          "heading": "3. Work out the relationship",
+          "body": "Ask a question to understand how sentences connect. WHY did it happen? WHAT happened next? HOW are the two things different? WHAT detail supports the idea? Your answer should match the information in the text.",
+          "examples": [
+            "The river rose during the storm. Families moved their things to a safer place. — The second sentence tells an action taken because of the rising river.",
+            "The first path is short but steep. The second path is longer and flatter. — The sentences compare two paths.",
+            "The class made a reading corner. They added books, labels, and a reading schedule. — The second sentence gives details about the reading corner."
+          ]
+        },
+        {
+          "heading": "4. Explain your answer with text details",
+          "body": "A complete answer tells what you understood and which detail helped you understand it. You can begin with: I think this because the text says... or The sentences are connected because... This helps you show how you reached your answer.",
+          "examples": [
+            "Text: The rain continued all afternoon. The football field became muddy, so the match was moved to another day. Question: Why was the match moved? Answer: The match was moved because the field became muddy after the rain.",
+            "Text: Lani likes drawing. Her brother enjoys painting too. They often make art together. Question: What do the two children share? Answer: They both enjoy making art. The text says Lani draws and her brother paints."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Read the whole short text. Find the important ideas. Look for clues that show reason, result, order, similarity, difference, or support. Then answer using details from the text.",
+          "examples": [
+            "Text: The class noticed that the tap was dripping. They placed a container under it and told the school caretaker. The caretaker repaired the tap. — The sentences show a problem, the pupils' response, and the repair that followed."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — How are the sentences connected?",
+          "instructions": "Read each pair of sentences. Choose the relationship and explain how you know: reason/result, order, similarity, difference, or added detail.",
+          "items": [
+            {"prompt": "1. The floor was wet. Someone had spilled water near the door.", "placeholder": "How are the sentences connected? Which detail helped you decide?"},
+            {"prompt": "2. First, the pupils measured the garden. Then, they marked the places for planting.", "placeholder": "What relationship is shown? What happened first and next?"},
+            {"prompt": "3. Nilo enjoys solving puzzles. His sister enjoys them too.", "placeholder": "What relationship is shown? What do they share?"},
+            {"prompt": "4. The main road is wide. However, the road beside the river is narrow.", "placeholder": "What relationship is shown? What is different?"},
+            {"prompt": "5. The class made a poster about safety. They used clear pictures and short reminders.", "placeholder": "How does the second sentence connect to the first?"}
+          ]
+        },
+        {
+          "title": "Workbook 2 — Read and explain",
+          "instructions": "Read each short text. Answer the question in your own words. Include at least one detail from the text to support your answer.",
+          "items": [
+            {"prompt": "1. Text: The sun was very hot. The workers took short breaks under a tree and drank water. Question: Why did the workers take breaks and drink water?", "placeholder": "Answer: ... Detail from the text: ..."},
+            {"prompt": "2. Text: Jessa wanted to borrow a book. She checked the library list, found the title, and asked the librarian for help. Question: What did Jessa do before asking the librarian?", "placeholder": "Answer in the correct order. Include details from the text."},
+            {"prompt": "3. Text: Both villages have a health center. The first village is near the highway, while the second is beside the river. Question: What is one similarity and one difference?", "placeholder": "Similarity: ... Difference: ..."},
+            {"prompt": "4. Text: The school placed bins for paper and plastic. Pupils put each kind of waste in the correct bin. This made the materials easier to collect for recycling. Question: How did the bins help the school?", "placeholder": "Answer: ... Explain how the details support your answer."},
+            {"prompt": "5. Text: A strong wind blew through the area. Several branches fell across the path, so people used another route. Question: Why did people use another route?", "placeholder": "Answer: ... Cause: ... Effect: ..."}
+          ]
+        }
+      ]
+    }
+  ]
+}
