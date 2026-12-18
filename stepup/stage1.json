@@ -2,49 +2,95 @@
   "stage": 1,
   "name": "WORD — Accessing Meaning",
   "audience": "Junior High School learners, Grades 7–10",
-  "description": "Develop accurate word recognition, sound-pattern awareness, decoding and blending, and understanding of word meanings. Work at a pace suited to the learner's demonstrated needs.",
+  "description": "Learn to recognize letters and words, connect letters with sounds, blend sounds to read words, and understand word meanings. Lessons begin with basic ideas and move step by step toward reading words in a short passage.",
   "lessons": [
     {
       "id": "word-recognition",
       "title": "Recognizing Written Words",
-      "focus": "Word recognition",
-      "introduction": "Readers need to recognize written words accurately. Some words become familiar through repeated reading; other words require careful attention to their letter patterns. Read each word aloud when working with a teacher, then think about what it means.",
+      "focus": "Letters, words, and careful word reading",
+      "introduction": "In this lesson, you will learn what letters and words are. You will practise looking at all the letters in a word and reading the word carefully. You do not need to read fast. First, learn to read the word correctly.",
       "sections": [
         {
-          "heading": "What is word recognition?",
-          "body": "Word recognition is identifying a written word accurately. A reader looks at the letters and familiar spelling patterns instead of guessing from the first letter or from a picture alone.",
+          "heading": "1. What is a letter?",
+          "body": "A letter is a written sign that we use to make words. The English alphabet has 26 letters. Each letter has a name. Some letters are big letters, also called capital letters. Some are small letters, also called lowercase letters. They are the same letters, but they look different.",
           "examples": [
-            "Familiar words: school, people, water, friend, family, together.",
-            "Longer words: because, different, important, experience, government, responsible, information.",
-            "When a word is unfamiliar, pause and examine its letters and parts. Then check whether the word makes sense in the sentence."
+            "A and a are the same letter. B and b are the same letter.",
+            "Capital letters are often used at the beginning of a sentence and in names: Maria, Laya, Monday.",
+            "Lowercase letters are used for most of the other letters in a sentence: The girl reads a book."
           ]
         },
         {
-          "heading": "Read carefully, not by guessing",
-          "body": "Look across the whole word. Notice its beginning, middle, and ending. If you are unsure, try reading it in parts, then read the complete word again.",
+          "heading": "2. What is a word?",
+          "body": "A word is one or more letters put together in a way that has a meaning. We use words to name people, places, things, actions, and ideas. A group of letters is not always a word. The letters must be in an order that makes a real word.",
           "examples": [
-            "different — notice the whole spelling, not only the first letter.",
-            "important — read the word in parts, then say it smoothly.",
-            "through — remember that familiar letter groups can represent sounds that are not obvious from each letter alone."
+            "cat is a word. It names an animal.",
+            "run is a word. It tells an action.",
+            "school is a word. It names a place.",
+            "The letters c-a-t make cat. If we change the order to t-a-c, we do not get the same word."
+          ]
+        },
+        {
+          "heading": "3. Words can name things or tell actions",
+          "body": "Some words name a person, place, animal, or thing. Other words tell what someone or something does. Knowing what kind of word you are reading can help you understand it.",
+          "examples": [
+            "People: teacher, child, mother, friend.",
+            "Places: school, home, market, room.",
+            "Things: pencil, bag, table, water.",
+            "Actions: eat, read, write, walk, play.",
+            "In “The child reads,” child names a person and reads tells what the child does."
+          ]
+        },
+        {
+          "heading": "4. Look at the whole word",
+          "body": "When you read, do not look only at the first letter. Look from the beginning to the end. Notice the letters in the middle too. Two words may begin with the same letter but have different meanings. Read every part you can see.",
+          "examples": [
+            "cat, can, cap — all begin with c, but they are three different words.",
+            "ship and shop — both begin with sh, but the middle vowel is different.",
+            "form and from — the same letters are in a different order, so the words are different."
+          ]
+        },
+        {
+          "heading": "5. What can you do when a word is difficult?",
+          "body": "Stop for a moment. Look at the letters from left to right. Say the sounds or familiar parts you know. Try the whole word. Then read the sentence again. Ask for help if you still cannot read it. Do not pretend that you know a word when you only guessed it.",
+          "examples": [
+            "If “sunshine” is difficult, notice the two familiar parts: sun + shine.",
+            "If “friend” is difficult, look carefully at the whole spelling. Some English words do not sound exactly as their letters may first suggest.",
+            "Read the word again in its sentence to check that it makes sense."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "A letter is a sign in the alphabet. A word is made of letters and has a meaning. Read from left to right, look at the whole word, and take your time. Reading correctly is more important than rushing.",
+          "examples": [
+            "letter → word → meaning",
+            "b + a + g → bag → a thing used to carry items."
           ]
         }
       ],
       "activities": [
         {
-          "title": "Workbook 1A — Word reading reflection",
-          "instructions": "Read these words aloud. If possible, ask a teacher or trusted adult to listen. Then complete the reflections. Do not write a word as mastered if you only guessed it.",
+          "title": "Workbook 1 — Letters and words",
+          "instructions": "Read each question. Write your answer in the space. If you are not sure how to read a word, try it slowly and ask for help when needed.",
           "items": [
             {
-              "prompt": "Write five words from this list that you read accurately: because, different, important, environment, experience, government, responsible, information, beautiful, together, enough, through, people, school, friend, family, water, always, little, about.",
-              "placeholder": "List the words you read accurately…"
+              "prompt": "Write five letters of the English alphabet. Write each one as a capital letter and a small letter.",
+              "placeholder": "A a\nB b\n…"
             },
             {
-              "prompt": "Choose two words that were difficult. Copy each word and describe what made it difficult to read.",
-              "placeholder": "Word 1 and difficulty…\nWord 2 and difficulty…"
+              "prompt": "Which of these are words? Write the words that have meaning: dog, zqf, school, mnp, read, water.",
+              "placeholder": "The words are…"
             },
             {
-              "prompt": "Choose one word from the list and explain what it means in your own words.",
-              "placeholder": "The word means…"
+              "prompt": "Write one word that names a person, one that names a place, and one that tells an action.",
+              "placeholder": "Person…\nPlace…\nAction…"
+            },
+            {
+              "prompt": "Read these word groups carefully: cat / can / cap. What is the same? What is different?",
+              "placeholder": "They are the same because…\nThey are different because…"
+            },
+            {
+              "prompt": "Choose one word you find difficult. Copy it and tell which part you need to look at carefully.",
+              "placeholder": "The word is…\nI need to look carefully at…"
             }
           ]
         }
@@ -53,51 +99,105 @@
     {
       "id": "sound-patterns",
       "title": "Noticing Letter and Sound Patterns",
-      "focus": "Sound identification and spelling patterns",
-      "introduction": "Letters and groups of letters represent sounds. Recognizing common spelling patterns helps readers work out unfamiliar words. The same letter can represent different sounds in different words, so read the whole word.",
+      "focus": "Basic letter sounds, vowels, consonants, and letter groups",
+      "introduction": "Letters are written. Sounds are what we hear and say. When we read, we look at letters and say their sounds. Learning common sound patterns can help us read new words. In this lesson, you will learn about vowels, consonants, and pairs of letters that work together.",
       "sections": [
         {
-          "heading": "Common consonant patterns",
-          "body": "Some English sounds are commonly written with two letters. These patterns are called digraphs. Look at the letters together and listen to the sound in the word.",
+          "heading": "1. Letters and sounds are not the same",
+          "body": "A letter is something you see or write. A sound is something you hear or say. For example, the letter m usually represents the sound /m/, as in man. When you read, you connect the letters you see with the sounds you say.",
           "examples": [
-            "sh: ship, shop, fish, brush",
-            "ch: chair, lunch, teacher",
-            "th: think, three, with",
-            "ph: phone, photo, graph",
-            "wh: when, whale, wheel"
+            "Letter: m. Sound: /m/. Word: man.",
+            "Letter: s. Sound: /s/. Word: sun.",
+            "Say the first sound in map: /m/. Say the first sound in fish: /f/."
           ]
         },
         {
-          "heading": "Vowel patterns",
-          "body": "Vowel letters can represent different sounds. Some common patterns include ee in see, oa in boat, and ai in train. Pronunciation can vary, so use the example word and listen to how it is said.",
+          "heading": "2. What are vowels?",
+          "body": "The five main vowel letters are a, e, i, o, and u. A vowel sound is made with an open flow of air. Every English word or word part needs a vowel sound. The same vowel letter can sound different in different words.",
           "examples": [
-            "ee — see, green",
-            "oa — boat, road",
-            "ai — train, paint",
-            "oo — moon, book (the vowel sound differs between these examples)"
+            "a: apple, cat",
+            "e: egg, bed",
+            "i: insect, sit",
+            "o: orange, hot",
+            "u: umbrella, sun",
+            "The letter a sounds different in cat and cake. Listen to the word instead of expecting one sound every time."
+          ]
+        },
+        {
+          "heading": "3. What are consonants?",
+          "body": "The other letters of the alphabet are called consonants. When we say most consonant sounds, the air is partly stopped or changed by the lips, teeth, or tongue. You do not need to memorize that description. For now, remember that b, c, d, f, and m are examples of consonant letters.",
+          "examples": [
+            "b — bag, bed",
+            "d — dog, door",
+            "f — fish, fan",
+            "m — man, map",
+            "t — ten, top"
+          ]
+        },
+        {
+          "heading": "4. Two letters can work together",
+          "body": "Sometimes two letters are placed together to represent one sound. This pair is called a letter team or a digraph. Look at the two letters together when you read. Do not always say each letter separately.",
+          "examples": [
+            "sh: ship, shop, fish. The letters s and h work together.",
+            "ch: chair, cheese, lunch. The letters c and h work together.",
+            "th: thin, three, bath. The letters t and h work together.",
+            "ph: phone, photo. The letters p and h work together to make the /f/ sound.",
+            "wh: when, wheel. The letters w and h work together in these words."
+          ]
+        },
+        {
+          "heading": "5. Some vowels work in teams too",
+          "body": "Two vowel letters can appear together in a word. They may make one vowel sound. These patterns are useful to notice, but English has exceptions. Read the example words and listen to the sound.",
+          "examples": [
+            "ee: see, feet, green",
+            "oa: boat, road, soap",
+            "ai: rain, train, paint",
+            "oo: moon and book. Notice that oo does not sound exactly the same in these two words."
+          ]
+        },
+        {
+          "heading": "6. Listen, look, and say",
+          "body": "To learn a sound pattern, look at the letters, listen to the word, and say the word. Then find another word with the same pattern. Reading aloud slowly can help you notice the sounds.",
+          "examples": [
+            "Look at sh in ship. Say ship. Find sh in fish.",
+            "Look at ch in chair. Say chair. Find ch in lunch.",
+            "Look at ee in green. Say green. Find ee in feet."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Vowels are a, e, i, o, and u. Consonants are the other alphabet letters. Sometimes two letters work together to make one sound. Look at the letter pattern and listen to the whole word.",
+          "examples": [
+            "sh → ship",
+            "ch → chair",
+            "ee → green"
           ]
         }
       ],
       "activities": [
         {
-          "title": "Workbook 2A — Find the spelling pattern",
-          "instructions": "For each word, identify the letter pattern you notice. Write the pattern and read the word aloud.",
+          "title": "Workbook 2 — Find the letters and sounds",
+          "instructions": "Read the examples aloud if possible. Look carefully at the letters before you write.",
           "items": [
             {
-              "prompt": "ship, shop, fish, brush — What spelling pattern do these words share?",
-              "placeholder": "The shared pattern is…"
+              "prompt": "Write the five vowel letters.",
+              "placeholder": "The vowel letters are…"
             },
             {
-              "prompt": "phone, photo, graph — What spelling pattern do these words share?",
-              "placeholder": "The shared pattern is…"
+              "prompt": "In the word sun, write the first letter and its sound.",
+              "placeholder": "The first letter is… Its sound is…"
             },
             {
-              "prompt": "when, whale, wheel — What spelling pattern do these words share?",
-              "placeholder": "The shared pattern is…"
+              "prompt": "Which letter team can you see in each word: ship, chair, bath, phone, wheel?",
+              "placeholder": "ship — …\nchair — …\nbath — …\nphone — …\nwheel — …"
             },
             {
-              "prompt": "Write two words of your own that contain sh, ch, th, ph, or wh. Identify the pattern in each.",
-              "placeholder": "Word — pattern…"
+              "prompt": "Write two words that contain sh, ch, th, ph, or wh. Underline or name the letter team in each word.",
+              "placeholder": "Word 1…\nWord 2…"
+            },
+            {
+              "prompt": "Read moon and book. What do you notice about the oo sound?",
+              "placeholder": "I notice that…"
             }
           ]
         }
@@ -106,46 +206,110 @@
     {
       "id": "blending-decoding",
       "title": "Blending and Decoding Words",
-      "focus": "Sound blending and decoding",
-      "introduction": "Blending means combining speech sounds in the correct order to say a word. Decoding means using letter-sound knowledge and spelling patterns to read a written word. Start with short words, then try longer words and familiar letter groups.",
+      "focus": "Putting sounds together and reading short and longer words",
+      "introduction": "Sometimes you know the letters in a word but you do not know the whole word yet. You can try to read it by saying the sounds in order and joining them. This lesson teaches you how to blend sounds and use word parts to read.",
       "sections": [
         {
-          "heading": "Blend sounds in order",
-          "body": "Say each sound in sequence, without adding extra vowel sounds between them. Then blend the sounds together and say the whole word. English spelling is not always one letter for one sound; groups such as sh and ch can represent a single sound.",
+          "heading": "1. What is a sound?",
+          "body": "A sound is what you hear when someone speaks. Each letter can stand for a sound. For example, the word map has three sounds: /m/, /a/, and /p/. Say each sound clearly. Then try to say the word.",
           "examples": [
-            "/m/ /ă/ /p/ → map",
-            "/s/ /ŭ/ /n/ → sun",
-            "/sh/ /ĭ/ /p/ → ship",
-            "/ch/ /ă/ /t/ → chat"
+            "map: /m/ /a/ /p/",
+            "sun: /s/ /u/ /n/",
+            "fish: /f/ /i/ /sh/ — sh works as one sound in this word."
           ]
         },
         {
-          "heading": "Use parts to read longer words",
-          "body": "Longer words can be approached by noticing syllables and meaningful word parts. Say the parts, then combine them into the complete word. Syllable divisions are based on pronunciation and may not always match one fixed spelling rule.",
+          "heading": "2. What does blending mean?",
+          "body": "Blending means joining sounds together to make a word. Say the sounds in the correct order. Keep them close together. Then say the whole word. Do not put long pauses between the sounds.",
           "examples": [
-            "sunset → sun + set",
-            "helpful → help + ful",
-            "reread → re + read",
-            "information → read in spoken parts, then say the whole word"
+            "/m/ /a/ /p/ → map",
+            "/s/ /u/ /n/ → sun",
+            "/f/ /i/ /sh/ → fish",
+            "/ch/ /a/ /t/ → chat"
+          ]
+        },
+        {
+          "heading": "3. Try a simple three-sound word",
+          "body": "Start with a short word. Look at the first letter, the middle vowel, and the last letter. Say each sound, then blend them. You can move your finger under the word from left to right as you read.",
+          "examples": [
+            "c-a-t: /k/ /a/ /t/ → cat",
+            "p-e-n: /p/ /e/ /n/ → pen",
+            "b-u-s: /b/ /u/ /s/ → bus",
+            "h-o-t: /h/ /o/ /t/ → hot"
+          ]
+        },
+        {
+          "heading": "4. Some words have letter teams",
+          "body": "Remember that two letters can work together to make one sound. When you see sh, ch, or th, keep the two letters together as you read. Then blend that sound with the other sounds in the word.",
+          "examples": [
+            "sh-i-p → ship",
+            "ch-a-t → chat",
+            "th-i-n → thin",
+            "f-i-sh → fish"
+          ]
+        },
+        {
+          "heading": "5. What is decoding?",
+          "body": "Decoding means using letters and their sounds to read a word. You look at the spelling, say the sounds or familiar parts, and put them together. If the word does not sound right, look again. Check the whole word and try again.",
+          "examples": [
+            "To read flag, notice f-l-a-g and blend the sounds in order.",
+            "To read stop, notice s-t-o-p and blend the sounds in order.",
+            "Do not leave out a sound. Read all the way to the last letter."
+          ]
+        },
+        {
+          "heading": "6. Read longer words in parts",
+          "body": "Some words are long. A long word can be easier to read when you break it into smaller spoken parts. A spoken part is called a syllable. You can clap once for each syllable you hear.",
+          "examples": [
+            "ta-ble has two syllables: ta / ble.",
+            "bas-ket has two syllables: bas / ket.",
+            "ba-na-na has three syllables: ba / na / na.",
+            "Remember: a syllable has a vowel sound. Listen to the word to find its parts."
+          ]
+        },
+        {
+          "heading": "7. Notice small parts that carry meaning",
+          "body": "Some words have a main part and a small part added to it. The main part is called the base word. A beginning part is called a prefix. An ending part is called a suffix. These parts can help you read and understand a longer word.",
+          "examples": [
+            "help + ful = helpful. The base word is help.",
+            "re + read = reread. The prefix re- means again.",
+            "kind + ness = kindness. The suffix -ness helps name a quality.",
+            "Read the parts, then say the whole word: helpful, reread, kindness."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Blending means joining sounds. Decoding means using letters and sounds to read a word. A syllable is a spoken part of a word. Read slowly, keep the sounds in order, and try the whole word again.",
+          "examples": [
+            "/m/ /a/ /p/ → map",
+            "ba-na-na → three spoken parts"
           ]
         }
       ],
       "activities": [
         {
-          "title": "Workbook 3A — Decode and explain",
-          "instructions": "Read each word aloud. Then write how you worked it out. You may describe the letter pattern, sound group, or word parts you noticed.",
+          "title": "Workbook 3 — Blend and read",
+          "instructions": "Say the sounds quietly or aloud. Then write the whole word or explain how you read it.",
           "items": [
             {
-              "prompt": "Read: map, sun, fish, chat. Choose one and describe how you blended its sounds.",
-              "placeholder": "I read the word by…"
+              "prompt": "Blend these sounds to make words: /m/ /a/ /p/; /s/ /u/ /n/; /p/ /e/ /n/.",
+              "placeholder": "1…\n2…\n3…"
             },
             {
-              "prompt": "Read: brush, lunch, fresh, plant. Which spelling pattern or word part helped you?",
-              "placeholder": "The pattern or part that helped was…"
+              "prompt": "Read these words: ship, chat, thin, fish. Which two-letter team do you see in each word?",
+              "placeholder": "ship — …\nchat — …\nthin — …\nfish — …"
             },
             {
-              "prompt": "Try these longer words: helpful, reread, different, important. Divide each into spoken parts or meaningful parts that help you read it.",
-              "placeholder": "helpful — …\nreread — …\ndifferent — …\nimportant — …"
+              "prompt": "Clap the syllables in table, basket, and banana. How many spoken parts does each word have?",
+              "placeholder": "table — …\nbasket — …\nbanana — …"
+            },
+            {
+              "prompt": "Find the base word or added part: helpful, reread, kindness.",
+              "placeholder": "helpful — …\nreread — …\nkindness — …"
+            },
+            {
+              "prompt": "Choose one word that was difficult to read. Explain what you did to read it.",
+              "placeholder": "The word was… I read it by…"
             }
           ]
         }
@@ -154,47 +318,117 @@
     {
       "id": "word-meaning",
       "title": "Understanding Word Meanings",
-      "focus": "Vocabulary meaning",
-      "introduction": "Reading a word correctly is only one part of reading. A reader also needs to understand what the word means. You can explain a word in your own words, give an example, act it out, or connect it to something you know.",
+      "focus": "Learning what words mean and using them correctly",
+      "introduction": "You may be able to say a word correctly but still not know what it means. Reading is not only saying words. Reading also means understanding the message. In this lesson, you will learn simple ways to find and explain the meaning of a word.",
       "sections": [
         {
-          "heading": "Explain meaning simply",
-          "body": "You do not need to memorize a dictionary definition. Show that you understand the word by explaining it clearly or giving a suitable example.",
+          "heading": "1. What does meaning mean?",
+          "body": "Meaning is the idea or message that a word gives us. When you know the meaning of a word, you know what it tells you. You can show this by explaining the word, giving an example, or using it in a sentence.",
           "examples": [
-            "protect — to keep someone or something safe from harm",
-            "improve — to make something better",
-            "gather — to bring people or things together",
-            "avoid — to stay away from something",
-            "responsible — dependable; doing what is expected"
+            "The word apple names a fruit. That is its meaning.",
+            "The word happy tells how a person feels.",
+            "The word jump tells an action."
           ]
         },
         {
-          "heading": "Notice word parts",
-          "body": "A base word carries the main meaning. A prefix is added at the beginning; a suffix is added at the end. These parts can give clues to meaning, but always check the whole word in context.",
+          "heading": "2. Explain a word in easy words",
+          "body": "You do not need to use difficult words to explain a word. Use words that you already know. You can also describe what the thing looks like, what it does, or when people use it.",
           "examples": [
-            "un- + happy → unhappy (not happy)",
-            "re- + read → reread (read again)",
-            "help + -ful → helpful (giving help)",
-            "care + -less → careless (without enough care)"
+            "enormous means very big.",
+            "tiny means very small.",
+            "protect means keep safe.",
+            "repair means fix something that is broken.",
+            "assist means help."
+          ]
+        },
+        {
+          "heading": "3. A word can name, describe, or show an action",
+          "body": "A naming word tells who or what we are talking about. A describing word tells more about a person or thing. An action word tells what someone or something does. These word jobs can help you understand a sentence.",
+          "examples": [
+            "Naming word: bird — The bird is on the tree.",
+            "Describing word: small — The small bird is on the tree.",
+            "Action word: sings — The bird sings.",
+            "In “The small bird sings,” small describes the bird and sings tells what it does."
+          ]
+        },
+        {
+          "heading": "4. Some words have opposite meanings",
+          "body": "An opposite is a word that means the reverse or very different idea. Learning opposites can help you understand new words.",
+          "examples": [
+            "hot ↔ cold",
+            "big ↔ small",
+            "early ↔ late",
+            "open ↔ closed",
+            "careful ↔ careless"
+          ]
+        },
+        {
+          "heading": "5. Some words have similar meanings",
+          "body": "Words with similar meanings are words that are alike in meaning. They are not always used in exactly the same way, but they can help explain one another.",
+          "examples": [
+            "small and little are similar.",
+            "begin and start are similar.",
+            "happy and glad are similar.",
+            "help and assist are similar."
+          ]
+        },
+        {
+          "heading": "6. A word can have more than one meaning",
+          "body": "Some words can mean different things in different sentences. Read the whole sentence to understand which meaning is being used.",
+          "examples": [
+            "I can see a bat in the tree. Here, bat means an animal.",
+            "He hit the ball with a bat. Here, bat means a piece of sports equipment.",
+            "The word bat is the same, but the sentence helps us know its meaning."
+          ]
+        },
+        {
+          "heading": "7. Word parts can give meaning clues",
+          "body": "A small part added to a word can change its meaning. A prefix is added at the beginning. A suffix is added at the end. Look at the base word and the added part.",
+          "examples": [
+            "un- means not: unhappy means not happy.",
+            "re- means again: reread means read again.",
+            "-ful can mean full of: helpful means giving help.",
+            "-less can mean without: careless means without enough care."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "To understand a word, ask: What does it name? What does it do? What does it describe? Can I explain it with easier words? Can I give an example?",
+          "examples": [
+            "assist = help",
+            "repair = fix",
+            "enormous = very big"
           ]
         }
       ],
       "activities": [
         {
-          "title": "Workbook 4A — Explain the word",
-          "instructions": "Explain each word in your own words. Give an example when possible. If you need Ilocano support to understand a word, ask for it and make a note that you used support.",
+          "title": "Workbook 4 — What do words mean?",
+          "instructions": "Use simple English. You may explain a word by giving an example or describing what it means.",
           "items": [
             {
-              "prompt": "Explain: environment and responsibility.",
-              "placeholder": "Environment means…\nResponsibility means…"
+              "prompt": "Explain these words using easy English: assist, enormous, repair.",
+              "placeholder": "assist means…\nenormous means…\nrepair means…"
             },
             {
-              "prompt": "Explain: improve, protect, and avoid. Give one example for each.",
-              "placeholder": "Improve…\nProtect…\nAvoid…"
+              "prompt": "Write an opposite for each word: hot, early, open, careful.",
+              "placeholder": "hot — …\nearly — …\nopen — …\ncareful — …"
             },
             {
-              "prompt": "What do the added parts un-, re-, -ful, and -less suggest in unhappy, reread, helpful, and careless?",
-              "placeholder": "un-…\nre-…\n-ful…\n-less…"
+              "prompt": "Write a word with a meaning similar to each: small, begin, happy, help.",
+              "placeholder": "small — …\nbegin — …\nhappy — …\nhelp — …"
+            },
+            {
+              "prompt": "What does bat mean in each sentence? (1) A bat flew out of the cave. (2) She held the bat before the game.",
+              "placeholder": "In sentence 1, bat means…\nIn sentence 2, bat means…"
+            },
+            {
+              "prompt": "Explain how the added part changes each word: unhappy, reread, helpful, careless.",
+              "placeholder": "unhappy means…\nreread means…\nhelpful means…\ncareless means…"
+            },
+            {
+              "prompt": "Choose one new word. Write its meaning and use it in your own sentence.",
+              "placeholder": "Word…\nMeaning…\nMy sentence…"
             }
           ]
         }
@@ -203,48 +437,104 @@
     {
       "id": "context-and-usage",
       "title": "Using Context to Understand Words",
-      "focus": "Vocabulary in context",
-      "introduction": "The words around an unfamiliar word can provide clues to its meaning. These are called context clues. Look at the whole sentence and ask which meaning fits the situation.",
+      "focus": "Using the other words in a sentence to understand a new word",
+      "introduction": "Sometimes you meet a word that you do not know. Do not stop reading right away. Look at the other words in the sentence. They may give you clues. A clue is a detail that helps you understand something. This lesson teaches you how to use sentence clues.",
       "sections": [
         {
-          "heading": "Use clues in the sentence",
-          "body": "A sentence may explain an unfamiliar word, give an example, show an opposite, or describe what happened. Use these details to make a sensible meaning guess, then check it against the complete sentence.",
+          "heading": "1. What is a sentence?",
+          "body": "A sentence is a group of words that gives a complete thought. It usually begins with a capital letter and ends with a period, question mark, or exclamation mark. The words in a sentence work together to tell us something.",
           "examples": [
-            "The classroom was crowded, so some learners had to stand. Crowded means full of people.",
-            "The river was polluted because rubbish had been thrown into it. Polluted means made dirty or unsafe by harmful substances.",
-            "The learner was determined to finish the task and did not give up. Determined means firmly decided to continue."
+            "The boy reads a book. This tells us what the boy does.",
+            "Where is your bag? This asks a question.",
+            "Please close the door. This gives an instruction."
           ]
         },
         {
-          "heading": "Use the word accurately",
-          "body": "After understanding a word, use it in a sentence that shows its meaning. The sentence should make sense and should use the word in the correct form.",
+          "heading": "2. What is context?",
+          "body": "Context means the words and ideas around a word. The context can help you understand a word that is new or difficult. Read the whole sentence, not only the difficult word.",
           "examples": [
-            "The students protect the school garden by not stepping on the plants.",
-            "Daily reading can improve vocabulary.",
-            "The teacher explained the instructions before the activity."
+            "Mina was thirsty, so she drank a glass of water. The word thirsty is connected to drinking water.",
+            "The floor was wet, so Carlo walked slowly. The sentence helps us understand why he walked slowly."
+          ]
+        },
+        {
+          "heading": "3. Look for an explanation",
+          "body": "Sometimes the sentence explains the new word directly. Look for words that tell what the new word means.",
+          "examples": [
+            "A dentist is a person who takes care of teeth. The sentence explains dentist.",
+            "A habitat is the natural home of an animal or plant. The sentence explains habitat.",
+            "The path was narrow, or not wide. The words “not wide” explain narrow."
+          ]
+        },
+        {
+          "heading": "4. Look for examples",
+          "body": "Sometimes a sentence gives examples to help explain a word. Words such as for example, such as, and including may introduce examples.",
+          "examples": [
+            "Citrus fruits, such as oranges and lemons, have a fresh taste. The examples help explain citrus fruits.",
+            "We need school supplies, including paper, pencils, and notebooks. The examples show what supplies are."
+          ]
+        },
+        {
+          "heading": "5. Look for an opposite or contrast",
+          "body": "Sometimes a sentence shows the opposite idea. Words like but, unlike, and however can help you notice a difference.",
+          "examples": [
+            "The old bag was heavy, but the new bag was light. Light is the opposite of heavy here.",
+            "Unlike his noisy friends, Ben was quiet. Noisy and quiet are different."
+          ]
+        },
+        {
+          "heading": "6. Use what happens in the sentence",
+          "body": "An action or result can help you understand a word. Ask yourself: What happened? What did the person do? What happened next?",
+          "examples": [
+            "Lina forgot her umbrella and got soaked in the rain. Soaked means very wet.",
+            "The child was exhausted after running for a long time. Exhausted means very tired.",
+            "The glass fell and broke into pieces. Shattered means broken into many pieces."
+          ]
+        },
+        {
+          "heading": "7. Check if your meaning makes sense",
+          "body": "After you guess the meaning, read the whole sentence again. Ask: Does my meaning fit the sentence? If it does not fit, look for another clue. A context clue can help, but it does not always tell the exact meaning.",
+          "examples": [
+            "The room was silent. Nobody spoke, and no sound could be heard. Silent means very quiet or without sound.",
+            "The learner was eager to join the game. She was excited and ready to take part. Eager means very interested and ready."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "When a word is new, read the whole sentence. Look for an explanation, examples, an opposite, or an action that gives you a clue. Then check whether your meaning fits.",
+          "examples": [
+            "new word → read the sentence → find a clue → explain the word → check your idea"
           ]
         }
       ],
       "activities": [
         {
-          "title": "Workbook 5A — Context clues",
-          "instructions": "Read each sentence. Explain the bold word using clues from the sentence. Then write your own sentence using one of the words.",
+          "title": "Workbook 5 — Find the sentence clues",
+          "instructions": "Read every sentence carefully. Use the other words to help you explain the bold word. Tell which clue helped you.",
           "items": [
             {
-              "prompt": "The classroom was crowded, so some learners had to stand. What does crowded mean? Which clue helped you?",
-              "placeholder": "Crowded means… The clue is…"
+              "prompt": "Mina was thirsty, so she drank two glasses of water. What does thirsty mean? What clue helped you?",
+              "placeholder": "Thirsty means…\nThe clue is…"
             },
             {
-              "prompt": "The river became polluted because people threw rubbish into it. What does polluted mean?",
-              "placeholder": "Polluted means…"
+              "prompt": "The path was narrow, or not wide. What does narrow mean?",
+              "placeholder": "Narrow means… The clue is…"
             },
             {
-              "prompt": "The learner was determined to finish the difficult activity and kept trying. What does determined mean?",
-              "placeholder": "Determined means…"
+              "prompt": "The old bag was heavy, but the new bag was light. What does light mean in this sentence?",
+              "placeholder": "Light means…"
             },
             {
-              "prompt": "Write an original sentence using one of these words: protect, improve, participate, contribute.",
-              "placeholder": "My sentence…"
+              "prompt": "Lina forgot her umbrella and got soaked in the rain. What does soaked mean?",
+              "placeholder": "Soaked means… The clue is…"
+            },
+            {
+              "prompt": "The child was exhausted after running for a long time. What does exhausted mean?",
+              "placeholder": "Exhausted means… The clue is…"
+            },
+            {
+              "prompt": "Write one sentence that gives a clue to the meaning of a new word. Underline or name the new word and explain its meaning.",
+              "placeholder": "My sentence…\nThe word means…"
             }
           ]
         }
@@ -253,42 +543,105 @@
     {
       "id": "reading-application",
       "title": "Applying Word Skills in a Short Text",
-      "focus": "Word reading and meaning in context",
-      "introduction": "Use your word-reading and vocabulary strategies in a short passage. Read the text carefully. Notice familiar words, use spelling patterns to work through difficult words, and use context to understand meaning.",
+      "focus": "Reading a short passage and understanding important words",
+      "introduction": "You have learned to look at letters, notice sound patterns, blend sounds, and find word meanings. Now you will use these skills in a short reading passage. Read slowly. You may read the passage more than once.",
       "sections": [
         {
-          "heading": "Reading passage: A Cleaner School Community",
-          "body": "A clean school environment helps learners study comfortably. Classrooms, hallways, and school grounds should be kept free from unnecessary rubbish. Everyone has a responsibility to protect shared spaces. Some learners help by placing waste in the proper containers. Others participate in activities that improve the school surroundings. These actions may seem small, but they can create a positive change when people work together. Keeping the school clean is not only the responsibility of teachers or school personnel. Every learner can contribute by practicing good habits and encouraging others to do the same.",
+          "heading": "1. Before you read",
+          "body": "Look at the title first. A title tells you what the passage may be about. Read the important words before you begin. If a word is difficult, try to read its parts. Then think about what it might mean.",
           "examples": [
-            "Vocabulary to notice: environment, responsibility, protect, participate, improve, contribute.",
-            "When a word is difficult, try reading its parts. Then use the sentence to check its meaning."
+            "Title: A Helpful Classmate",
+            "Important words: helpful, share, explain, borrow, return.",
+            "helpful means giving help. borrow means use something and give it back."
+          ]
+        },
+        {
+          "heading": "2. Reading passage: A Helpful Classmate",
+          "body": "One morning, Ana arrived at school early. She saw that her classmate, Ben, was looking for a pencil. Ben had forgotten to bring one. Ana offered to lend him an extra pencil. Ben thanked her and promised to return it after class. Later, their teacher gave the class a short reading task. Ben had difficulty understanding some words in the passage. Ana did not simply give him the answers. Instead, she read the sentences with him and helped him look for clues. They talked about the words and tried to explain them in simple English. Ben understood more after reading the passage again. He learned that asking for help and practising patiently can make learning easier.",
+          "examples": [
+            "Read the passage once to know what happens.",
+            "Read it again and notice what Ana does to help Ben.",
+            "Look at the words lend, offered, difficulty, clues, and patiently."
+          ]
+        },
+        {
+          "heading": "3. Learn the important words",
+          "body": "A word can be easier to understand when you connect it to an action or an example. Read each word and its simple meaning. Then find the word in the passage.",
+          "examples": [
+            "lend — to let someone use something and give it back later. Ana lets Ben use her pencil.",
+            "offered — said that you are willing to give or do something. Ana offered a pencil.",
+            "difficulty — a problem or something that is hard to do. Ben had difficulty understanding some words.",
+            "clues — details that help you understand something. Ana helped Ben look for clues in the sentences.",
+            "patiently — calmly, without rushing or getting angry. Ben practised patiently."
+          ]
+        },
+        {
+          "heading": "4. Read and think",
+          "body": "Good readers do more than say the words. They think about what the sentences tell them. Ask simple questions: Who is in the passage? What happened? What did the person do? Why did it happen?",
+          "examples": [
+            "Who are the two classmates? Ana and Ben.",
+            "What did Ana lend Ben? An extra pencil.",
+            "How did Ana help Ben with the reading task? She read the sentences with him and helped him look for clues."
+          ]
+        },
+        {
+          "heading": "5. Use the word-reading steps",
+          "body": "When you meet a difficult word, use the steps you learned. Look at all the letters. Notice familiar letter teams or word parts. Say the word slowly. Read the sentence again. Use the other words to understand the meaning.",
+          "examples": [
+            "classmate: class + mate. A classmate is someone in your class.",
+            "reading: read + ing. The word is about the action of reading.",
+            "patiently: patient + ly. The ending -ly helps make the word describe how an action is done."
+          ]
+        },
+        {
+          "heading": "6. Tell what the passage teaches",
+          "body": "A passage may give us an idea or lesson. Think about what the people did and what happened because of their actions. Use details from the passage to explain your answer.",
+          "examples": [
+            "Ana helped Ben instead of simply giving him the answers.",
+            "Ben practised and read the passage again.",
+            "The passage shows that helping someone learn and practising patiently can be useful."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "You can use your word skills when you read a passage. Read the words carefully, use familiar parts, look for clues, and think about what each sentence means.",
+          "examples": [
+            "Look at the word. Read it. Find a clue. Explain its meaning. Check the whole sentence."
           ]
         }
       ],
       "activities": [
         {
-          "title": "Workbook 6A — Read and respond",
-          "instructions": "Answer in complete thoughts where possible. You may return to the passage while answering.",
+          "title": "Workbook 6 — Read, understand, and explain",
+          "instructions": "You may look back at the passage. Answer using simple English and details from the text.",
           "items": [
             {
-              "prompt": "What does a clean school environment help learners do?",
-              "placeholder": "It helps learners…"
+              "prompt": "Who are the two classmates in the passage?",
+              "placeholder": "The two classmates are…"
             },
             {
-              "prompt": "Give two actions learners can take to keep the school clean.",
-              "placeholder": "First…\nSecond…"
+              "prompt": "Why was Ben looking for a pencil?",
+              "placeholder": "Ben was looking for a pencil because…"
             },
             {
-              "prompt": "What does contribute mean in the passage? Explain using the sentence as a clue.",
-              "placeholder": "Contribute means…"
+              "prompt": "What does lend mean? Use what Ana did in the passage to explain.",
+              "placeholder": "Lend means…"
             },
             {
-              "prompt": "Choose two vocabulary words from the passage. Explain each word and write one new sentence for each.",
-              "placeholder": "Word 1 and meaning…\nMy sentence…\nWord 2 and meaning…\nMy sentence…"
+              "prompt": "How did Ana help Ben understand the reading task?",
+              "placeholder": "Ana helped Ben by…"
             },
             {
-              "prompt": "Which word or reading strategy helped you most in this passage? Explain why.",
-              "placeholder": "The strategy that helped me was…"
+              "prompt": "What does patiently mean in the passage?",
+              "placeholder": "Patiently means…"
+            },
+            {
+              "prompt": "Choose one difficult word from the passage. Copy it, explain its meaning, and tell what clue helped you.",
+              "placeholder": "The word is…\nIt means…\nThe clue is…"
+            },
+            {
+              "prompt": "What lesson can readers learn from Ana and Ben? Use one detail from the passage in your answer.",
+              "placeholder": "The lesson is… One detail that shows this is…"
             }
           ]
         }
