@@ -166,7 +166,7 @@
         <p class="step-up-intro">Explore the reading intervention materials organized according to reading stages.</p>
         <div class="stage-container">
           <button class="stage-card" type="button" data-stepup-stage="1"><h3>STAGE 1 — WORD</h3><p>Word recognition, sound patterns, decoding, blending, and vocabulary.</p></button>
-          <div class="stage-card"><h3>STAGE 2 — CORE SENTENCE</h3><p>Instructional materials are being prepared.</p></div>
+          <button class="stage-card" type="button" data-stepup-stage="2"><h3>STAGE 2 — CORE SENTENCE</h3><p>Learn how words work together to make complete sentences and understand who, what, where, when, and why.</p></button>
           <div class="stage-card"><h3>STAGE 3 — SENTENCE EXPANSION</h3><p>Instructional materials are being prepared.</p></div>
           <div class="stage-card"><h3>STAGE 4 — CONNECTING IDEAS</h3><p>Instructional materials are being prepared.</p></div>
           <div class="stage-card"><h3>STAGE 5 — PARAGRAPH</h3><p>Instructional materials are being prepared.</p></div>
@@ -189,7 +189,7 @@
 
       <div id="stepupView" class="hidden">
         <button id="backToStepupDashboard" class="back-button" type="button">← Back to Dashboard</button>
-        <h2 class="view-heading">STEP-UP · STAGE 1 — WORD</h2>
+        <h2 class="view-heading" id="stepupViewHeading">STEP-UP · STAGE 1 — WORD</h2>
         <p class="view-description">Work through the lessons in order. Read the explanations and examples, then complete the workbook activities directly on this page. Your answers are saved on this device.</p>
         <div id="stepupLessonNav" class="stepup-lesson-grid"></div>
         <div id="stepupLessonContent" class="stepup-content"></div>
@@ -637,39 +637,44 @@
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  // STEP-UP learner-facing Stage 1 content and workbook. Answers are stored locally on this device.
-  let stepupStage1 = null;
+  // STEP-UP learner-facing stage materials and workbook. Answers are stored locally on this device.
+  const stepupStages = {1:{file:"./stepup/stage1.json",cache:"laya_stepup_stage1_word_content_v1",label:"STAGE 1 · WORD"},2:{file:"./stepup/stage2.json",cache:"laya_stepup_stage2_core_sentence_content_v1",label:"STAGE 2 · CORE SENTENCE"}};
+  let activeStepupData = null;
+  let activeStepupStage = 1;
   let activeStepupLesson = 0;
   const stepupView = document.getElementById("stepupView");
   const stepupLessonNav = document.getElementById("stepupLessonNav");
   const stepupLessonContent = document.getElementById("stepupLessonContent");
 
   function stepupAnswerKey(lessonId, activityIndex, itemIndex) {
-    return "laya_stepup_" + (currentUser?.id || "guest") + "_stage1_" + lessonId + "_" + activityIndex + "_" + itemIndex;
+    return "laya_stepup_" + (currentUser?.id || "guest") + "_stage" + activeStepupStage + "_" + lessonId + "_" + activityIndex + "_" + itemIndex;
   }
   function stepupCompletedKey(lessonId) {
-    return "laya_stepup_" + (currentUser?.id || "guest") + "_stage1_completed_" + lessonId;
+    return "laya_stepup_" + (currentUser?.id || "guest") + "_stage" + activeStepupStage + "_completed_" + lessonId;
   }
 
   async function openStepupStage(stageNumber) {
-    if (Number(stageNumber) !== 1) return;
-    stepupLessonContent.innerHTML = '<p class="loading-message">Loading Stage 1 materials…</p>';
+    const stageNumberInt = Number(stageNumber);
+    const stageConfig = stepupStages[stageNumberInt];
+    if (!stageConfig) return;
+    activeStepupStage = stageNumberInt;
+    activeStepupData = null;
+    activeStepupLesson = 0;
+    document.getElementById("stepupViewHeading").textContent = "STEP-UP · " + (stageNumberInt === 1 ? "STAGE 1 — WORD" : "STAGE 2 — CORE SENTENCE");
+    stepupLessonContent.innerHTML = '<p class="loading-message">Loading ' + stageConfig.label + ' materials…</p>';
     studentHome.classList.add("hidden"); weeksView.classList.add("hidden"); weekDetailView.classList.add("hidden");
     stepupView.classList.remove("hidden");
     window.scrollTo({top:0,behavior:"smooth"});
-    if (!stepupStage1) {
-      const cacheKey = "laya_stepup_stage1_word_content_v1";
-      try {
-        const response = await fetch("./stepup/stage1.json", {cache:"no-cache"});
-        if (!response.ok) throw new Error("Stage 1 file was not found.");
-        stepupStage1 = await response.json();
-        try { localStorage.setItem(cacheKey, JSON.stringify(stepupStage1)); } catch (_) {}
-      } catch (error) {
-        try { stepupStage1 = JSON.parse(localStorage.getItem(cacheKey) || "null"); } catch (_) {}
-        if (!stepupStage1) {
-          stepupLessonContent.innerHTML = '<div class="lesson-banner"><h3>Stage 1 materials could not be loaded</h3><p>Reconnect to the internet and reload the page. Once loaded, the materials can be reopened on this device.</p></div>';
-          return;
-        }
+    try {
+      const response = await fetch(stageConfig.file, {cache:"no-cache"});
+      if (!response.ok) throw new Error("Stage materials were not found.");
+      activeStepupData = await response.json();
+      try { localStorage.setItem(stageConfig.cache, JSON.stringify(activeStepupData)); } catch (_) {}
+    } catch (error) {
+      try { activeStepupData = JSON.parse(localStorage.getItem(stageConfig.cache) || "null"); } catch (_) {}
+      if (!activeStepupData) {
+        stepupLessonContent.innerHTML = '<div class="lesson-banner"><h3>' + stageConfig.label + ' materials could not be loaded</h3><p>Reconnect to the internet and reload the page. Once loaded, the materials can be reopened on this device.</p></div>';
+        return;
       }
     }
     renderStepupLessonNav();
@@ -678,7 +683,7 @@
 
   function renderStepupLessonNav() {
     stepupLessonNav.innerHTML = "";
-    stepupStage1.lessons.forEach((lesson,index) => {
+    activeStepupData.lessons.forEach((lesson,index) => {
       const button = document.createElement("button");
       button.type = "button"; button.className = "stepup-lesson-button" + (index===activeStepupLesson?" active":"");
       const completed = localStorage.getItem(stepupCompletedKey(lesson.id)) === "true";
@@ -689,7 +694,7 @@
   }
 
   function renderStepupLesson(index) {
-    const lesson = stepupStage1.lessons[index];
+    const lesson = activeStepupData.lessons[index];
     if (!lesson) return;
     const sections = lesson.sections.map(section => '<section class="lesson-section"><h3>' + escapeHTML(section.heading) + '</h3><p>' + escapeHTML(section.body) + '</p>' + (section.examples||[]).map(example=>'<div class="stepup-example">' + escapeHTML(example) + '</div>').join("") + '</section>').join("");
     const activities = lesson.activities.map((activity,aIndex) => {
@@ -701,7 +706,7 @@
       return '<section class="stepup-workbook"><h3>' + escapeHTML(activity.title) + '</h3><p>' + escapeHTML(activity.instructions) + '</p>' + prompts + '</section>';
     }).join("");
     const saved = localStorage.getItem(stepupCompletedKey(lesson.id)) === "true";
-    stepupLessonContent.innerHTML = '<div class="lesson-banner"><p><strong>STAGE 1 · WORD · LESSON ' + (index+1) + ' OF ' + stepupStage1.lessons.length + '</strong></p><h2>' + escapeHTML(lesson.title) + '</h2><p>' + escapeHTML(lesson.introduction) + '</p></div>' + sections + '<h2>My Learner Workbook</h2><p class="view-description">Write your answers in the spaces below. Your work is saved in this browser on this device when you select Save My Answers.</p>' + activities + '<button class="stepup-save" id="saveStepupAnswers" type="button">Save My Answers</button><p id="stepupSaveStatus" class="stepup-status" role="status">' + (saved?'Your answers were previously saved on this device.':'Your answers have not been marked as saved yet.') + '</p>' + (index < stepupStage1.lessons.length-1 ? '<button class="stepup-save" id="nextStepupLesson" type="button">Save and Continue to Next Lesson →</button>' : '<div class="lesson-banner"><strong>You have reached the final Stage 1 lesson.</strong><p>Review your saved answers and ask your teacher to check your progress.</p></div>');
+    stepupLessonContent.innerHTML = '<div class="lesson-banner"><p><strong>' + escapeHTML(stepupStages[activeStepupStage].label) + ' · LESSON ' + (index+1) + ' OF ' + activeStepupData.lessons.length + '</strong></p><h2>' + escapeHTML(lesson.title) + '</h2><p>' + escapeHTML(lesson.introduction) + '</p></div>' + sections + '<h2>My Learner Workbook</h2><p class="view-description">Write your answers in the spaces below. Your work is saved in this browser on this device when you select Save My Answers.</p>' + activities + '<button class="stepup-save" id="saveStepupAnswers" type="button">Save My Answers</button><p id="stepupSaveStatus" class="stepup-status" role="status">' + (saved?'Your answers were previously saved on this device.':'Your answers have not been marked as saved yet.') + '</p>' + (index < activeStepupData.lessons.length-1 ? '<button class="stepup-save" id="nextStepupLesson" type="button">Save and Continue to Next Lesson →</button>' : '<div class="lesson-banner"><strong>You have reached the final lesson in this stage.</strong><p>Review your saved answers and ask your teacher to check your progress.</p></div>');
     function saveStepupAnswers(){
       document.querySelectorAll("[data-stepup-answer]").forEach(field=>{try{localStorage.setItem(field.dataset.stepupAnswer,field.value);}catch(_){}});
       localStorage.setItem(stepupCompletedKey(lesson.id),"true");
