@@ -1,0 +1,576 @@
+{
+  "stage": 2,
+  "name": "CORE SENTENCE — Building Meaning",
+  "audience": "Junior High School learners, Grades 7–10",
+  "description": "Learn how words work together to make a complete sentence. Find who or what the sentence is about, what happens, and other important details such as what, where, when, and why.",
+  "lessons": [
+    {
+      "id": "sentence-or-word",
+      "title": "From Words to Complete Sentences",
+      "focus": "Understand the difference between a word, a group of words, and a complete sentence",
+      "introduction": "You already know that words have meanings. In this lesson, you will learn that words can work together to tell one clear idea. You will practise telling a complete sentence from a group of words that does not yet give a complete idea.",
+      "sections": [
+        {
+          "heading": "1. What is a word?",
+          "body": "A word is a letter or a group of letters that has a meaning. We use words to name people, places, things, and actions. A word can tell us something, but one word does not always tell a whole idea.",
+          "examples": [
+            "teacher — names a person",
+            "school — names a place",
+            "reads — tells an action",
+            "happy — tells a feeling"
+          ]
+        },
+        {
+          "heading": "2. What is a sentence?",
+          "body": "A sentence is a group of words that tells a complete idea. A complete idea is a message that we can understand. A sentence usually tells who or what we are talking about and what that person or thing does, is, or feels.",
+          "examples": [
+            "The boy runs. — We know who: the boy. We know what he does: runs.",
+            "Mother cooks rice. — We know who: Mother. We know what she does: cooks rice.",
+            "The room is clean. — We know what we are talking about: the room. We know about it: it is clean."
+          ]
+        },
+        {
+          "heading": "3. A group of words may be unfinished",
+          "body": "Some groups of words give only part of an idea. They may name a person or an action, but they do not tell us enough to understand the message. We call these word groups incomplete. We can add words to make the idea complete.",
+          "examples": [
+            "the little girl — Who is the girl? What does she do? The idea is not finished.",
+            "runs to the gate — Who runs? We do not know.",
+            "The little girl runs to the gate. — Now we know who and what she does. This is a complete sentence."
+          ]
+        },
+        {
+          "heading": "4. How do we know a sentence is complete?",
+          "body": "Read the words together. Ask: Do these words tell a clear, complete idea? Can I understand the message without guessing who or what the message is about? If important information is missing, the group of words may be unfinished. Remember that a sentence begins with a capital letter and usually ends with a period (.), question mark (?), or exclamation mark (!).",
+          "examples": [
+            "Complete: My sister sings.",
+            "Not complete: In the classroom. — We do not know what happens in the classroom.",
+            "Complete: The students read in the classroom.",
+            "Question: Where is your book?"
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "A word has a meaning. A sentence puts words together to tell a complete idea. Read the whole group of words and ask whether the message is complete.",
+          "examples": [
+            "words → a clear message → a complete sentence",
+            "The dog / barks. → The dog barks."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Is it a complete sentence?",
+          "instructions": "Read each item carefully. Decide if the words tell a complete idea. Write COMPLETE if the idea is clear. Write INCOMPLETE if you still need more information.",
+          "items": [
+            {
+              "prompt": "1. The baby sleeps.",
+              "placeholder": "Complete or incomplete? Explain briefly."
+            },
+            {
+              "prompt": "2. Under the big tree",
+              "placeholder": "Complete or incomplete? What information is missing?"
+            },
+            {
+              "prompt": "3. Our teacher writes on the board.",
+              "placeholder": "Complete or incomplete? Explain briefly."
+            },
+            {
+              "prompt": "4. Eats breakfast every morning",
+              "placeholder": "Complete or incomplete? Who is missing?"
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Make the idea complete",
+          "instructions": "Each item is unfinished. Add words to make a complete sentence. Your sentence may be different from another learner's sentence.",
+          "items": [
+            {
+              "prompt": "1. The girl …",
+              "placeholder": "Write a complete sentence."
+            },
+            {
+              "prompt": "2. … plays basketball.",
+              "placeholder": "Add who or what, then write the full sentence."
+            },
+            {
+              "prompt": "3. In the school garden …",
+              "placeholder": "Finish the idea with a complete sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-or-what",
+      "title": "Who or What Is the Sentence About?",
+      "focus": "Find the person, animal, place, or thing being talked about",
+      "introduction": "When you read a sentence, first find who or what the sentence talks about. This helps you understand the message. The answer may be a person, an animal, a place, or a thing.",
+      "sections": [
+        {
+          "heading": "1. Ask: Who or what?",
+          "body": "Read the sentence and ask, “Who is this about?” or “What is this about?” The word or group of words that answers the question tells the main person or thing in the sentence. In grammar, this part is often called the subject. For now, remember it as who or what the sentence is about.",
+          "examples": [
+            "Ana reads a book. — Who reads? Ana.",
+            "The birds sing. — What sings? The birds.",
+            "My new bag is blue. — What is blue? My new bag."
+          ]
+        },
+        {
+          "heading": "2. The answer can be more than one word",
+          "body": "Sometimes the person or thing is named by two or more words. Read the whole group, not only one word. Words such as the, a, my, and our can come before the naming word.",
+          "examples": [
+            "The young boy runs. — Who runs? The young boy.",
+            "Our English teacher speaks. — Who speaks? Our English teacher.",
+            "A small brown dog sleeps. — What sleeps? A small brown dog."
+          ]
+        },
+        {
+          "heading": "3. Do not choose the wrong person or thing",
+          "body": "A sentence may mention many people or things. Choose the one that the sentence says something about. Read the whole sentence and ask who does the action or who/what is described.",
+          "examples": [
+            "Liza gives Ben a pencil. — Who gives? Liza. Ben and the pencil are also mentioned, but Liza does the giving.",
+            "The children play near the river. — Who plays? The children.",
+            "The cover of the book is red. — What is red? The cover of the book."
+          ]
+        },
+        {
+          "heading": "4. Find who or what first",
+          "body": "If a sentence is difficult, read it once and ask who or what it talks about. Then read it again to find what happens. Finding the main person or thing is a good first step toward understanding a sentence.",
+          "examples": [
+            "The farmer plants corn. — Who? The farmer.",
+            "The old bridge is strong. — What? The old bridge.",
+            "Our classmates clean the room. — Who? Our classmates."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "To find who or what a sentence is about, ask “Who?” or “What?” Read all the words that name that person or thing.",
+          "examples": [
+            "The little cat drinks milk. → Who or what? The little cat."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find who or what",
+          "instructions": "Read each sentence. Write the person, animal, place, or thing that the sentence is about.",
+          "items": [
+            {
+              "prompt": "1. The pupils answer the question.",
+              "placeholder": "Who answers?"
+            },
+            {
+              "prompt": "2. My grandmother tells a story.",
+              "placeholder": "Who tells a story?"
+            },
+            {
+              "prompt": "3. The yellow bus stops near the gate.",
+              "placeholder": "What stops?"
+            },
+            {
+              "prompt": "4. Three small fish swim in the pond.",
+              "placeholder": "What swims?"
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Write your own sentences",
+          "instructions": "Write a complete sentence for each subject. Make sure your sentence tells a clear idea.",
+          "items": [
+            {
+              "prompt": "1. My best friend",
+              "placeholder": "Write one complete sentence."
+            },
+            {
+              "prompt": "2. The school library",
+              "placeholder": "Write one complete sentence."
+            },
+            {
+              "prompt": "3. A hungry dog",
+              "placeholder": "Write one complete sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "action-or-state",
+      "title": "What Happens? Find the Action or State",
+      "focus": "Identify what the person or thing does, is, or feels",
+      "introduction": "After finding who or what the sentence is about, ask what happens. A sentence often tells an action, such as runs or reads. It can also tell what someone or something is like or how someone feels.",
+      "sections": [
+        {
+          "heading": "1. What is an action?",
+          "body": "An action is something a person, animal, or thing does. Action words tell what happens. In grammar, an action word is often called a verb. You do not need to memorize the word verb yet. First, learn to ask, “What does the person or thing do?”",
+          "examples": [
+            "The child laughs. — What does the child do? Laughs.",
+            "Birds fly. — What do birds do? Fly.",
+            "Father washes the car. — What does Father do? Washes."
+          ]
+        },
+        {
+          "heading": "2. Some verbs show being or feeling",
+          "body": "Not every verb shows an action that we can see. Some words tell what a person or thing is, or how someone feels. Words such as is, are, was, were, feels, and seems can help tell us about a person or thing.",
+          "examples": [
+            "The sky is cloudy. — Is tells us about the sky.",
+            "The children are happy. — Are connects the children to how they feel.",
+            "Mia feels tired. — Feels tells us about Mia's condition."
+          ]
+        },
+        {
+          "heading": "3. Find what happens in the sentence",
+          "body": "Read the sentence and find who or what it is about. Then ask, “What does this person or thing do?” or “What is this person or thing like?” The answer helps you find the action or state.",
+          "examples": [
+            "The dog chases the ball. — Who? The dog. What does it do? Chases.",
+            "Our classroom looks clean. — What? Our classroom. What is it like? It looks clean.",
+            "The baby is sleeping. — Who? The baby. What is happening? Is sleeping."
+          ]
+        },
+        {
+          "heading": "4. One sentence can have more than one action",
+          "body": "A sentence may tell two actions. Look for all the important action words. This helps you understand everything that happens.",
+          "examples": [
+            "Rina opens her bag and takes out a book. — Actions: opens and takes out.",
+            "The boys ran, laughed, and played. — Actions: ran, laughed, played."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "After finding who or what the sentence is about, ask what happens. Look for the action or the word that tells what the person or thing is or feels.",
+          "examples": [
+            "The teacher explains the lesson. → Who? The teacher. What happens? Explains."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find what happens",
+          "instructions": "Read each sentence. Write the word or words that tell the action, being, or feeling.",
+          "items": [
+            {
+              "prompt": "1. The dog barks loudly.",
+              "placeholder": "What does the dog do?"
+            },
+            {
+              "prompt": "2. My brother is excited.",
+              "placeholder": "Which word tells about your brother?"
+            },
+            {
+              "prompt": "3. The girls dance on the stage.",
+              "placeholder": "What do the girls do?"
+            },
+            {
+              "prompt": "4. The soup smells good.",
+              "placeholder": "Which word tells what the soup is like?"
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Add an action or state",
+          "instructions": "Complete each sentence with a word or group of words that makes sense.",
+          "items": [
+            {
+              "prompt": "1. The baby …",
+              "placeholder": "Add what the baby does or is."
+            },
+            {
+              "prompt": "2. Our teacher …",
+              "placeholder": "Add an action or a state."
+            },
+            {
+              "prompt": "3. The flowers …",
+              "placeholder": "Tell what the flowers do or are like."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-or-whom",
+      "title": "What or Whom Does the Action Affect?",
+      "focus": "Understand the person or thing receiving or affected by an action",
+      "introduction": "Some sentences tell us who does an action and what or whom the action affects. Finding this information gives us a fuller picture of what is happening.",
+      "sections": [
+        {
+          "heading": "1. Find the action first",
+          "body": "To understand what or whom an action affects, first find the action word. Then ask “What?” or “Whom?” after the action. The answer may be a thing, a person, or an animal.",
+          "examples": [
+            "Lara reads a story. — Action: reads. Reads what? A story.",
+            "The boy kicks the ball. — Action: kicks. Kicks what? The ball.",
+            "Mother calls her son. — Action: calls. Calls whom? Her son."
+          ]
+        },
+        {
+          "heading": "2. The action may affect a person",
+          "body": "The answer is not always a thing. Sometimes an action is done to or for another person. Ask “Whom?” to find the person connected to the action.",
+          "examples": [
+            "The nurse helps the patient. — Helps whom? The patient.",
+            "I thanked my friend. — Thanked whom? My friend.",
+            "The teacher asked Carlo a question. — Asked whom? Carlo."
+          ]
+        },
+        {
+          "heading": "3. Some sentences do not need this extra information",
+          "body": "Some sentences already give a complete idea with who or what and the action. They do not always need a word that answers “What?” or “Whom?” Do not add an answer if the sentence does not have one.",
+          "examples": [
+            "The baby cries. — Who? The baby. What happens? Cries. No answer to “cries what?” is needed.",
+            "The bird flies. — What? The bird. What happens? Flies.",
+            "The girl paints a picture. — Paints what? A picture."
+          ]
+        },
+        {
+          "heading": "4. Read the whole message",
+          "body": "Do not stop after finding the action. Read the rest of the sentence. The words after the action may tell you what or whom the action affects. This information can be important to the meaning.",
+          "examples": [
+            "The farmer carries a basket. — Who carries? The farmer. Carries what? A basket.",
+            "Ben visits his uncle. — Who visits? Ben. Visits whom? His uncle."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Find the action. Then ask “What?” or “Whom?” to find the person or thing affected by the action, if there is one.",
+          "examples": [
+            "The pupil writes a letter. → Writes what? A letter."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — What or whom?",
+          "instructions": "Read each sentence. Find the action, then answer what or whom after the action.",
+          "items": [
+            {
+              "prompt": "1. The girl carries her bag.",
+              "placeholder": "Carries what?"
+            },
+            {
+              "prompt": "2. Father repairs the chair.",
+              "placeholder": "Repairs what?"
+            },
+            {
+              "prompt": "3. The doctor visits the child.",
+              "placeholder": "Visits whom?"
+            },
+            {
+              "prompt": "4. The pupils listen carefully.",
+              "placeholder": "Does the sentence tell what or whom they listen to? If not, write 'not stated'."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Build a fuller sentence",
+          "instructions": "Add a person or thing that makes sense after the action. Write the whole sentence.",
+          "items": [
+            {
+              "prompt": "1. The child draws …",
+              "placeholder": "Complete the sentence."
+            },
+            {
+              "prompt": "2. My aunt bought …",
+              "placeholder": "Complete the sentence."
+            },
+            {
+              "prompt": "3. The coach teaches the players …",
+              "placeholder": "Complete the sentence with a suitable idea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-when-why",
+      "title": "Where, When, and Why? Find More Details",
+      "focus": "Use place, time, and reason clues to understand a sentence",
+      "introduction": "A sentence may tell more than who does something and what happens. It may also tell where it happens, when it happens, or why it happens. These details help you picture the event and understand the message.",
+      "sections": [
+        {
+          "heading": "1. Where? tells the place",
+          "body": "Ask “Where does it happen?” or “Where is the person or thing?” Words that answer where tell the place. A place can be a room, a school, a town, or another location.",
+          "examples": [
+            "The pupils read in the library. — Where do they read? In the library.",
+            "My father works at the farm. — Where does he work? At the farm.",
+            "The cat sleeps under the table. — Where does it sleep? Under the table."
+          ]
+        },
+        {
+          "heading": "2. When? tells the time",
+          "body": "Ask “When does it happen?” Words that answer when tell the time. They may name a clock time, a day, a month, or a part of the day.",
+          "examples": [
+            "We eat breakfast in the morning. — When? In the morning.",
+            "The meeting starts at eight o'clock. — When? At eight o'clock.",
+            "They visit their grandmother on Sunday. — When? On Sunday."
+          ]
+        },
+        {
+          "heading": "3. Why? tells the reason",
+          "body": "Ask “Why does it happen?” Words that answer why tell the reason. A reason explains what makes someone do something or why something happens. The word because often introduces a reason.",
+          "examples": [
+            "Ana brings an umbrella because it is raining. — Why does Ana bring an umbrella? Because it is raining.",
+            "The boy studies hard to pass the test. — Why does he study hard? To pass the test.",
+            "We stayed inside because the weather was bad. — Why did we stay inside? Because the weather was bad."
+          ]
+        },
+        {
+          "heading": "4. One sentence can give many details",
+          "body": "A sentence can tell who, what happens, what is affected, where, when, and why. You do not need to find every detail in every sentence. Some details may not be included. Use only the information that the sentence gives you.",
+          "examples": [
+            "The students read a story in the classroom after lunch. — Who? The students. What do they do? Read. What? A story. Where? In the classroom. When? After lunch.",
+            "Lito wears a jacket because it is cold. — Who? Lito. What does he do? Wears. What? A jacket. Why? Because it is cold."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "Ask simple questions to find details: Where? for place, When? for time, and Why? for reason. The sentence may give one, two, or all of these details.",
+          "examples": [
+            "The family eats dinner at home at seven o'clock. → Where? At home. When? At seven o'clock."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Find the details",
+          "instructions": "Read each sentence. Answer the question using words from the sentence.",
+          "items": [
+            {
+              "prompt": "1. The children play in the park after school. Where do they play?",
+              "placeholder": "Write the place."
+            },
+            {
+              "prompt": "2. Our class meets every Monday. When does the class meet?",
+              "placeholder": "Write the time or day."
+            },
+            {
+              "prompt": "3. Nena went home because she felt sick. Why did Nena go home?",
+              "placeholder": "Write the reason."
+            },
+            {
+              "prompt": "4. The farmer waters the plants in the morning. What does the farmer do, and when?",
+              "placeholder": "Write the action and time."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Add details",
+          "instructions": "Add a place, time, or reason to make each sentence clearer. Write the whole sentence.",
+          "items": [
+            {
+              "prompt": "1. The pupils eat lunch …",
+              "placeholder": "Add where or when."
+            },
+            {
+              "prompt": "2. I bring my notebook …",
+              "placeholder": "Add a reason using because."
+            },
+            {
+              "prompt": "3. My family visits our relatives …",
+              "placeholder": "Add a time or place."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "put-sentence-together",
+      "title": "Put the Sentence Together and Understand It",
+      "focus": "Combine who or what, action, and details to understand a complete message",
+      "introduction": "You have learned to find the main person or thing, what happens, what or whom the action affects, and details about place, time, and reason. In this lesson, you will put these parts together. You will also practise explaining a sentence in your own simple words.",
+      "sections": [
+        {
+          "heading": "1. Read the whole sentence",
+          "body": "Do not read only one word and stop. Read the sentence from beginning to end. Think about how the words work together. Each part gives information that helps you understand the full message.",
+          "examples": [
+            "The pupils clean their classroom every Friday. — This tells us who: the pupils; what they do: clean; what: their classroom; when: every Friday.",
+            "Mila feeds the chickens in the morning. — Who: Mila; action: feeds; what: the chickens; when: in the morning."
+          ]
+        },
+        {
+          "heading": "2. Use questions to find the parts",
+          "body": "When a sentence is difficult, ask one question at a time. Ask “Who or what?” Then ask “What happens?” If needed, ask “What or whom?”, “Where?”, “When?”, or “Why?” These questions help you break a long sentence into smaller, easier parts.",
+          "examples": [
+            "The nurse gives medicine to the patient at the clinic. — Who? The nurse. What happens? Gives. What? Medicine. To whom? The patient. Where? At the clinic.",
+            "The family stayed home because the road was flooded. — Who? The family. What happened? Stayed. Where? Home. Why? Because the road was flooded."
+          ]
+        },
+        {
+          "heading": "3. Put the meaning into your own words",
+          "body": "After you understand the sentence, say its message in a simple way. You do not need to copy every word. Keep the important meaning. This is called explaining or restating the idea.",
+          "examples": [
+            "Sentence: The boy hurried to school because he woke up late. Simple meaning: The boy went to school quickly because he got up late.",
+            "Sentence: The teacher placed the books on the table. Simple meaning: The teacher put the books on the table."
+          ]
+        },
+        {
+          "heading": "4. Check if your understanding makes sense",
+          "body": "Read the sentence again after answering the questions. Check that your answers match the sentence. Do not add information that is not there. If the sentence does not tell you where or when, it is okay to say that the detail is not given.",
+          "examples": [
+            "Sentence: The dog chased the ball. — We know what happened, but the sentence does not tell us where or when.",
+            "Sentence: Carlo opened the window because the room was hot. — The reason is given: the room was hot."
+          ]
+        },
+        {
+          "heading": "Remember",
+          "body": "A complete sentence gives a clear message. Find who or what it is about, what happens, and the details that are included. Then explain the message in your own words.",
+          "examples": [
+            "Read → Ask questions → Find the parts → Explain the message."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1 — Break the sentence into parts",
+          "instructions": "Read each sentence. Answer the questions. If a detail is not in the sentence, write 'not stated'.",
+          "items": [
+            {
+              "prompt": "1. The Grade 7 learners plant vegetables behind the school every Friday. Who plants? What do they do? What do they plant? Where? When?",
+              "placeholder": "Write each answer clearly."
+            },
+            {
+              "prompt": "2. Mother cooked soup because it was raining. Who cooked? What happened? What did she cook? Why?",
+              "placeholder": "Write each answer clearly."
+            },
+            {
+              "prompt": "3. The little boy gave his teacher a flower in the classroom. Who gave? What did he do? What did he give? To whom? Where?",
+              "placeholder": "Write each answer clearly."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 2 — Explain the sentence",
+          "instructions": "Read each sentence. First find the important information. Then explain the whole message in your own simple words.",
+          "items": [
+            {
+              "prompt": "1. The students listened carefully to the story because they wanted to learn.",
+              "placeholder": "Who listened? What did they listen to? Why? Explain the sentence in your own words."
+            },
+            {
+              "prompt": "2. Our barangay volunteers cleaned the road near the health center yesterday.",
+              "placeholder": "Who cleaned? What did they clean? Where? When? Explain the sentence in your own words."
+            },
+            {
+              "prompt": "3. The girl shared her lunch with a classmate who forgot to bring food.",
+              "placeholder": "Who shared? What did she share? With whom? Why might the classmate need food? Use only clues from the sentence."
+            }
+          ]
+        },
+        {
+          "title": "Workbook 3 — Write complete sentences",
+          "instructions": "Write your own complete sentences. Each sentence must tell a clear idea. Add details when you can.",
+          "items": [
+            {
+              "prompt": "1. Write a sentence about a learner doing an action at school.",
+              "placeholder": "Your sentence should tell who, what happens, and where."
+            },
+            {
+              "prompt": "2. Write a sentence about something your family does at a certain time.",
+              "placeholder": "Your sentence should tell who, what happens, and when."
+            },
+            {
+              "prompt": "3. Write a sentence that gives a reason using because.",
+              "placeholder": "Your sentence should tell what happens and why."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
