@@ -1,0 +1,298 @@
+{
+  "stage": 1,
+  "name": "WORD — Accessing Meaning",
+  "audience": "Junior High School learners, Grades 7–10",
+  "description": "Develop accurate word recognition, sound-pattern awareness, decoding and blending, and understanding of word meanings. Work at a pace suited to the learner's demonstrated needs.",
+  "lessons": [
+    {
+      "id": "word-recognition",
+      "title": "Recognizing Written Words",
+      "focus": "Word recognition",
+      "introduction": "Readers need to recognize written words accurately. Some words become familiar through repeated reading; other words require careful attention to their letter patterns. Read each word aloud when working with a teacher, then think about what it means.",
+      "sections": [
+        {
+          "heading": "What is word recognition?",
+          "body": "Word recognition is identifying a written word accurately. A reader looks at the letters and familiar spelling patterns instead of guessing from the first letter or from a picture alone.",
+          "examples": [
+            "Familiar words: school, people, water, friend, family, together.",
+            "Longer words: because, different, important, experience, government, responsible, information.",
+            "When a word is unfamiliar, pause and examine its letters and parts. Then check whether the word makes sense in the sentence."
+          ]
+        },
+        {
+          "heading": "Read carefully, not by guessing",
+          "body": "Look across the whole word. Notice its beginning, middle, and ending. If you are unsure, try reading it in parts, then read the complete word again.",
+          "examples": [
+            "different — notice the whole spelling, not only the first letter.",
+            "important — read the word in parts, then say it smoothly.",
+            "through — remember that familiar letter groups can represent sounds that are not obvious from each letter alone."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 1A — Word reading reflection",
+          "instructions": "Read these words aloud. If possible, ask a teacher or trusted adult to listen. Then complete the reflections. Do not write a word as mastered if you only guessed it.",
+          "items": [
+            {
+              "prompt": "Write five words from this list that you read accurately: because, different, important, environment, experience, government, responsible, information, beautiful, together, enough, through, people, school, friend, family, water, always, little, about.",
+              "placeholder": "List the words you read accurately…"
+            },
+            {
+              "prompt": "Choose two words that were difficult. Copy each word and describe what made it difficult to read.",
+              "placeholder": "Word 1 and difficulty…\nWord 2 and difficulty…"
+            },
+            {
+              "prompt": "Choose one word from the list and explain what it means in your own words.",
+              "placeholder": "The word means…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sound-patterns",
+      "title": "Noticing Letter and Sound Patterns",
+      "focus": "Sound identification and spelling patterns",
+      "introduction": "Letters and groups of letters represent sounds. Recognizing common spelling patterns helps readers work out unfamiliar words. The same letter can represent different sounds in different words, so read the whole word.",
+      "sections": [
+        {
+          "heading": "Common consonant patterns",
+          "body": "Some English sounds are commonly written with two letters. These patterns are called digraphs. Look at the letters together and listen to the sound in the word.",
+          "examples": [
+            "sh: ship, shop, fish, brush",
+            "ch: chair, lunch, teacher",
+            "th: think, three, with",
+            "ph: phone, photo, graph",
+            "wh: when, whale, wheel"
+          ]
+        },
+        {
+          "heading": "Vowel patterns",
+          "body": "Vowel letters can represent different sounds. Some common patterns include ee in see, oa in boat, and ai in train. Pronunciation can vary, so use the example word and listen to how it is said.",
+          "examples": [
+            "ee — see, green",
+            "oa — boat, road",
+            "ai — train, paint",
+            "oo — moon, book (the vowel sound differs between these examples)"
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 2A — Find the spelling pattern",
+          "instructions": "For each word, identify the letter pattern you notice. Write the pattern and read the word aloud.",
+          "items": [
+            {
+              "prompt": "ship, shop, fish, brush — What spelling pattern do these words share?",
+              "placeholder": "The shared pattern is…"
+            },
+            {
+              "prompt": "phone, photo, graph — What spelling pattern do these words share?",
+              "placeholder": "The shared pattern is…"
+            },
+            {
+              "prompt": "when, whale, wheel — What spelling pattern do these words share?",
+              "placeholder": "The shared pattern is…"
+            },
+            {
+              "prompt": "Write two words of your own that contain sh, ch, th, ph, or wh. Identify the pattern in each.",
+              "placeholder": "Word — pattern…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blending-decoding",
+      "title": "Blending and Decoding Words",
+      "focus": "Sound blending and decoding",
+      "introduction": "Blending means combining speech sounds in the correct order to say a word. Decoding means using letter-sound knowledge and spelling patterns to read a written word. Start with short words, then try longer words and familiar letter groups.",
+      "sections": [
+        {
+          "heading": "Blend sounds in order",
+          "body": "Say each sound in sequence, without adding extra vowel sounds between them. Then blend the sounds together and say the whole word. English spelling is not always one letter for one sound; groups such as sh and ch can represent a single sound.",
+          "examples": [
+            "/m/ /ă/ /p/ → map",
+            "/s/ /ŭ/ /n/ → sun",
+            "/sh/ /ĭ/ /p/ → ship",
+            "/ch/ /ă/ /t/ → chat"
+          ]
+        },
+        {
+          "heading": "Use parts to read longer words",
+          "body": "Longer words can be approached by noticing syllables and meaningful word parts. Say the parts, then combine them into the complete word. Syllable divisions are based on pronunciation and may not always match one fixed spelling rule.",
+          "examples": [
+            "sunset → sun + set",
+            "helpful → help + ful",
+            "reread → re + read",
+            "information → read in spoken parts, then say the whole word"
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 3A — Decode and explain",
+          "instructions": "Read each word aloud. Then write how you worked it out. You may describe the letter pattern, sound group, or word parts you noticed.",
+          "items": [
+            {
+              "prompt": "Read: map, sun, fish, chat. Choose one and describe how you blended its sounds.",
+              "placeholder": "I read the word by…"
+            },
+            {
+              "prompt": "Read: brush, lunch, fresh, plant. Which spelling pattern or word part helped you?",
+              "placeholder": "The pattern or part that helped was…"
+            },
+            {
+              "prompt": "Try these longer words: helpful, reread, different, important. Divide each into spoken parts or meaningful parts that help you read it.",
+              "placeholder": "helpful — …\nreread — …\ndifferent — …\nimportant — …"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-meaning",
+      "title": "Understanding Word Meanings",
+      "focus": "Vocabulary meaning",
+      "introduction": "Reading a word correctly is only one part of reading. A reader also needs to understand what the word means. You can explain a word in your own words, give an example, act it out, or connect it to something you know.",
+      "sections": [
+        {
+          "heading": "Explain meaning simply",
+          "body": "You do not need to memorize a dictionary definition. Show that you understand the word by explaining it clearly or giving a suitable example.",
+          "examples": [
+            "protect — to keep someone or something safe from harm",
+            "improve — to make something better",
+            "gather — to bring people or things together",
+            "avoid — to stay away from something",
+            "responsible — dependable; doing what is expected"
+          ]
+        },
+        {
+          "heading": "Notice word parts",
+          "body": "A base word carries the main meaning. A prefix is added at the beginning; a suffix is added at the end. These parts can give clues to meaning, but always check the whole word in context.",
+          "examples": [
+            "un- + happy → unhappy (not happy)",
+            "re- + read → reread (read again)",
+            "help + -ful → helpful (giving help)",
+            "care + -less → careless (without enough care)"
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 4A — Explain the word",
+          "instructions": "Explain each word in your own words. Give an example when possible. If you need Ilocano support to understand a word, ask for it and make a note that you used support.",
+          "items": [
+            {
+              "prompt": "Explain: environment and responsibility.",
+              "placeholder": "Environment means…\nResponsibility means…"
+            },
+            {
+              "prompt": "Explain: improve, protect, and avoid. Give one example for each.",
+              "placeholder": "Improve…\nProtect…\nAvoid…"
+            },
+            {
+              "prompt": "What do the added parts un-, re-, -ful, and -less suggest in unhappy, reread, helpful, and careless?",
+              "placeholder": "un-…\nre-…\n-ful…\n-less…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "context-and-usage",
+      "title": "Using Context to Understand Words",
+      "focus": "Vocabulary in context",
+      "introduction": "The words around an unfamiliar word can provide clues to its meaning. These are called context clues. Look at the whole sentence and ask which meaning fits the situation.",
+      "sections": [
+        {
+          "heading": "Use clues in the sentence",
+          "body": "A sentence may explain an unfamiliar word, give an example, show an opposite, or describe what happened. Use these details to make a sensible meaning guess, then check it against the complete sentence.",
+          "examples": [
+            "The classroom was crowded, so some learners had to stand. Crowded means full of people.",
+            "The river was polluted because rubbish had been thrown into it. Polluted means made dirty or unsafe by harmful substances.",
+            "The learner was determined to finish the task and did not give up. Determined means firmly decided to continue."
+          ]
+        },
+        {
+          "heading": "Use the word accurately",
+          "body": "After understanding a word, use it in a sentence that shows its meaning. The sentence should make sense and should use the word in the correct form.",
+          "examples": [
+            "The students protect the school garden by not stepping on the plants.",
+            "Daily reading can improve vocabulary.",
+            "The teacher explained the instructions before the activity."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 5A — Context clues",
+          "instructions": "Read each sentence. Explain the bold word using clues from the sentence. Then write your own sentence using one of the words.",
+          "items": [
+            {
+              "prompt": "The classroom was crowded, so some learners had to stand. What does crowded mean? Which clue helped you?",
+              "placeholder": "Crowded means… The clue is…"
+            },
+            {
+              "prompt": "The river became polluted because people threw rubbish into it. What does polluted mean?",
+              "placeholder": "Polluted means…"
+            },
+            {
+              "prompt": "The learner was determined to finish the difficult activity and kept trying. What does determined mean?",
+              "placeholder": "Determined means…"
+            },
+            {
+              "prompt": "Write an original sentence using one of these words: protect, improve, participate, contribute.",
+              "placeholder": "My sentence…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-application",
+      "title": "Applying Word Skills in a Short Text",
+      "focus": "Word reading and meaning in context",
+      "introduction": "Use your word-reading and vocabulary strategies in a short passage. Read the text carefully. Notice familiar words, use spelling patterns to work through difficult words, and use context to understand meaning.",
+      "sections": [
+        {
+          "heading": "Reading passage: A Cleaner School Community",
+          "body": "A clean school environment helps learners study comfortably. Classrooms, hallways, and school grounds should be kept free from unnecessary rubbish. Everyone has a responsibility to protect shared spaces. Some learners help by placing waste in the proper containers. Others participate in activities that improve the school surroundings. These actions may seem small, but they can create a positive change when people work together. Keeping the school clean is not only the responsibility of teachers or school personnel. Every learner can contribute by practicing good habits and encouraging others to do the same.",
+          "examples": [
+            "Vocabulary to notice: environment, responsibility, protect, participate, improve, contribute.",
+            "When a word is difficult, try reading its parts. Then use the sentence to check its meaning."
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "title": "Workbook 6A — Read and respond",
+          "instructions": "Answer in complete thoughts where possible. You may return to the passage while answering.",
+          "items": [
+            {
+              "prompt": "What does a clean school environment help learners do?",
+              "placeholder": "It helps learners…"
+            },
+            {
+              "prompt": "Give two actions learners can take to keep the school clean.",
+              "placeholder": "First…\nSecond…"
+            },
+            {
+              "prompt": "What does contribute mean in the passage? Explain using the sentence as a clue.",
+              "placeholder": "Contribute means…"
+            },
+            {
+              "prompt": "Choose two vocabulary words from the passage. Explain each word and write one new sentence for each.",
+              "placeholder": "Word 1 and meaning…\nMy sentence…\nWord 2 and meaning…\nMy sentence…"
+            },
+            {
+              "prompt": "Which word or reading strategy helped you most in this passage? Explain why.",
+              "placeholder": "The strategy that helped me was…"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
